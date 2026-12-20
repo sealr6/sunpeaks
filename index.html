@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12343b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sun Peaks">
+<meta name="description" content="Trip planner for a non-ski Christmas stay in Sun Peaks, BC: itinerary, activities, trails, food, groceries and live road and weather alerts.">
+<title>Sun Peaks Christmas trip</title>
+<meta name="claude:search" content="A trip planner for a four-day, non-ski Christmas stay in a mountain resort village, with a day-by-day itinerary, activities with booking links, sightseeing spots, winter trails with distance, hours, rules and status, and restaurants filtered by town and cuisine, nearby grocery stores, map and directions links from the rental, a forecast snapshot plus an on-demand live road and weather check with alert banners, and checkboxes to mark items saved or booked. It looks like a snowy night poster with a lit chalet above tidy lists; on phones it becomes a tabbed travel itinerary app with a bottom tab bar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f7f8,#0c1d24);--card:light-dark(#fff,#132a33);--ink:light-dark(#10232b,#e8f1f3);--mute:light-dark(#4d626b,#9fb5bd);--line:light-dark(#d5e0e4,#24414c);--deep:#12343b;--snow:#f4f8fa;--red:light-dark(#c8323c,#ff6b6b);--onred:light-dark(#fff,#2a0d0f);--ctlline:light-dark(#9fb2b9,#4f717d);--teal:light-dark(#1b6f7a,#7fd0d9)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Josefin Sans",Inter,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:8px}
+h3{font-size:19px}
+a{color:var(--teal)}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--mute);max-width:68ch;margin:0 0 20px}
+header{background:var(--deep);color:var(--snow);padding:0;position:relative;overflow:hidden}
+header .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:24px;align-items:end;padding:clamp(24px,4vw,48px) max(5vw,16px) 0}
+header h1{font-size:clamp(36px,5vw,52px)}
+header p{color:#c9dde2;margin:12px 0 0;max-width:46ch}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin:22px 0 28px}
+.facts div{font-size:14px;color:#c9dde2}
+.facts b{display:block;font:700 26px/1.1 "Josefin Sans",sans-serif;color:#fff}
+header svg{width:100%;height:auto;display:block}
+@media(max-width:760px){header .wrap{grid-template-columns:1fr}header svg{max-height:240px}}
+nav{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:4px;max-width:1240px;margin:0 auto;padding:6px max(5vw,16px)}
+nav a{padding:10px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;white-space:nowrap}
+nav a:hover,nav a:focus-visible{background:var(--bg)}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.day .d{font-size:14px;color:var(--red);font-weight:600}
+.day h3{margin:4px 0 12px}
+.day ol{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.day li{display:grid;grid-template-columns:5.4em minmax(0,1fr);gap:8px;font-size:15px}
+.day li span{color:var(--mute);font-variant-numeric:tabular-nums}
+.alt{background:light-dark(#e6eef0,#0f252d)}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px;align-items:center}
+select,button{font:inherit;font-size:16px;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 12px}
+button{cursor:pointer;font-weight:600}
+select,button{border-color:var(--ctlline)}
+button[aria-pressed=true]{background:var(--red);color:var(--onred);border-color:var(--red)}
+.stay{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 20px;align-items:center;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--red);border-radius:12px;padding:16px 18px;margin-bottom:18px}
+.stay h3{margin-bottom:4px}
+.stay p{margin:0;font-size:15px;color:var(--mute)}
+.stay .links a{background:var(--bg)}
+.book{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:8px;background:var(--red);color:var(--onred);font-weight:600;text-decoration:none;align-self:flex-start}
+.book:hover{filter:brightness(1.08)}
+.alertbar{position:sticky;top:0;z-index:20;display:block;padding:12px max(5vw,16px);padding-top:max(12px,env(safe-area-inset-top,0px));background:#b3121f;color:#fff;font-weight:600;text-decoration:none;font-size:15px}
+.alertbar.caution{background:#f2b705;color:#1a1300}
+[hidden]{display:none!important}
+.live{background:var(--card);border:2px solid var(--teal);border-radius:12px;padding:16px 18px;margin-bottom:22px}
+.livehead{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between}
+.livehead p{margin:4px 0 0}
+.auto{display:flex;align-items:center;gap:8px;min-height:44px;font-size:15px;cursor:pointer}
+.auto input{width:20px;height:20px;accent-color:var(--teal)}
+.lsum{font-size:17px;margin:10px 0}
+.al{border-radius:8px;padding:10px 14px;margin:8px 0;font-size:15px;border-left:5px solid #f2b705;background:light-dark(#fff7d6,#2e2706)}
+.al.severe{border-left-color:#d11a2a;background:light-dark(#ffe3e5,#3a0d12)}
+.al b{display:block}
+.seg{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 14px;padding:8px 0;border-top:1px solid var(--line);font-size:15px}
+.seg span:first-child{font-weight:600}
+@media(max-width:600px){.seg{grid-template-columns:minmax(0,1fr)}}
+.src{font-size:13px;color:var(--mute);margin-top:10px}
+.src a{margin-right:10px}
+.tag.open{color:var(--teal);border-color:currentColor;background:none;font-weight:600}
+.tag.closed{color:#fff;background:#b3121f;border-color:#b3121f;font-weight:600}
+.facts2{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;font-size:14px;margin:0}
+.facts2 dt{color:var(--mute)}
+.facts2 dd{margin:0}
+.cond{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin-bottom:16px}
+.cond div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:14px}
+.cond b{display:block;font-size:15px}
+.cond a{display:inline-flex;align-items:center;min-height:36px;margin-right:12px}
+.rate{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:15px}
+.rate b{color:light-dark(#8a5a00,#ffc94d)}
+.rate.none{color:var(--mute);font-size:14px}
+.item .rate a{display:inline;min-height:0}
+.go{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:auto}
+.go a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+@media(max-width:700px){.stay{grid-template-columns:minmax(0,1fr)}}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.item.booked{border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal)}
+.item p{margin:0;font-size:15px}
+.meta{font-size:14px;color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:13px;padding:2px 8px;border-radius:99px;background:var(--bg);border:1px solid var(--line)}
+.tag.req{color:var(--red);border-color:currentColor;background:none}
+.tag.loc{font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin-top:auto;padding-top:6px}
+.row label{display:flex;align-items:center;gap:6px;min-height:44px;font-size:15px;cursor:pointer}
+.row input{width:20px;height:20px;accent-color:var(--teal)}
+.empty{color:var(--mute)}
+.wx{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.wx .item h3{margin-bottom:4px}
+.wd{display:grid;grid-template-columns:4.2em minmax(0,1fr) auto;gap:8px;align-items:center;font-size:15px;padding:6px 0;border-top:1px solid var(--line)}
+.wd b{font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:4px;background:var(--line);position:relative;overflow:hidden}
+.bar i{position:absolute;top:0;bottom:0;background:linear-gradient(90deg,#8fd3ff,#ff8a7a);border-radius:4px}
+.roads{display:grid;gap:8px;margin:14px 0}
+.roads div{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:8px;padding:10px 14px;font-size:15px}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:8px;background:var(--card);border:1px solid var(--line);text-decoration:none;font-weight:600}
+.saved{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.saved ul{margin:8px 0 0;padding-left:20px}
+.big{font:700 44px/1 "Josefin Sans",sans-serif;color:var(--red)}
+small,.note{font-size:13px;color:var(--mute)}
+footer{background:var(--deep);color:#c9dde2;font-size:14px}
+header{padding-top:env(safe-area-inset-top,0px)}
+.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.day.today{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}
+.day.today .d::after{content:" · today"}
+nav .ic{display:none}
+nav .n{display:none}
+/* phone app layout */
+@media(max-width:700px){
+  body{padding-bottom:calc(68px + env(safe-area-inset-bottom,0px))}
+  header .wrap{padding-top:18px;gap:0}
+  header h1{font-size:30px}
+  header p{font-size:15px;margin-top:8px}
+  .facts{gap:8px 18px;margin:14px 0 4px}
+  .facts b{font-size:20px}
+  header svg{max-height:150px;margin:0 -16px;width:calc(100% + 32px)}
+  body.app header{display:none}
+  body.app.home header{display:block}
+  body.app section.band,body.app footer{display:none}
+  body.app section.band.on{display:block}
+  body.app.home footer{display:block}
+  .band{padding-block:20px 24px}
+  h2{font-size:26px}
+  .lede{font-size:15px;margin-bottom:14px}
+  nav{position:fixed;top:auto;bottom:0;left:0;right:0;border-top:1px solid var(--line);border-bottom:0;padding-bottom:env(safe-area-inset-bottom,0px);box-shadow:0 -4px 16px rgb(0 0 0/.08)}
+  nav .scroll{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:0;padding:4px 2px;overflow:visible}
+  nav a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 0;font-size:12px;font-weight:600;color:var(--mute);border-radius:10px;min-height:56px;justify-content:center;position:relative;white-space:normal;text-align:center;line-height:1.1}
+  nav a .ic{display:block;width:24px;height:24px}
+  nav a .t{display:none}
+  nav a .s{display:block}
+  nav a[aria-current=page]{color:var(--red)}
+  nav a .n{display:block;position:absolute;top:2px;left:calc(50% + 6px);background:var(--red);color:#fff;font-size:11px;min-width:18px;height:18px;line-height:18px;border-radius:9px;padding:0 4px}
+  nav a .n:empty{display:none}
+  .ctl{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}
+  .ctl::-webkit-scrollbar{display:none}
+  .ctl>*{flex:none}
+  .ctl label[for]{display:none}
+  #cuisines button{border-radius:99px}
+  .grid,.days,.wx,.saved{grid-template-columns:minmax(0,1fr);gap:12px}
+  .item{padding:14px}
+  .item a{display:inline-flex;align-items:center;min-height:44px}
+  .row{border-top:1px solid var(--line);margin-top:4px;padding-top:2px}
+  .row label{flex:1}
+}
+nav .s{display:none}
+@media(prefers-reduced-motion:no-preference){.flake{animation:fall 9s linear infinite}}
+@keyframes fall{from{transform:translateY(-20px)}to{transform:translateY(260px)}}
+</style>
+</head>
+<body>
+<a id="alertBar" class="alertbar" href="#weather" hidden></a>
+<header>
+  <div class="wrap">
+    <div>
+      <h1>Sun Peaks Christmas trip</h1>
+      <p>Thu Dec 24 – Sun Dec 27, 2026 · Woodhaven #12 · no skiing, all holiday. Tick what's saved or booked; it stays in this browser.</p>
+      <div class="facts">
+        <div><b>4 days</b>3 nights</div>
+        <div><b>5 guests</b>sleeps 6, 2 bed + den</div>
+        <div><b>4:00 PM</b>check-in Dec 24</div>
+        <div><b>10:00 AM</b>check-out Dec 27</div>
+      </div>
+    </div>
+    <svg viewBox="0 0 600 300" role="img" aria-label="Snowy mountains at night above a lit chalet with a steaming hot tub">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b2329"/><stop offset="1" stop-color="#2b5560"/></linearGradient>
+        <linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#ff9a5a"/></linearGradient>
+      </defs>
+      <rect width="600" height="300" fill="url(#sky)"/>
+      <circle cx="500" cy="60" r="26" fill="#f4f8fa" opacity=".9"/>
+      <path d="M0 210 L120 90 L190 160 L300 50 L410 170 L480 110 L600 200 V300 H0Z" fill="#456f7a"/>
+      <path d="M300 50 L410 170 L360 150 L320 160Z M120 90 L190 160 L150 145Z" fill="#33585f"/>
+      <path d="M300 50 L330 82 L312 78 L300 92 L286 78 L272 84Z M120 90 L140 110 L126 108 L114 116Z" fill="#f4f8fa"/>
+      <path d="M0 240 Q150 200 300 230 T600 225 V300 H0Z" fill="#d9e7ec"/>
+      <g fill="#1d4a48">
+        <path d="M40 250 l18 -50 l18 50Z"/><path d="M70 255 l14 -40 l14 40Z"/><path d="M520 248 l18 -52 l18 52Z"/><path d="M555 252 l13 -36 l13 36Z"/><path d="M490 255 l11 -30 l11 30Z"/>
+      </g>
+      <g>
+        <path d="M230 270 V200 L300 150 L370 200 V270Z" fill="#7a4a35"/>
+        <path d="M300 150 L370 200 V270 H330 V200Z" fill="#5e3828"/>
+        <path d="M214 206 L300 140 L386 206 L376 212 L300 156 L224 212Z" fill="#f4f8fa"/>
+        <rect x="252" y="212" width="30" height="26" rx="2" fill="url(#win)"/>
+        <rect x="318" y="212" width="30" height="26" rx="2" fill="url(#win)"/>
+        <rect x="288" y="176" width="24" height="20" rx="2" fill="url(#win)"/>
+        <rect x="335" y="160" width="12" height="28" fill="#4a2d22"/>
+      </g>
+      <ellipse cx="420" cy="272" rx="40" ry="10" fill="#1b6f7a"/>
+      <ellipse cx="420" cy="270" rx="34" ry="7" fill="#7fd0d9"/>
+      <path d="M408 262 q-6 -12 2 -22 M424 260 q6 -14 -2 -26" stroke="#f4f8fa" stroke-width="3" fill="none" opacity=".6" stroke-linecap="round"/>
+      <text x="420" y="296" fill="#f4f8fa" font-size="13" text-anchor="middle" font-family="Inter,sans-serif">private hot tub</text>
+      <g fill="#fff" opacity=".8">
+        <circle class="flake" cx="60" cy="20" r="2"/><circle class="flake" cx="160" cy="40" r="1.6" style="animation-delay:-3s"/><circle class="flake" cx="250" cy="10" r="2" style="animation-delay:-6s"/><circle class="flake" cx="380" cy="30" r="1.6" style="animation-delay:-2s"/><circle class="flake" cx="440" cy="15" r="2" style="animation-delay:-5s"/><circle class="flake" cx="570" cy="35" r="1.6" style="animation-delay:-7s"/>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<nav aria-label="Sections"><div class="scroll">
+  <a href="#itinerary"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="t">Itinerary</span><span class="s">Plan</span></a>
+  <a href="#activities"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20 10 7l4 7 2-3 5 9Z"/></svg><span class="t">Activities</span><span class="s">Do</span></a>
+  <a href="#sights"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg><span class="t">Sightseeing</span><span class="s">See</span></a>
+  <a href="#trails"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 6 11h3l-4 6h14l-4-6h3Z"/><path d="M12 17v5"/></svg><span class="t">Trails</span><span class="s">Trails</span></a>
+  <a href="#eat"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 3c-2 2-3 5-3 8h3v10"/></svg><span class="t">Places to eat</span><span class="s">Eat</span></a>
+  <a href="#groceries"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2.5 11h11L21 7H6.2"/><circle cx="9" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/></svg><span class="t">Groceries</span><span class="s">Shop</span></a>
+  <a href="#weather"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7M9 4l3 2 3-2M9 20l3-2 3 2"/></svg><span class="t">Weather &amp; roads</span><span class="s">Roads</span><span class="n" id="rbadge"></span></a>
+  <a href="#saved"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4Z"/></svg><span class="t">Saved &amp; booked</span><span class="s">Saved</span><span class="n" id="badge"></span></a>
+</div></nav>
+
+<section class="band" id="itinerary"><div class="wrap">
+  <h2>Day by day</h2>
+  <p class="lede">The Coquihalla drive is done in daylight both ways; Boxing Day is the only evening trip down the hill.</p>
+  <div class="stay" id="stay">
+    <div>
+      <h3>Where we're staying: Woodhaven #12, Sun Peaks</h3>
+      <p>3 Peaks Rentals listing #488055 · Sun Peaks Resort, BC · 1 garage + 1 driveway spot · check-in 4:00 PM, check-out 10:00 AM. Every place in this planner has a "Directions from our stay" link.</p>
+    </div>
+    <div class="links">
+      <a id="stayMap" href="https://www.google.com/maps/search/?api=1&amp;query=Woodhaven%20Sun%20Peaks%20BC">Open stay in Maps</a>
+      <a id="stayDrive" href="https://www.google.com/maps/dir/?api=1&amp;origin=Vancouver%20BC&amp;destination=Woodhaven%20Sun%20Peaks%20BC&amp;travelmode=driving">Drive from Vancouver</a>
+    </div>
+  </div>
+  <div class="days" id="days"></div>
+</div></section>
+
+<section class="band alt" id="activities"><div class="wrap">
+  <h2>Things to do</h2>
+  <p class="lede">Anything marked "book ahead" has a red button to its booking page. Hours were checked on Dec 19; holiday hours change, so confirm before you go.</p>
+  <div class="ctl">
+    <label for="aLoc">Location</label>
+    <select id="aLoc"><option value="">All locations</option><option value="Sun Peaks">Sun Peaks (near our stay)</option><option value="Kamloops">Kamloops (~50 min drive)</option><option value="Revelstoke">Revelstoke (~3 h drive)</option></select>
+    <select id="aRes" aria-label="Reservation"><option value="">Any reservation</option><option value="req">Book ahead</option><option value="no">No booking needed</option></select>
+    <select id="aMine" aria-label="Status"><option value="">All items</option><option value="saved">Saved only</option><option value="booked">Booked only</option></select>
+  </div>
+  <div class="grid" id="actList"></div>
+</div></section>
+
+<section class="band" id="sights"><div class="wrap">
+  <h2>Sightseeing</h2>
+  <p class="lede">Lights, parks, viewpoints and heritage stops to look at, mostly free and unhurried. Museums and galleries keep short hours over Christmas.</p>
+  <div class="ctl">
+    <select id="sLoc" aria-label="Location"><option value="">All locations</option><option value="Sun Peaks">Sun Peaks (near our stay)</option><option value="Kamloops">Kamloops (~50 min drive)</option><option value="Revelstoke">Revelstoke (~3 h drive)</option></select>
+    <select id="sMine" aria-label="Status"><option value="">All items</option><option value="saved">Saved only</option><option value="booked">Booked only</option></select>
+  </div>
+  <div class="grid" id="sightList"></div>
+</div></section>
+
+<section class="band alt" id="trails"><div class="wrap">
+  <h2>Trails &amp; short hikes</h2>
+  <p class="lede">Winter walks and snowshoe trails suited to a casual group. Status was checked Dec 19, 2026; it changes with snowfall, so open the conditions page for the area before you set out. Sunset is about 4:20 PM, so be off the trail by 4.</p>
+  <div class="ctl">
+    <select id="tLoc" aria-label="Location"><option value="">All locations</option><option value="Sun Peaks">Sun Peaks (near our stay)</option><option value="Kamloops">Kamloops (~50 min drive)</option><option value="Revelstoke">Revelstoke (~3 h drive)</option></select>
+    <select id="tLvl" aria-label="Difficulty"><option value="">Any difficulty</option><option value="Easy">Easy</option><option value="Moderate">Moderate</option><option value="Hard">Hard</option></select>
+    <select id="tSt" aria-label="Status"><option value="">Any status</option><option value="open">Open only</option></select>
+    <select id="tMine" aria-label="Saved"><option value="">All items</option><option value="saved">Saved only</option><option value="booked">Booked only</option></select>
+  </div>
+  <div class="cond" id="tCond"></div>
+  <div class="grid" id="trailList"></div>
+</div></section>
+
+<section class="band" id="eat"><div class="wrap">
+  <h2>Places to eat</h2>
+  <p class="lede">Most restaurants run reduced hours on Dec 24–26 and many close Christmas Day. Call before driving anywhere for dinner.</p>
+  <div class="ctl" id="cuisines" role="group" aria-label="Cuisine"></div>
+  <div class="ctl">
+    <select id="eLoc" aria-label="Location"><option value="">All locations</option><option value="Sun Peaks">Sun Peaks (near our stay)</option><option value="Kamloops">Kamloops (~50 min drive)</option><option value="Revelstoke">Revelstoke (~3 h drive)</option></select>
+    <select id="eMine" aria-label="Status"><option value="">All items</option><option value="saved">Saved only</option><option value="booked">Booked only</option></select>
+    <select id="eMin" aria-label="Minimum rating"><option value="0">Any rating</option><option value="4">4.0 ★ and up</option><option value="4.5">4.5 ★ and up</option></select>
+    <select id="eSort" aria-label="Sort"><option value="">Sort: by town</option><option value="rate">Sort: highest rated</option><option value="count">Sort: most reviewed</option></select>
+  </div>
+  <p class="note" id="rateNote"></p>
+  <div class="grid" id="eatList"></div>
+</div></section>
+
+<section class="band alt" id="groceries"><div class="wrap">
+  <h2>Stock up in Kamloops on the way in</h2>
+  <p class="lede">The village store is small and pricey, so do the main shop in Kamloops on Dec 24. Stores close early on Christmas Eve (often 5–6 PM) and nearly all are closed Dec 25.</p>
+  <div class="grid" id="groList"></div>
+</div></section>
+
+<section class="band" id="weather"><div class="wrap">
+  <h2>Weather &amp; roads</h2>
+  <div class="live" id="live">
+    <div class="livehead">
+      <div>
+        <h3>Live roads &amp; weather</h3>
+        <p class="note" id="liveStatus" role="status">Loading live conditions from DriveBC, Environment Canada and Open-Meteo…</p>
+      </div>
+      <div class="links">
+        <button id="liveBtn" type="button" class="book">Refresh now</button>
+        <button id="notifBtn" type="button">Turn on phone alerts</button>
+      </div>
+    </div>
+    <p class="note">Updates by itself every 10 minutes while the app is open. Works offline with the last update it got.</p>
+    <div id="liveOut"></div>
+  </div>
+  <h3 id="wxHead">Forecast</h3>
+  <div class="wx" id="wx"></div>
+  <p class="note">Winter tires (M+S or mountain snowflake) are required on the Coquihalla and the Sun Peaks road Oct 1 – Mar 31.</p>
+  <div class="links">
+    <a href="https://www.drivebc.ca/">DriveBC map &amp; events</a>
+    <a href="https://www.drivebc.ca/cameras">DriveBC highway cameras</a>
+    <a href="https://open-meteo.com/en/docs#latitude=50.8838&amp;longitude=-119.8857&amp;timezone=America%2FVancouver">Open-Meteo, Sun Peaks</a>
+    <a href="https://weather.gc.ca/">Environment Canada warnings</a>
+  </div>
+</div></section>
+
+<section class="band alt" id="saved"><div class="wrap">
+  <h2>Saved &amp; booked</h2>
+  <div class="saved" id="savedBox"></div>
+  <div class="ctl" style="margin-top:18px">
+    <button id="copy" type="button">Copy my list</button>
+    <button id="clear" type="button">Clear all ticks</button>
+    <span id="msg" class="note" role="status"></span>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">Woodhaven #12, 3 Peaks Rentals listing #488055 · check-in 4:00 PM, check-out 10:00 AM · 1 garage + 1 driveway spot. Ticks are stored only in this browser.</div></footer>
+
+<script>
+{
+const M = q => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
+const STAY = 'Woodhaven Sun Peaks BC';
+const D = q => 'https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=' + encodeURIComponent(STAY) + '&destination=' + encodeURIComponent(q);
+const go = q => `<div class="go"><a href="${M(q)}">Map</a><a href="${D(q)}">Directions from our stay</a></div>`;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const days = [
+  {d:'Thu Dec 24 · Christmas Eve', t:'Drive up, Santa, hot tub', s:[
+    ['Morning','Leave Metro Vancouver early via BC-1 E and BC-5 N (Coquihalla)'],
+    ['~1:30 PM','Groceries and fuel in Kamloops (stores close early today)'],
+    ['4:00 PM','Check in at Woodhaven #12'],
+    ['4:00–6:30','Santa Visits Sun Peaks, fire truck tour of the village'],
+    ['Evening','Mountain High Pizza delivery, or Cahilty Creek / Mantles; hot tub']]},
+  {d:'Fri Dec 25 · Christmas Day', t:'Stay-put resort day', s:[
+    ['Morning','Snowshoeing on your own (guided tours don\'t run Dec 24–25), tobogganing or outdoor skating'],
+    ['1:00–1:30','Optional Christmas Day Service, Mid-Mountain Chapel'],
+    ['Afternoon','Village walk and North Pole movie-set photos'],
+    ['5:00–8:00','Grand Christmas Feast at Sun Peaks Grand, or cook in']]},
+  {d:'Sat Dec 26 · Boxing Day', t:'Adventure, then Wildlights', s:[
+    ['Late morning','Dog sledding, sleigh ride or axe throwing (Cat Trax runs at 6 PM, which clashes with Wildlights)'],
+    ['4:00 PM','Drive down to Kamloops (about 50 min); optional skate at Riverside Park first, or night tubing at Harper Mountain after'],
+    ['5:00–7:00','Wildlights at BC Wildlife Park, lights on at 5:00'],
+    ['7:30 PM','Group dinner in Kamloops, then drive back up'],
+    ['Or','Stay up top: live music at Masa\'s, 8:00–11:00 PM']]},
+  {d:'Sun Dec 27', t:'Check out, home in daylight', s:[
+    ['10:00 AM','Check out'],
+    ['Late morning','Optional: McArthur Island, Kenna Cartwright or Festival of Trees'],
+    ['~1:00 PM','Lunch and fuel in Kamloops'],
+    ['Afternoon','BC-5 S and BC-1 W back to Vancouver before dark (sunset ~4:20)']]}
+];
+const now = new Date(), todayIdx = now.getFullYear() === 2026 && now.getMonth() === 11 ? now.getDate() - 24 : -1;
+document.getElementById('days').innerHTML = days.map((x, i) => `<article class="day${i===todayIdx?' today':''}"><div class="d">${x.d}</div><h3>${x.t}</h3><ol>${x.s.map(([a,b])=>`<li><span>${a}</span>${b}</li>`).join('')}</ol></article>`).join('');
+
+const acts = [
+  {id:'a-santa',n:'Santa Visits Sun Peaks',l:'Sun Peaks',r:0,h:'Dec 24, 4:00–6:30 PM',x:'Santa tours the village on a fire truck. Lines up with check-in.',q:'Sun Peaks Village'},
+  {id:'a-carol',n:'Caroling in the Village with Nancy Greene',l:'Sun Peaks',r:0,h:'Dec 23 on the resort calendar; the events feed also shows Dec 24',x:'Village carol sing. Confirm the date locally once you arrive.',q:'Sun Peaks Village'},
+  {id:'a-snowshoe',n:'Snowshoe rentals & tours',l:'Sun Peaks',r:1,h:'Guided tours don\'t run Dec 24–25; Dec 26–27 likely, confirm',x:'Trail tickets and rentals for exploring on your own; guided tours by Discover Sun Peaks Adventures. Book tours at the Activities Desk, 250-578-5542.',q:'Sun Peaks Nordic snowshoe trails',u:'https://www.sunpeaksresort.com/events-things-to-do/winter-activities/snowshoe-rentals-tours'},
+  {id:'a-tob',n:'Tobogganing',l:'Sun Peaks',r:0,h:'Daylight',x:'The resort\'s Tube Park has permanently closed; the toboggan area is the stand-in for sliding.',q:'Sun Peaks Village'},
+  {id:'a-skate',n:'Outdoor ice skating',l:'Sun Peaks',r:0,h:'Weather permitting',x:'Outdoor rink in the village. Skate rentals available nearby.',q:'Sun Peaks outdoor skating rink'},
+  {id:'a-chapel',n:'Christmas Day Service, Mid-Mountain Chapel',l:'Sun Peaks',r:0,h:'Dec 25, 1:00–1:30 PM',x:'Short service at the mid-mountain chapel. Check how non-skiers get there (foot-passenger lift ticket).',q:'Sun Peaks Mid Mountain Chapel'},
+  {id:'a-feast',n:'Grand Christmas Feast, Sun Peaks Grand',l:'Sun Peaks',r:1,h:'Fri Dec 25, 5:00–8:00 PM, hotel ballroom',x:'Christmas dinner at the hotel. Tickets are on sale online; buy 5 before it sells out.',q:'Sun Peaks Grand Hotel',u:'https://sunpeaksgrand1.ticketspice.com/christmas-dinner-at-the-sun-peaks-grand'},
+  {id:'a-dogsled',n:'Dog sledding, Mountain Man Adventures',l:'Sun Peaks',r:1,h:'Booked time slots; from about $350 per 1-hour sled',x:'Ride in a sled behind a team of huskies. Small groups; book as early as possible.',q:'Mountain Man Dog Sled Adventures Sun Peaks',u:'https://www.mountainmanadventures.ca/'},
+  {id:'a-sleigh',n:'Horse-drawn sleigh ride, Sun Peaks Stables',l:'Sun Peaks',r:1,h:'December to April; booked rides',x:'Blanket-wrapped ride through the snowy woods. Phone 250-572-1325.',q:'Sun Peaks Stables',u:'https://www.sunpeaksstables.com/'},
+  {id:'a-axe',n:'Indoor axe throwing, Cleavage Axe Co.',l:'Sun Peaks',r:1,h:'Listed hours conflict (2–10 PM daily vs. closed Mon/Thu); phone ahead',x:'Indoor and warm, a good fallback if it is bitterly cold. 9-1240 Alpine Road · 778-531-1240.',q:'Cleavage Axe Co Sun Peaks'},
+  {id:'a-cat',n:'Cat Trax groomer ride (16+)',l:'Sun Peaks',r:1,h:'Dec 14 – Mar 26; 6:00–6:45 PM; $125',x:'Ride along in a snow-grooming machine up the mountain. Ages 16+. Book at the Activities Desk by 2 PM the same day; no walk-ins.',q:'Sun Peaks Resort',u:'https://sunpeaksresort.com/events-things-to-do/winter-activities/cat-trax-groomer-rides-0'},
+  {id:'a-masa',n:'Live music at Masa\'s Bar + Grill',l:'Sun Peaks',r:0,h:'Dec 26, 8:00–11:00 PM',x:'The stay-up-top option for Boxing Day night.',q:'Masa\'s Bar and Grill Sun Peaks'},
+  {id:'k-skate',n:'Riverside Park outdoor skating loop',l:'Kamloops',r:0,h:'Fri–Sat 10 AM–10 PM, Sun–Thu 10 AM–9 PM, weather permitting; free',x:'Downtown skating loop with fire pits; open for 2026/27. Bring skates; rentals aren\'t listed.',q:'Riverside Park skating Kamloops',u:'https://www.kamloops.ca/recreation-culture/parks-sports-fields/riverside-park-outdoor-skating-facility'},
+  {id:'k-tube',n:'Snow Town Tube Park, Harper Mountain',l:'Kamloops',r:0,h:'Daily 10 AM–4 PM Dec 19–Jan 3 except Dec 25; night tubing Fri/Sat 5–9 PM; $24 for 2 h',x:'The nearest tube park now that Sun Peaks\' has closed; Sat Dec 26 night tubing fits before or after Wildlights. Walk-up tickets. Opening depends on snow, so check first.',q:'Harper Mountain Kamloops',u:'https://harpermountain.com/snow-town-tube-park/'},
+  {id:'k-wine',n:'Monte Creek Winery tasting room',l:'Kamloops',r:1,h:'11 AM–5 PM daily Nov–Apr; Dec 25–27 hours not posted, call 250-573-5399',x:'Wine tasting about 20 min east of Kamloops. Reserve seated tastings; the tasting bar is walk-in.',q:'Monte Creek Winery',u:'https://montecreekwinery.com/reservation/'},
+  {id:'k-bowl',n:'Falcon Lanes Bowling',l:'Kamloops',r:1,h:'Cosmic bowling Sat 12–9 PM, Sun 12–6 PM; holiday hours not listed',x:'5- and 10-pin bowling, about $6 per person per game plus $2.50 shoes. Book by phone only: 250-372-7933.',q:'Falcon Lanes Kamloops'},
+  {id:'k-climb',n:'Cliffside Climbing Gym',l:'Kamloops',r:0,h:'Sat/Sun 12–8 PM; "closed on statutory holidays" (unclear for Boxing Day)',x:'Indoor roped climbing and bouldering, drop-in.',q:'Cliffside Climbing Gym Kamloops',u:'http://cliffsideclimbing.com/'},
+  {id:'k-movie',n:'Cineplex Cinemas Aberdeen Mall',l:'Kamloops',r:1,h:'Showtimes online',x:'Holiday movie in UltraAVX or D-BOX; buy seats for 5 together online.',q:'Cineplex Cinemas Aberdeen Mall Kamloops',u:'https://www.cineplex.com/theatre/cineplex-cinemas-aberdeen-mall'},
+  {id:'k-escape',n:'EXIT Kamloops Escape Games',l:'Kamloops',r:1,h:'Hours not found; still operating is unconfirmed',x:'Themed escape rooms for 6–8 people. 304-1801 Princeton-Kamloops Hwy · (236) 425-2526.',q:'EXIT Kamloops Escape Games',u:'https://www.tourismkamloops.com/listings/exit-kamloops-escape-games'},
+  {id:'k-brew',n:'Red Collar Brewing & Gin Lane Distillery',l:'Kamloops',r:0,h:'Hot food listed 3–9 PM; hours not confirmed',x:'Downtown taproom at 355 Lansdowne St. Make it a crawl with Iron Road and Bright Eye breweries.',q:'Red Collar Brewing Kamloops',u:'http://redcollar.ca'},
+  {id:'r-shoe',n:'Mount Revelstoke National Park snowshoeing',l:'Revelstoke',r:0,h:'Daylight; Parks Canada pass needed',x:'Nels Nelsen area / Welcome Kiosk trails at the foot of the park.',q:'Mount Revelstoke National Park Nels Nelsen'},
+  {id:'r-dogs',n:'Revelstoke Dogsled Adventures',l:'Revelstoke',r:1,h:'Booked tours · 250-814-9067',x:'Guided dog-sled tours outside town.',q:'Revelstoke Dogsled Adventures',u:'https://revelstokedogsledadventures.ca/'},
+  {id:'r-sled',n:'Guided snowmobile tours, Great Canadian Tours',l:'Revelstoke',r:1,h:'Booked tours · 250-837-5030',x:'Certified guided tours into the backcountry; no experience needed.',q:'Great Canadian Snowmobile Tours Revelstoke',u:'https://riderevelstoke.ca/'},
+  {id:'r-skate',n:'Skating & fat biking',l:'Revelstoke',r:0,h:'Weather permitting',x:'Outdoor rinks around town and fat-bike rentals.',q:'Revelstoke outdoor skating'},
+  {id:'r-crazy',n:'Crazy Creek Hot Pools',l:'Revelstoke',r:0,h:'Daily 9 AM–10 PM year-round; drop-in; holiday hours not stated',x:'Hot pools near Malakwa, west of Revelstoke on Highway 1. Canyon Hot Springs, east of town, is closed in winter.',q:'Crazy Creek Hot Pools',u:'http://www.crazycreekresort.com/hot-pools'},
+  {id:'r-halcyon',n:'Halcyon Hot Springs',l:'Revelstoke',r:0,h:'Daily 9 AM–10 PM; day pass about $25; drop-in',x:'Lakeside springs about 1¼ h south of Revelstoke, including the Shelter Bay ferry.',q:'Halcyon Hot Springs',u:'https://halcyon-hotsprings.com/hot-springs/'}
+];
+
+const sights = [
+  {id:'a-northpole',n:'Village walk & North Pole movie-set photos',l:'Sun Peaks',r:0,h:'Any time; best after dark',x:'Free stroll through the Christmas-dressed village with the lights on.',q:'Sun Peaks Village'},
+  {id:'a-wild',n:'Wildlights at BC Wildlife Park',l:'Kamloops',r:1,h:'Dec 11 – Jan 3, 4:00–9:00 PM, lights on 5:00; closed Dec 25',x:'Light display through the wildlife park. Buy tickets online for Dec 26.',q:'BC Wildlife Park Kamloops',u:'https://www.bcwildlife.org/ticket/wildlightstickets-general.htm'},
+  {id:'a-mcarthur',n:'McArthur Island Park',l:'Kamloops',r:0,h:'Daily, free',x:'Flat riverside loop walk on Dec 27 morning to stretch before the drive.',q:'McArthur Island Park Kamloops'},
+  {id:'k-riverside',n:'Riverside Park',l:'Kamloops',r:0,h:'Daily, free',x:'Downtown park on the Thompson River; an easy walk after lunch.',q:'Riverside Park Kamloops'},
+  {id:'a-kenna',n:'Kenna Cartwright Nature Park',l:'Kamloops',r:0,h:'Daily, free',x:'Large hillside park with city views; trails can be icy.',q:'Kenna Cartwright Nature Park'},
+  {id:'k-victoria',n:'Victoria Street, downtown',l:'Kamloops',r:0,h:'Shop hours; many closed Dec 25',x:'Main downtown shopping and café strip.',q:'Victoria Street Kamloops'},
+  {id:'k-kag',n:'Kamloops Art Gallery',l:'Kamloops',r:0,h:'Check holiday hours',x:'Contemporary gallery at 101-465 Victoria St.',q:'Kamloops Art Gallery'},
+  {id:'k-museum',n:'Kamloops Museum & Archives',l:'Kamloops',r:0,h:'Tue–Sat 9:30 AM–4:30 PM; holiday closures not stated',x:'City museum of local and Secwépemc history, at Seymour St and 2nd Ave.',q:'Kamloops Museum and Archives'},
+  {id:'a-trees',n:'Festival of Trees, Delta Hotel',l:'Kamloops',r:0,h:'Confirm it is still running Dec 27',x:'Decorated tree display in the hotel downtown.',q:'Delta Hotels Kamloops'},
+  {id:'r-downtown',n:'Historic downtown & Grizzly Plaza',l:'Revelstoke',r:0,h:'Shop hours; quieter Dec 25–26',x:'Walkable heritage main street with galleries and the grizzly statues in the plaza.',q:'Grizzly Plaza Revelstoke'},
+  {id:'r-glass',n:'Big Eddy Glass Works',l:'Revelstoke',r:0,h:'Listed 11 AM–6 PM daily; check holiday hours',x:'Glass-blowing studio and gallery, 1741 Celgar Rd.',q:'Big Eddy Glass Works Revelstoke'},
+  {id:'r-rail',n:'Revelstoke Railway Museum',l:'Revelstoke',r:0,h:'Winter hours limited; call 250-837-6060',x:'Indoor museum on the CPR mainline history.',q:'Revelstoke Railway Museum'},
+  {id:'r-arts',n:'Revelstoke Visual Arts Centre',l:'Revelstoke',r:0,h:'Seasonal hours',x:'Small gallery of local artists, 320 Wilson St.',q:'Revelstoke Visual Arts Centre'},
+  {id:'r-roxy',n:'The Roxy Theatre',l:'Revelstoke',r:0,h:'Showtimes vary · 250-837-5540',x:'Historic single-screen cinema at 115 Mackenzie Ave.',q:'Roxy Theatre Revelstoke',u:'https://www.goelevent.com/RoxyRevelstoke/e/Search'}
+];
+
+const SPT = 'Sun Peaks snowshoe trail day ticket ($5.50; included with rentals and tours) from the Activities Desk, East Village Centre or online. Snowshoes required on this network; stay off groomed Nordic tracks.';
+const SPH = 'Daylight only';
+const MRP = 'Parks Canada pass required. Winter road is plowed only to the Nels Nelsen lot and Welcome Kiosk gate.';
+const trailCond = [
+  {l:'Sun Peaks', links:[['Snowshoe trail status','https://www.sunpeaksresort.com/node/492'],['Trail map (PDF)','https://www.sunpeaksresort.com/sites/default/files/2025-10/sun-peaks-resort-snowshoe-trail-map-winter-2025-26.pdf'],['Snowshoe day tickets','https://store.sunpeaksresort.com/l/winter-activities/p/snowshoe-day-tickets']]},
+  {l:'Kamloops', links:[['Tourism Kamloops winter hiking','https://tourismkamloops.com/things-to-do/winter-hiking'],['City park notices','https://www.kamloops.ca/node/2544']]},
+  {l:'Revelstoke', links:[['Parks Canada trail conditions','https://parks.canada.ca/pn-np/bc/revelstoke/activ/randonee-hiking/etat-sentiers-trail-conditions'],['Avalanche forecast','https://www.avalanche.ca/map/forecasts/north-columbia']]}
+];
+const trails = [
+  {id:'t-valley',n:'Valley Interpretive Trail',l:'Sun Peaks',d:'1.5 km one way (3 km return), nearly flat',lv:'Easy',o:'open',h:SPH,ru:SPT,x:'Flattest trail on the network, from the Covered Bridge to the East Village Centre. Good first outing.',q:'Covered Bridge Sun Peaks',u:'https://www.sunpeaksresort.com/node/492'},
+  {id:'t-morrisey',n:'Morrisey Ridge Trail',l:'Sun Peaks',d:'3.0 km, gentle climb',lv:'Easy',o:'open',h:SPH,ru:SPT,x:'Beginner to intermediate; starts at the East Village Centre.',q:'East Village Centre Sun Peaks',u:'https://www.sunpeaksresort.com/node/492'},
+  {id:'t-cj',n:'C&J\'s Lookout Trail',l:'Sun Peaks',d:'1.5 km spur',lv:'Easy',o:'open',h:SPH,ru:SPT,x:'Short viewpoint spur off Morrisey Ridge, east of East Village. Combine with Morrisey Ridge.',q:'East Village Centre Sun Peaks',u:'https://www.sunpeaksresort.com/node/492'},
+  {id:'t-vview',n:'Valley View Loop',l:'Sun Peaks',d:'5.0 km loop',lv:'Moderate',o:'closed',h:SPH,ru:SPT,x:'Closed on Dec 19; recheck the status page closer to the trip. Starts at the Covered Bridge / P1 on Sun Peaks Rd.',q:'Covered Bridge Sun Peaks',u:'https://www.sunpeaksresort.com/node/492'},
+  {id:'t-family',n:'Family Man Loop',l:'Sun Peaks',d:'1.6–2.3 km loop (map and status page disagree)',lv:'Easy',o:'closed',h:SPH,ru:SPT + ' Shared with fat bikes.',x:'Closed on Dec 19; off the Valley View Loop area.',q:'Covered Bridge Sun Peaks',u:'https://www.sunpeaksresort.com/node/492'},
+  {id:'t-mcg',n:'McGillivray Lake Outpost Trail',l:'Sun Peaks',d:'3.0 km one way, ~110 m climb',lv:'Hard',o:'open',h:SPH,ru:SPT + ' The 4 km return trail is rated expert and was closed; come back the same way.',x:'Advanced trail to a hut by the lake. Probably too hard for a casual group.',q:'East Village Centre Sun Peaks',u:'https://www.sunpeaksresort.com/node/492'},
+  {id:'t-peterson',n:'Xget\'tem\' Trail, Peterson Creek Nature Park',l:'Kamloops',d:'3.4 km out-and-back, paved, steady climb',lv:'Easy',o:'open',h:'Cleared of snow and lit at night',ru:'Free. Side trails to the waterfall are steep and can be icy.',x:'The best winter walk in Kamloops: kept clear all winter.',q:'Peterson Creek Park Kamloops',u:'https://tourismkamloops.com/things-to-do/winter-hiking'},
+  {id:'t-westhigh',n:'West Highlands Park loop',l:'Kamloops',d:'1.8 km loop, paved',lv:'Easy',o:'open',h:'Maintained year-round; daylight',ru:'Free.',x:'Easy loop with benches and valley views.',q:'West Highlands Park Kamloops',u:'https://tourismkamloops.com/things-to-do/winter-hiking'},
+  {id:'t-riverpier',n:'Riverside Park to Pioneer Park',l:'Kamloops',d:'2.8 km out-and-back, paved',lv:'Easy',o:'check',h:'Daylight; winter clearing not stated',ru:'Free.',x:'Riverside walk to the pier where the North and South Thompson rivers meet. Pairs with the skating loop.',q:'Riverside Park Kamloops',u:'https://tourismkamloops.com/things-to-do/winter-hiking'},
+  {id:'t-mcarthur',n:'McArthur Island loop',l:'Kamloops',d:'3.5 km loop, ~10 m gain',lv:'Easy',o:'check',h:'Daylight; winter clearing not confirmed',ru:'Free. Can be icy.',x:'Flat island loop; good leg-stretch on Dec 27 before the drive home.',q:'McArthur Island Park Kamloops',u:'https://blog.komoot.nl/smarttour/e2843224153/mcarthur-island-trail-loop'},
+  {id:'t-tower',n:'Tower Trail, Kenna Cartwright Nature Park',l:'Kamloops',d:'1.8 km climb',lv:'Moderate',o:'check',h:'Daylight; open but not cleared',ru:'Free. Bring ice cleats or microspikes.',x:'Climb to big city views in the city\'s largest park.',q:'Kenna Cartwright Nature Park Kamloops',u:'https://www.kamloops.ca/node/2544'},
+  {id:'t-battle',n:'Battle Bluff, Lac du Bois Grasslands',l:'Kamloops',d:'About 4.2–4.7 km out-and-back, roughly 200–260 m gain',lv:'Moderate',o:'check',h:'Daylight; not maintained in winter',ru:'Free. Snowshoes or crampons if there is snow; stay back from the bluff edge.',x:'Viewpoint over Kamloops Lake from the Tranquille Rd trailhead.',q:'Battle Bluff trailhead Kamloops',u:'https://tourismkamloops.com/blog/hiking-battle-bluff-in-kamloops'},
+  {id:'t-soren',n:'Soren Sorensen loops, Mount Revelstoke NP',l:'Revelstoke',d:'2 km or 5 km loops',lv:'Easy',o:'open',h:'Daylight',ru:MRP + ' Snowshoe and fat-bike trail.',x:'Old-growth forest loops from the Nels Nelsen parking area.',q:'Nels Nelsen parking Mount Revelstoke National Park',u:'https://parks.canada.ca/pn-np/bc/revelstoke/activ/hiver-winter'},
+  {id:'t-inspire',n:'Inspiration Woods',l:'Revelstoke',d:'2.5 km loop',lv:'Easy',o:'open',h:'Daylight',ru:MRP + ' Snowshoes recommended.',x:'Gentle forest walk from the Meadows in the Sky Parkway gate.',q:'Meadows in the Sky Parkway gate Revelstoke',u:'https://seerevelstoke.com/guides/revelstoke-snowshoeing-guide'},
+  {id:'t-summit',n:'Summit Trail to Monashee Viewpoint',l:'Revelstoke',d:'About 2 km from Nels Nelsen (or ~8 km by the closed parkway)',lv:'Moderate',o:'open',h:'Daylight',ru:MRP + ' Mostly simple avalanche terrain: turn back at the viewpoint, where risk rises. The Nels Nelsen ski jump area is closed.',x:'Climb to a view over the Columbia valley. Watch for snow slumping off rock cuts.',q:'Nels Nelsen parking Mount Revelstoke National Park',u:'https://parks.canada.ca/pn-np/bc/revelstoke/activ/hiver-winter'},
+  {id:'t-greenbelt',n:'Illecillewaet Greenbelt',l:'Revelstoke',d:'Your choice of distance',lv:'Easy',o:'open',h:'Daylight',ru:'Free. Stay off ski tracks.',x:'Plowed paths and riverbank trails in town, from Kovach Park, Centennial Park or the 4th St bridge.',q:'Centennial Park Revelstoke',u:'https://seerevelstoke.com/guides/revelstoke-snowshoeing-guide'},
+  {id:'t-macpherson',n:'Mt. Macpherson snowshoe trails',l:'Revelstoke',d:'About 6.6 km marked; Seven Bridges is 4.5 km',lv:'Easy',o:'open',h:'Daylight',ru:'Trail day fee (check current price). Snowshoe on marked trails only.',x:'Groomed Nordic area south of town on Hwy 23.',q:'Mt Macpherson Nordic Lodge Revelstoke',u:'https://www.revelstokenordic.org/'},
+  {id:'t-sutherland',n:'Sutherland Falls',l:'Revelstoke',d:'2 km one way',lv:'Easy',o:'open',h:'Daylight',ru:'Free. Walk down a road that is closed for the season.',x:'Frozen waterfall about 23 km south of town on Hwy 23, toward Blanket Creek.',q:'Sutherland Falls Revelstoke',u:'https://seerevelstoke.com/guides/revelstoke-snowshoeing-guide'},
+  {id:'t-cedars',n:'Giant Cedars & Skunk Cabbage boardwalks',l:'Revelstoke',d:'0.5–1.2 km boardwalks',lv:'Easy',o:'closed',h:'Closed in winter',ru:'Closed for the season under heavy snowpack.',x:'Listed so you don\'t make the drive: both are closed until spring.',q:'Giant Cedars Boardwalk Trail',u:'https://parks.canada.ca/pn-np/bc/revelstoke/activ/randonee-hiking/etat-sentiers-trail-conditions'}
+];
+
+const eats = [
+  {id:'e-mantles',n:'Mantles Restaurant & Lounge',l:'Sun Peaks',c:['Canadian'],r:1,x:'Hotel dining room and lounge, steaks and comfort food.'},
+  {id:'e-cahilty',n:'Cahilty Creek Kitchen & Taproom',l:'Sun Peaks',c:['Pub','Canadian'],r:0,x:'Casual pub food and local beer in the village.'},
+  {id:'e-capones',n:'Capones Italian Kitchen',l:'Sun Peaks',c:['Italian','Vegetarian-friendly'],r:1,x:'Pasta and pizza; book ahead for 5 over the holidays.'},
+  {id:'e-hounds',n:'Powder Hounds',l:'Sun Peaks',c:['Canadian','Brunch'],r:0,x:'Hearty breakfasts and lunches.'},
+  {id:'e-oya',n:'Oya Japanese Cuisine',l:'Sun Peaks',c:['Japanese'],r:1,x:'Sushi and Japanese dishes.'},
+  {id:'e-mhp',n:'Mountain High Pizza',l:'Sun Peaks',c:['Pizza/Delivery','Vegetarian-friendly'],r:0,x:'Dine in or delivery to the chalet. The easy arrival-night dinner.'},
+  {id:'e-fondue',n:'Fondue Stube',l:'Sun Peaks',c:['Fondue','Vegetarian-friendly'],r:1,x:'Cheese and chocolate fondue; small room, book ahead. Only a few reviews so far.'},
+  {id:'e-flavors',n:'Flavors of India – The Viewpoint',l:'Kamloops',c:['Indian','Vegetarian-friendly'],r:1,x:'Indian dining with city views. Good Boxing Day group dinner after Wildlights.'},
+  {id:'e-ustaad',n:'Ustaad G76',l:'Kamloops',c:['Indian','Vegetarian-friendly'],r:0,x:'North Indian dishes.'},
+  {id:'e-maurya',n:'Maurya\'s Rest.Bar.Banquet',l:'Kamloops',c:['Indian','Vegetarian-friendly'],r:1,x:'Indian restaurant and bar with room for groups.'},
+  {id:'e-earls',n:'Earls Kitchen + Bar',l:'Kamloops',c:['Canadian'],r:1,x:'Reliable chain dining, broad menu.'},
+  {id:'e-tiger',n:'Tiger Ramen',l:'Kamloops',c:['Japanese'],r:0,h:'Closed Sundays and Mondays, so not open for lunch on Sun Dec 27',x:'Ramen bowls; good for Boxing Day (Sat) instead.'},
+  {id:'e-mittz',n:'Mittz Kitchen',l:'Kamloops',c:['Canadian','Brunch'],r:0,x:'Casual comfort food.'},
+  {id:'e-bright',n:'Bright Eye Brewing',l:'Kamloops',c:['Pub'],r:0,x:'Craft brewery with food.'},
+  {id:'e-pams',n:'Paramjit\'s Kitchen',l:'Revelstoke',c:['Indian','Vegetarian-friendly'],r:1,h:'Listed as temporarily closed on Wanderlog; confirm before going',x:'Indian, German and Thai fusion.',u:'https://pamskitchen.ca/'},
+  {id:'e-kawakubo',n:'Kawakubo',l:'Revelstoke',c:['Japanese'],r:1,x:'Sushi and Japanese dishes downtown.',u:'https://www.kawakubo-revelstoke.com/'},
+  {id:'e-idiot',n:'The Village Idiot',l:'Revelstoke',c:['Pub'],r:0,h:'11:30 AM–11 PM; was open Christmas Day last year',x:'Pub with pizza and burgers.',u:'https://www.thevillageidiot.ca/'},
+  {id:'e-taco',n:'The Taco Club',l:'Revelstoke',c:['Mexican'],r:0,h:'Was open Christmas Day last year',x:'Latin street food and tacos.',u:'https://www.thetacoclub.ca/'},
+  {id:'e-begbie',n:'Mt. Begbie Brewing',l:'Revelstoke',c:['Pub'],r:0,h:'Thu–Sun 12–8 PM, closed Mon–Wed',x:'Brewery taproom with empanadas and tacos.',u:'https://www.mt-begbie.com/'},
+  {id:'e-quarter',n:'Quartermaster Eatery',l:'Revelstoke',c:['Canadian'],r:1,h:'3–9 PM daily; closed Christmas Day. Listed as temporarily closed on Wanderlog; confirm',x:'Seasonal BC farm-to-table dinner.',u:'https://quartermastereatery-bc.com/'},
+  {id:'r-bake',n:'The Modern Bakeshop & Cafe',l:'Revelstoke',c:['Bakery/Café','Brunch'],r:0,h:'Roughly Mon–Sat 8 AM–3 PM, closed Sun. Listed as temporarily closed on Wanderlog; confirm',x:'Popular bakery and coffee stop.',u:'https://themodernbakeshopandcafe.com/'},
+  {id:'r-mainst',n:'Main Street Cafe',l:'Revelstoke',c:['Brunch','Vegetarian-friendly'],r:0,x:'Breakfast and lunch, with vegan and gluten-free options.',u:'https://mainstcaferevy.com/'},
+  {id:'r-terra',n:'TerraVita Kitchen',l:'Revelstoke',c:['Bakery/Café','Brunch'],r:0,h:'7 AM–4 PM daily',x:'Farm-to-table bakery café; a breakfast or lunch stop.',u:'https://terravitakitchen.ca/'},
+  {id:'e-sincero',n:'Sincero Cafe',l:'Revelstoke',c:['Vietnamese','Vegetarian-friendly'],r:0,x:'Vietnamese; local guides note good vegetarian options and gluten-free pho.',u:'https://www.sincero.ca/'},
+  {id:'e-bella',n:'Bella Vita',l:'Revelstoke',c:['Italian'],r:1,h:'Was open Christmas Day last year',x:'Italian osteria.',u:'https://bellavitarevelstoke.ca/'},
+  {id:'e-den',n:'The Den Revelstoke',l:'Revelstoke',c:['Canadian'],r:0,h:'Was open Christmas Day last year',x:'Comfort food and cocktails.',u:'https://www.thedenrevelstoke.ca/'}
+];
+
+/* Ratings seen Dec 19, 2026 (Google & Tripadvisor figures as shown on each restaurant's Wanderlog page) */
+const RATE_NOTE = 'Google ratings as of Dec 19, 2026 (as listed on Wanderlog, which can lag Google a little).';
+const W = 'https://wanderlog.com/place/details/';
+const R = (g, gn, t, tn, u) => g != null ? [{s:'Google', v:g, n:gn, u}] : [];   /* Google only; Tripadvisor figures kept in the data but not shown */
+const RATINGS = {
+  'e-mantles': R(3.7, 340, 3.8, 495, W + '2799320/mantles-restaurant--lounge'),
+  'e-cahilty': R(4.2, 390, 4.0, 353, W + '512414/cahilty-creek-kitchen--taproom'),
+  'e-capones': R(4.0, 238, 3.6, 42, W + '2799314/capones-italian-kitchen'),
+  'e-hounds': R(4.4, 348, 4.1, 501, W + '2799265'),
+  'e-oya': R(4.2, 309, 4.1, 271, W + '2040202/oya-japanese-cuisine-sun-peaks'),
+  'e-mhp': R(4.3, 343, 4.4, 512, W + '3000868/mountain-high-pizza'),
+  'e-fondue': R(3.4, 43, 4.2, 22, W + '2799254'),
+  'e-flavors': R(4.6, 3399, 4.3, 183, W + '2191206'),
+  'e-maurya': R(4.7, 1507, 4.6, 361, W + '2040148/mauryas-restbarbanquet'),
+  'e-earls': R(4.7, 3275, 3.9, 388, W + '98609'),
+  'e-tiger': R(4.7, 683, 4.6, 139, W + '2040191/tiger-ramen'),
+  'e-mittz': R(4.4, 1053, 4.3, 503, W + '2040155/mittz-kitchen'),
+  'e-bright': R(4.6, 690, 4.0, 29, W + '1380608/bright-eye-brewing'),
+  'e-pams': R(4.1, 1271, 4.4, 467, W + '2774891/paramjits-kitchen'),
+  'e-kawakubo': R(4.6, 903, 4.7, 331, W + '493611/kawakubo-revelstoke'),
+  'e-idiot': R(4.5, 3121, 4.4, 1549, W + '821465/the-village-idiot-bar-and-grill'),
+  'e-taco': R(4.4, 2142, 4.3, 452, W + '1625396/the-taco-club'),
+  'e-begbie': R(4.6, 342, 4.6, 52, W + '1058774/mt-begbie-brewing-tasting-room--restaurant'),
+  'e-quarter': R(4.5, 422, 4.6, 318, W + '806019/quartermaster-eatery'),
+  'r-bake': R(4.5, 925, 4.5, 459, W + '1058772/the-modern-bakeshop--cafe'),
+  'r-mainst': R(4.6, 652, 4.5, 323, W + '502030/main-street-cafe'),
+  'r-terra': R(4.7, 567, 4.8, 32, W + '2520140/terravita-kitchen'),
+  'e-sincero': R(4.5, 604, 4.5, 20, W + '3156469/sincero-cafe')
+};
+
+const gros = [
+  {id:'g-village',n:'Village grocery store, Sun Peaks',l:'Sun Peaks',x:'Small store for top-ups (milk, snacks, forgotten items). Limited stock and higher prices.',h:'Reduced holiday hours; may close Dec 25',q:'grocery store Sun Peaks BC'},
+  {id:'g-saveon',n:'Save-On-Foods, North Kamloops',l:'Kamloops',x:'North Shore location is the closest full supermarket on the road up to Sun Peaks.',h:'Early close Dec 24; closed Dec 25',q:'Save-On-Foods North Kamloops'},
+  {id:'g-superstore',n:'Real Canadian Superstore',l:'Kamloops',x:'Big-box grocery with good prices for a group of 5. On the south side, near the Coquihalla exits.',h:'Early close Dec 24; closed Dec 25',q:'Real Canadian Superstore Kamloops'},
+  {id:'g-safeway',n:'Safeway',l:'Kamloops',x:'Several locations around the city.',h:'Early close Dec 24; closed Dec 25',q:'Safeway Kamloops'},
+  {id:'g-costco',n:'Costco Kamloops',l:'Kamloops',x:'Membership needed. Good for bulk drinks and breakfast supplies.',h:'Early close Dec 24; closed Dec 25 and usually Dec 26',q:'Costco Kamloops'},
+  {id:'g-liquor',n:'BC Liquor Store',l:'Kamloops',x:'Pick up drinks with the groceries.',h:'Closed Dec 25 and Dec 26 in most years',q:'BC Liquor Store Kamloops'}
+];
+
+const PLACES = [
+  {n:'Sun Peaks village', lat:50.8838, lon:-119.8857},
+  {n:'Kamloops', lat:50.6745, lon:-120.3273},
+  {n:'Coquihalla Summit', lat:49.6047, lon:-121.0861},
+  {n:'Revelstoke', lat:50.9981, lon:-118.1957}
+];
+/* Dec 19 snapshot, shown until the first live forecast arrives */
+let wxData = {asOf:'Dec 19 snapshot', days:['2026-12-24','2026-12-25','2026-12-26','2026-12-27'], places:[
+  {n:'Sun Peaks village',c:[71,3,45,3],hi:[-8.3,-7,-8,-7.4],lo:[-15,-13.5,-14.7,-15.1],sn:[0.6,0,0,0],p:[47,23,31,30]},
+  {n:'Kamloops',c:[45,3,3,3],hi:[-0.2,-0.7,-2.1,-2.5],lo:[-5.2,-4.4,-6.2,-6.5],sn:[0,0,0,0],p:[39,16,29,27]},
+  {n:'Coquihalla Summit',c:[73,71,45,3],hi:[-5.7,-5.2,-9,-7.4],lo:[-16.3,-15.6,-17.3,-16],sn:[4.3,0.8,0,0],p:[80,54,46,51]},
+  {n:'Revelstoke',c:[73,71,3,3],hi:[-1.9,-2.5,-3.1,-2.4],lo:[-12.2,-11.5,-14.5,-15.9],sn:[4,0.4,0,0],p:[72,50,35,40]}
+]};
+const code = c => ({0:'Clear',1:'Mostly clear',2:'Partly cloudy',3:'Overcast',45:'Fog',48:'Freezing fog',51:'Drizzle',53:'Drizzle',55:'Drizzle',56:'Freezing drizzle',57:'Freezing drizzle',61:'Light rain',63:'Rain',65:'Heavy rain',66:'Freezing rain',67:'Freezing rain',71:'Light snow',73:'Snow',75:'Heavy snow',77:'Snow grains',80:'Showers',81:'Showers',82:'Heavy showers',85:'Snow showers',86:'Heavy snow showers',95:'Thunderstorm'}[c] || 'Mixed');
+const dayLbl = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString(undefined, {weekday:'short', day:'numeric'}); };
+const T0 = -25, T1 = 5, pct = v => Math.max(0, Math.min(100, (v - T0) / (T1 - T0) * 100)).toFixed(1);
+const drawWx = () => {
+  $('wxHead').textContent = 'Forecast · ' + wxData.asOf;
+  $('wx').innerHTML = wxData.places.map(w => `<div class="item"><h3>${esc(w.n)}</h3>${w.now ? `<div class="meta">Now: ${esc(w.now)}</div>` : ''}${w.c.map((c,i)=>`<div class="wd"><span>${dayLbl(wxData.days[i])}</span><span><span class="meta">${code(c)}${w.sn[i]?` · ${w.sn[i]} cm`:''} · ${w.p[i]}%</span><div class="bar" aria-hidden="true"><i style="left:${pct(w.lo[i])}%;right:${100-pct(w.hi[i])}%"></i></div></span><b>${Math.round(w.lo[i])}° / ${Math.round(w.hi[i])}°</b></div>`).join('')}<small>Low / high °C · snow · chance of precipitation</small></div>`).join('');
+};
+
+let st = {};
+try { st = JSON.parse(localStorage.getItem('spTrip') || '{}') || {}; } catch (e) {}
+const save = () => { try { localStorage.setItem('spTrip', JSON.stringify(st)); } catch (e) {} };
+const flags = id => st[id] || {};
+const checks = id => `<div class="row"><label><input type="checkbox" data-id="${id}" data-k="s" ${flags(id).s?'checked':''}> Saved</label><label><input type="checkbox" data-id="${id}" data-k="b" ${flags(id).b?'checked':''}> Booked</label></div>`;
+const mine = (id, m) => !m || (m === 'saved' ? flags(id).s : flags(id).b);
+const card = (it, body) => `<article class="item${flags(it.id).b?' booked':''}"><h3>${esc(it.n)}</h3>${body}${checks(it.id)}</article>`;
+const $ = i => document.getElementById(i);
+
+const rv = (i, label) => i.u ? `<a class="book" href="${esc(i.u)}">${label || 'Reserve / buy tickets'}</a>` : (i.r ? '<div class="meta">No online booking found; call or book in person</div>' : '');
+const placeCard = i => card(i, `<div class="tags"><span class="tag loc">${i.l}</span><span class="tag${i.r?' req':''}">${i.r?'Book ahead':'No booking needed'}</span></div><p>${esc(i.x)}</p><div class="meta">${esc(i.h)}</div>${rv(i)}${go(i.q)}`);
+const none = '<p class="empty">Nothing matches these filters.</p>';
+const drawActs = () => {
+  const L = $('aLoc').value, R = $('aRes').value, m = $('aMine').value;
+  const list = acts.filter(a => (!L || a.l === L) && (!R || (R === 'req') === !!a.r) && mine(a.id, m));
+  $('actList').innerHTML = list.length ? list.map(placeCard).join('') : none;
+};
+const stTag = o => o === 'open' ? '<span class="tag open">Open Dec 19</span>' : o === 'closed' ? '<span class="tag closed">Closed</span>' : '<span class="tag">Status not posted</span>';
+$('tCond').innerHTML = trailCond.map(c => `<div><b>${c.l} conditions</b>${c.links.map(([t, u]) => `<a href="${u}">${t}</a>`).join('')}</div>`).join('');
+const drawTrails = () => {
+  const L = $('tLoc').value, V = $('tLvl').value, S = $('tSt').value, m = $('tMine').value;
+  const list = trails.filter(t => (!L || t.l === L) && (!V || t.lv === V) && (!S || t.o === 'open') && mine(t.id, m));
+  $('trailList').innerHTML = list.length ? list.map(t => card(t, `<div class="tags"><span class="tag loc">${t.l}</span>${stTag(t.o)}<span class="tag">${t.lv}</span></div><dl class="facts2"><dt>Distance</dt><dd>${esc(t.d)}</dd><dt>Hours</dt><dd>${esc(t.h)}</dd><dt>Rules</dt><dd>${esc(t.ru)}</dd></dl><p>${esc(t.x)}</p><a href="${esc(t.u)}">Trail info &amp; conditions</a>${go(t.q)}`)).join('') : none;
+};
+const drawSights = () => {
+  const L = $('sLoc').value, m = $('sMine').value;
+  const list = sights.filter(a => (!L || a.l === L) && mine(a.id, m));
+  $('sightList').innerHTML = list.length ? list.map(placeCard).join('') : none;
+};
+
+const cuisines = ['All', ...new Set(eats.flatMap(e => e.c))];
+let cu = 'All';
+const drawCu = () => { $('cuisines').innerHTML = cuisines.map(c => `<button type="button" data-cu="${c}" aria-pressed="${c===cu}">${c}</button>`).join(''); };
+/* main rating used for filters/sorting: Google first, then Tripadvisor, then any other */
+const mainRate = e => { const r = RATINGS[e.id] || []; return r[0] || null; };
+const fmtN = n => n == null ? '' : Number(n).toLocaleString();
+const rateHtml = e => {
+  const r = RATINGS[e.id] || [];
+  if (!r.length) return '<div class="rate none">No public rating found</div>';
+  return '<div class="rate">' + r.map(x => `<span><b>★ ${x.v.toFixed(1)}</b> ${esc(x.s)}${x.n ? ` · ${fmtN(x.n)} reviews` : ''}</span>`).join('') + '</div>';
+};
+$('rateNote').textContent = RATE_NOTE;
+const drawEats = () => {
+  const L = $('eLoc').value, m = $('eMine').value, min = +$('eMin').value, so = $('eSort').value;
+  let list = eats.filter(e => (cu === 'All' || e.c.includes(cu)) && (!L || e.l === L) && mine(e.id, m) && (!min || (mainRate(e) && mainRate(e).v >= min)));
+  if (so === 'rate') list = list.slice().sort((a, b) => ((mainRate(b) || {v:0}).v - (mainRate(a) || {v:0}).v) || ((mainRate(b) || {n:0}).n - (mainRate(a) || {n:0}).n));
+  if (so === 'count') list = list.slice().sort((a, b) => (mainRate(b) || {n:0}).n - (mainRate(a) || {n:0}).n);
+  $('eatList').innerHTML = list.length ? list.map(e => card(e, `<div class="tags"><span class="tag loc">${e.l}</span>${e.c.map(c=>`<span class="tag">${c}</span>`).join('')}<span class="tag${e.r?' req':''}">${e.r?'Reserve for 5':'Walk-in OK'}</span></div>${rateHtml(e)}<p>${esc(e.x)}</p><div class="meta">${esc(e.h || 'Holiday hours vary; call ahead Dec 24–26')}</div>${e.u ? `<a class="book" href="${esc(e.u)}">Website / reservations</a>` : ''}${go(e.q || e.n+' '+e.l+' BC')}`)).join('') : none;
+};
+const drawGros = () => { $('groList').innerHTML = gros.map(g => card(g, `<div class="tags"><span class="tag loc">${g.l}</span></div><p>${esc(g.x)}</p><div class="meta">${esc(g.h)}</div>${go(g.q)}`)).join(''); };
+
+const all = () => [...acts, ...sights, ...trails, ...eats, ...gros];
+const drawSaved = () => {
+  const b = all().filter(i => flags(i.id).b), s = all().filter(i => flags(i.id).s && !flags(i.id).b);
+  const need = [...acts, ...sights, ...eats].filter(i => i.r && flags(i.id).s && !flags(i.id).b);
+  const ul = (a, e) => a.length ? `<ul>${a.map(i=>`<li>${esc(i.n)}${i.r && i.u && !flags(i.id).b ? ` · <a href="${esc(i.u)}">reserve</a>` : ''}</li>`).join('')}</ul>` : `<p class="empty">${e}</p>`;
+  $('badge').textContent = need.length || '';
+  $('savedBox').innerHTML =`<div><div class="big">${b.length}</div><h3>Booked</h3>${ul(b,'Nothing booked yet.')}</div><div><div class="big">${s.length}</div><h3>Saved, not booked</h3>${ul(s,'Tick "Saved" on anything you like.')}</div><div><div class="big">${need.length}</div><h3>Saved but still needs booking</h3>${ul(need,'No open reservations.')}</div>`;
+};
+const drawAll = () => { drawActs(); drawSights(); drawTrails(); drawEats(); drawGros(); drawSaved(); };
+
+document.addEventListener('change', e => {
+  const t = e.target;
+  if (t.dataset.id) {
+    const f = st[t.dataset.id] = flags(t.dataset.id); f[t.dataset.k] = t.checked;
+    if (!f.s && !f.b) delete st[t.dataset.id];
+    save(); t.closest('.item').classList.toggle('booked', !!flags(t.dataset.id).b); drawSaved();
+  } else if (['aLoc','aRes','aMine'].includes(t.id)) drawActs();
+  else if (['eLoc','eMine','eMin','eSort'].includes(t.id)) drawEats();
+  else if (['sLoc','sMine'].includes(t.id)) drawSights();
+  else if (['tLoc','tLvl','tSt','tMine'].includes(t.id)) drawTrails();
+});
+$('cuisines').addEventListener('click', e => { const c = e.target.dataset.cu; if (c) { cu = c; drawCu(); drawEats(); } });
+$('clear').addEventListener('click', () => {
+  if ($('clear').dataset.arm) { st = {}; save(); drawAll(); $('msg').textContent = 'All ticks cleared.'; delete $('clear').dataset.arm; $('clear').textContent = 'Clear all ticks'; }
+  else { $('clear').dataset.arm = 1; $('clear').textContent = 'Tap again to clear'; }
+});
+$('copy').addEventListener('click', async () => {
+  const line = i => `- ${i.n}${flags(i.id).b ? ' (booked)' : ''}`;
+  const txt = 'Sun Peaks trip, Dec 24–27\n' + all().filter(i => flags(i.id).s || flags(i.id).b).map(line).join('\n');
+  try { await navigator.clipboard.writeText(txt); $('msg').textContent = 'Copied.'; } catch (e) { $('msg').textContent = 'Copy was blocked by the browser.'; }
+});
+addEventListener('claude:export', e => {
+  const row = a => ({Name:a.n, Location:a.l, Hours:a.h, Booking:a.r?'Book ahead':'None', 'Booking link':a.u||'', Notes:a.x, Map:M(a.q), Saved:flags(a.id).s?'yes':'', Booked:flags(a.id).b?'yes':''});
+  e.detail.setRows('#actList', acts.map(row));
+  e.detail.setRows('#sightList', sights.map(row));
+  e.detail.setRows('#trailList', trails.map(t => ({Trail:t.n, Location:t.l, Distance:t.d, Difficulty:t.lv, Status:t.o, Hours:t.h, Rules:t.ru, Notes:t.x, Info:t.u, Trailhead:M(t.q), Saved:flags(t.id).s?'yes':''})));
+  e.detail.setRows('#eatList', eats.map(x => ({Restaurant:x.n, Location:x.l, Cuisine:x.c.join(', '), Booking:x.r?'Reserve':'Walk-in', Notes:x.x, Map:M(x.n+' '+x.l+' BC'), Saved:flags(x.id).s?'yes':'', Booked:flags(x.id).b?'yes':''})));
+});
+/* ---- live roads & weather, straight from public APIs (DriveBC Open511, Environment Canada, Open-Meteo) ---- */
+const LK = 'spTripLive2';
+let live = {};
+try { live = JSON.parse(localStorage.getItem(LK) || '{}') || {}; } catch (e) {}
+const saveLive = () => { try { localStorage.setItem(LK, JSON.stringify(live)); } catch (e) {} };
+const ago = t => { const m = Math.round((Date.now() - t) / 60000); return m < 1 ? 'just now' : m < 60 ? m + ' min ago' : Math.round(m / 60) + ' h ago'; };
+const fmtTime = t => new Date(t).toLocaleString(undefined, {weekday:'short', hour:'numeric', minute:'2-digit'});
+const ymd = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+
+/* Route segments, worked out from where DriveBC places each event */
+const SEGS = [
+  {k:'h1w', n:'Hwy 1 · Vancouver to Hope'},
+  {k:'coq', n:'Hwy 5 Coquihalla · Hope to Merritt'},
+  {k:'h5m', n:'Hwy 5 · Merritt to Kamloops'},
+  {k:'sp',  n:'Kamloops to Sun Peaks (Hwy 5 N, Tod Mountain / Sun Peaks Rd)'},
+  {k:'h1e', n:'Hwy 1 · Kamloops to Revelstoke (optional)'}
+];
+const segOf = ev => {
+  const road = (ev.roads && ev.roads[0] && ev.roads[0].name) || '';
+  const pts = ev.geography && (ev.geography.type === 'Point' ? [ev.geography.coordinates] : ev.geography.coordinates);
+  const p = Array.isArray(pts) && Array.isArray(pts[0]) ? pts[0] : null;
+  if (!p) return null;
+  const [lon, lat] = p;
+  if (/sun peaks|tod mountain|heffley/i.test(road)) return 'sp';
+  if (/^highway 5$/i.test(road)) {
+    if (lat < 49.33) return null;
+    if (lat < 50.12) return 'coq';
+    if (lat < 50.70) return 'h5m';
+    if (lat < 51.0) return 'sp';
+    return null;
+  }
+  if (/^highway 1$/i.test(road)) {
+    if (lon < -121.35 && lat < 49.45 && lon > -123.3) return 'h1w';
+    if (lon > -120.45 && lon < -118.15 && lat > 50.5) return 'h1e';
+  }
+  return null;
+};
+/* when does the event start? (Open511 schedule intervals look like "2026-12-21T22:00/2026-12-23T05:00") */
+const startsAt = ev => { const iv = ev.schedule && ev.schedule.intervals && ev.schedule.intervals[0]; const t = iv ? Date.parse(String(iv).split('/')[0]) : NaN; return isNaN(t) ? 0 : t; };
+const classify = ev => {
+  const st = ((ev.roads || []).map(r => r.state || '').join(' ')).toUpperCase();
+  const txt = (ev.description || '').toLowerCase();
+  const type = String(ev.event_type || '');
+  if (startsAt(ev) > Date.now() + 12 * 3600e3) return 'upcoming';
+  const fullClosed = /(^|\s)CLOSED(\s|$)/.test(st) || /\b(road|highway) (is )?closed\b|full closure|closed in both directions|closed (north|south|east|west)bound/.test(txt);
+  if (/avalanche control/.test(txt)) return 'severe';
+  if (fullClosed) return type === 'CONSTRUCTION' ? 'caution' : 'severe';   /* planned roadwork closures come with detours */
+  if (type === 'INCIDENT' && ev.severity === 'MAJOR') return 'severe';
+  if (/SOME_LANES_CLOSED|SINGLE_LANE|ALTERNATING/.test(st) || /single lane alternating|alternating traffic|chain-?up|major delays/.test(txt) || ev.severity === 'MAJOR' || ev.severity === 'MODERATE') return 'caution';
+  return 'info';
+};
+const tidy = s => String(s || '').replace(/\s*Last update:.*$/i, '').trim();
+
+const getJSON = async url => { const r = await fetch(url, {cache:'no-store', signal: AbortSignal.timeout(12000)}); if (!r.ok) throw new Error(r.status + ' from ' + new URL(url).hostname); return r.json(); };
+const O511 = 'https://api.open511.gov.bc.ca/events?format=json&status=ACTIVE&limit=500';
+
+let busy = false;
+const refresh = async manual => {
+  if (busy) return;
+  busy = true; $('liveBtn').disabled = true; $('liveBtn').textContent = 'Updating…';
+  const errs = [];
+  const now = new Date(), today = ymd(now);
+  let start = today <= '2026-12-24' ? '2026-12-24' : today;
+  const s0 = new Date(start + 'T12:00:00'); const e0 = new Date(s0); e0.setDate(e0.getDate() + 3);
+  const lat = PLACES.map(p => p.lat).join(','), lon = PLACES.map(p => p.lon).join(',');
+  const [roadsR, localR, alertsR, dailyR, hourlyR] = await Promise.allSettled([
+    Promise.all([getJSON(O511 + '&road_name=Highway%201'), getJSON(O511 + '&road_name=Highway%205')]),
+    getJSON(O511 + '&bbox=-120.4,50.65,-119.8,51.0'),
+    getJSON('https://api.weather.gc.ca/collections/weather-alerts/items?f=json&lang=en&limit=100&bbox=-122.6,49.0,-117.8,51.3'),
+    getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&daily=weather_code,temperature_2m_max,temperature_2m_min,snowfall_sum,precipitation_probability_max&timezone=America%2FVancouver&start_date=${start}&end_date=${ymd(e0)}`),
+    getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,weather_code&hourly=snowfall&forecast_hours=12&timezone=America%2FVancouver`)
+  ]);
+  const res = {t: Date.now(), segs: {}, alerts: [], warns: [], snow12: [], errs};
+  SEGS.forEach(s => res.segs[s.k] = []);
+  const evs = [];
+  if (roadsR.status === 'fulfilled') roadsR.value.forEach(j => evs.push(...(j.events || []))); else errs.push('DriveBC highways');
+  if (localR.status === 'fulfilled') evs.push(...(localR.value.events || [])); else errs.push('DriveBC local roads');
+  const seen = new Set();
+  evs.forEach(ev => {
+    if (!ev || seen.has(ev.id)) return; seen.add(ev.id);
+    const k = segOf(ev); if (!k) return;
+    let lvl = classify(ev);
+    const type = String(ev.event_type || '').replace(/_/g, ' ').toLowerCase();
+    const item = {id: ev.id, lvl, type: lvl === 'upcoming' ? 'upcoming ' + type : type, text: tidy(ev.description), upd: ev.updated};
+    res.segs[k].push(item);
+    /* optional Revelstoke leg: listed road by road, but no banner unless it's a closure or avalanche control (shown yellow) */
+    if (k === 'h1e') { if (lvl !== 'severe') return; lvl = 'caution'; }
+    if (lvl === 'severe' || lvl === 'caution') res.alerts.push({id: ev.id, lvl, where: SEGS.find(s => s.k === k).n, text: item.text});
+  });
+  if (alertsR.status === 'fulfilled') {
+    const nowIso = new Date().toISOString(), wseen = new Set();
+    (alertsR.value.features || []).forEach(f => {
+      const p = f.properties || {};
+      if (p.province && p.province !== 'BC') return;
+      if (p.status_en === 'ended' || (p.expiration_datetime && p.expiration_datetime < nowIso)) return;
+      const key = p.alert_name_en + '|' + p.feature_name_en; if (wseen.has(key)) return; wseen.add(key);
+      const lvl = p.alert_type === 'warning' ? 'severe' : 'caution';
+      res.warns.push({lvl, name: p.alert_name_en, where: p.feature_name_en, text: String(p.alert_text_en || '').split('\n')[0]});
+      res.alerts.push({id: 'eccc:' + key, lvl, where: p.feature_name_en, text: (p.alert_name_en || 'Weather alert') + ': ' + String(p.alert_text_en || '').split('\n')[0]});
+    });
+  } else errs.push('Environment Canada alerts');
+  if (hourlyR.status === 'fulfilled') {
+    const arr = Array.isArray(hourlyR.value) ? hourlyR.value : [hourlyR.value];
+    arr.forEach((h, i) => {
+      const cm = Math.round(((h.hourly && h.hourly.snowfall) || []).reduce((a, b) => a + (b || 0), 0));
+      const nowTxt = h.current ? `${Math.round(h.current.temperature_2m)}°C, ${code(h.current.weather_code).toLowerCase()}` : '';
+      res.snow12.push({n: PLACES[i].n, cm, now: nowTxt});
+      if (cm >= 15 && i !== 1) res.alerts.push({id: 'snow:' + PLACES[i].n + ':' + today, lvl: 'severe', where: PLACES[i].n, text: `Heavy snow: about ${cm} cm forecast in the next 12 hours`});
+      else if (cm >= 5) res.alerts.push({id: 'snowc:' + PLACES[i].n + ':' + today, lvl: 'caution', where: PLACES[i].n, text: `About ${cm} cm of snow forecast in the next 12 hours`});
+    });
+  } else errs.push('Open-Meteo now/12 h');
+  if (dailyR.status === 'fulfilled') {
+    const arr = Array.isArray(dailyR.value) ? dailyR.value : [dailyR.value];
+    const d0 = arr[0].daily;
+    wxData = {asOf: 'live, updated ' + fmtTime(Date.now()), days: d0.time, places: arr.map((x, i) => ({n: PLACES[i].n, c: x.daily.weather_code, hi: x.daily.temperature_2m_max, lo: x.daily.temperature_2m_min, sn: x.daily.snowfall_sum.map(v => Math.round(v * 10) / 10), p: x.daily.precipitation_probability_max, now: res.snow12[i] && res.snow12[i].now}))};
+    res.wx = wxData;
+  } else { errs.push('Open-Meteo forecast'); if (live.wx) res.wx = live.wx; }
+  res.ok = errs.length < 5;
+  if (res.ok) { live = res; saveLive(); }
+  busy = false; $('liveBtn').disabled = false; $('liveBtn').textContent = 'Refresh now';
+  drawLive(!res.ok ? (live.t ? 'Could not reach the live sources. Showing the last update.' : 'Could not reach the live sources. No prior update is available.') : '');
+  if (res.ok) notifyNew();
+};
+
+const drawLive = msg => {
+  if (live.wx) wxData = live.wx;
+  drawWx();
+  if (!live.t) { $('liveStatus').textContent = msg || 'Waiting for the first live update…'; return; }
+  $('liveStatus').textContent = (msg ? msg + ' ' : '') + `Updated ${fmtTime(live.t)} (${ago(live.t)}).` + (live.errs && live.errs.length ? ` Not reached: ${live.errs.join(', ')}.` : '');
+  const al = live.alerts || [];
+  const sevOrder = a => a.lvl === 'severe' ? 0 : 1;
+  const head = al.length ? al.slice().sort((a, b) => sevOrder(a) - sevOrder(b)).map(a => `<div class="al${a.lvl === 'severe' ? ' severe' : ''}"><b>${esc(a.where)}</b>${esc(a.text)}</div>`).join('')
+    : `<div class="al" style="border-left-color:var(--teal);background:none">${live.errs?.length ? 'No route alerts in the available data. Some sources could not be checked.' : 'No route alerts reported in the last check.'}</div>`;
+  const segs = SEGS.map(s => { const list = (live.segs && live.segs[s.k]) || []; const unavailable = live.errs?.includes('DriveBC highways') || (s.k === 'sp' && live.errs?.includes('DriveBC local roads')); return `<div class="seg"><span>${esc(s.n)}</span><span>${list.length ? list.map(i => `${i.lvl === 'severe' ? '<b style="color:#d11a2a">' : i.lvl === 'caution' ? '<b>' : '<span>'}${esc(i.type)}</${i.lvl === 'severe' || i.lvl === 'caution' ? 'b' : 'span'}>: ${esc(i.text)}`).join('<br>') : unavailable ? 'DriveBC data unavailable for part or all of this segment' : 'No DriveBC events reported in the last check'}</span></div>`; }).join('');
+  const snow = (live.snow12 || []).map(s => `${esc(s.n)} ${s.cm} cm`).join(' · ');
+  $('liveOut').innerHTML = head + `<h3 style="margin-top:14px">Road by road</h3>${segs}` + (snow ? `<p class="note">Snow in the next 12 h: ${snow}</p>` : '') + '<p class="note">Sources: DriveBC Open511, Environment Canada alerts, Open-Meteo. Check the DriveBC map and cameras before you set off.</p>';
+  showAlerts();
+};
+
+const showAlerts = () => {
+  const al = live.alerts || [];
+  const sev = al.some(a => a.lvl === 'severe') ? 'severe' : al.length ? 'caution' : '';
+  const bar = $('alertBar');
+  if (sev) {
+    const top = al.find(a => a.lvl === 'severe') || al[0];
+    const short = top.text.length > 110 ? top.text.slice(0, 107).replace(/\s+\S*$/, '') + '…' : top.text;
+    bar.textContent = (sev === 'severe' ? 'Road alert: ' : 'Heads up: ') + top.where + ': ' + short + (al.length > 1 ? `  (+${al.length - 1} more)` : '') + `  · ${ago(live.t)}  ›`;
+    bar.className = 'alertbar' + (sev === 'caution' ? ' caution' : '');
+    bar.hidden = false; $('rbadge').textContent = '!';
+  } else { bar.hidden = true; $('rbadge').textContent = ''; }
+};
+
+/* phone notifications (shown by the installed app; Android can also check in the background) */
+const NK = 'spTripNotified';
+const notifyNew = async () => {
+  if (!('Notification' in window) || Notification.permission !== 'granted') return;
+  let done = [];
+  try { done = JSON.parse(localStorage.getItem(NK) || '[]'); } catch (e) {}
+  const fresh = (live.alerts || []).filter(a => a.lvl === 'severe' && !done.includes(a.id));
+  if (!fresh.length) return;
+  try {
+    const reg = await navigator.serviceWorker.ready;
+    fresh.slice(0, 3).forEach(a => reg.showNotification('Road alert: ' + a.where, {body: a.text.slice(0, 180), tag: a.id, icon: 'icon-192.png', badge: 'icon-192.png', data: {url: './#weather'}}));
+  } catch (e) {}
+  try { localStorage.setItem(NK, JSON.stringify(done.concat(fresh.map(a => a.id)).slice(-200))); } catch (e) {}
+};
+const drawNotifBtn = () => {
+  const b = $('notifBtn');
+  if (!('Notification' in window) || !('serviceWorker' in navigator)) { b.textContent = 'Phone alerts: add to Home Screen first'; b.disabled = true; return; }
+  if (Notification.permission === 'granted') { b.textContent = 'Phone alerts on'; b.disabled = true; }
+  else if (Notification.permission === 'denied') { b.textContent = 'Alerts blocked in settings'; b.disabled = true; }
+};
+$('notifBtn').addEventListener('click', async () => {
+  try {
+    const p = await Notification.requestPermission();
+    if (p === 'granted') {
+      const reg = await navigator.serviceWorker.ready;
+      await reg.showNotification('Sun Peaks trip alerts are on', {body: 'The app checks for severe alerts while it’s open. Background road checks depend on browser support.', icon: 'icon-192.png'});
+      if ('periodicSync' in reg) { try { await reg.periodicSync.register('roads', {minInterval: 60 * 60 * 1000}); } catch (e) {} }
+      notifyNew();
+    }
+  } catch (e) {}
+  drawNotifBtn();
+});
+$('liveBtn').addEventListener('click', () => refresh(true));
+drawNotifBtn();
+drawLive();
+refresh(false);
+const ticker = setInterval(() => { if (!document.hidden) refresh(false); else if (live.t) showAlerts(); }, 10 * 60e3);
+document.addEventListener('visibilitychange', () => { if (!document.hidden && (!live.t || Date.now() - live.t > 5 * 60e3)) refresh(false); });
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+
+const tabs = ['itinerary','activities','sights','trails','eat','groceries','weather','saved'];
+const mq = matchMedia('(max-width:700px)');
+const route = jump => {
+  const h = location.hash.slice(1), cur = tabs.includes(h) ? h : 'itinerary';
+  const app = mq.matches;
+  document.body.classList.toggle('app', app);
+  document.body.classList.toggle('home', cur === 'itinerary');
+  tabs.forEach(t => document.getElementById(t).classList.toggle('on', t === cur));
+  document.querySelectorAll('nav a').forEach(a => { if (app && a.getAttribute('href') === '#' + cur) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+  if (app && jump) scrollTo(0, 0);
+};
+addEventListener('hashchange', () => route(true));
+mq.addEventListener('change', () => route(false));
+drawCu(); drawAll(); route(false);
+}
+</script>
+</body>
+</html>

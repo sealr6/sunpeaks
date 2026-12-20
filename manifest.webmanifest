@@ -1,0 +1,16 @@
+{
+  "name": "Sun Peaks Christmas trip",
+  "short_name": "Sun Peaks",
+  "description": "Itinerary, activities, trails, food and live road alerts for Dec 24–27, 2026.",
+  "start_url": "./#itinerary",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#12343b",
+  "theme_color": "#12343b",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
