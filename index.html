@@ -43,7 +43,11 @@ nav .scroll{display:flex;gap:4px;max-width:1240px;margin:0 auto;padding:6px max(
 nav a{padding:10px 14px;border-radius:8px;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;white-space:nowrap}
 nav a:hover,nav a:focus-visible{background:var(--bg)}
 .scroll{overflow-x:auto}.scroll a{flex:none}
-.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;align-items:start}
+details.day.fold{padding:12px 18px}
+details.day.fold>summary .d,details.day.fold>summary h3{grid-column:1}
+details.day.fold>summary h3{margin:2px 0 0}
+details.day.fold[open]>summary{margin-bottom:12px}
 .day{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
 .day .d{font-size:14px;color:var(--red);font-weight:600}
 .day h3{margin:4px 0 12px}
@@ -508,7 +512,7 @@ const days = [
     ['Afternoon','BC-5 S and BC-1 W back to Vancouver before dark (sunset ~4:20)']]}
 ];
 const now = new Date(), todayIdx = now.getFullYear() === 2026 && now.getMonth() === 11 ? now.getDate() - 24 : -1;
-document.getElementById('days').innerHTML = days.map((x, i) => `<article class="day${i===todayIdx?' today':''}"><div class="d">${x.d}</div><h3>${x.t}</h3><ol>${x.s.map(([a,b])=>`<li><span>${a}</span>${b}</li>`).join('')}</ol></article>`).join('');
+document.getElementById('days').innerHTML = days.map((x, i) => `<details class="day fold${i===todayIdx?' today':''}"${i===todayIdx?' open':''}><summary><div class="d">${x.d}</div><h3>${x.t}</h3></summary><ol>${x.s.map(([a,b])=>`<li><span>${a}</span>${b}</li>`).join('')}</ol></details>`).join('');
 
 const acts = [
   {id:'a-santa',n:'Santa Visits Sun Peaks',l:'Sun Peaks',r:0,h:'Dec 24, 4:00–6:30 PM',x:'Santa tours the village on a fire truck. Lines up with check-in.',q:'Sun Peaks Village'},
