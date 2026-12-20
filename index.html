@@ -97,6 +97,83 @@ button[aria-pressed=true]{background:var(--red);color:var(--onred);border-color:
 .go{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:auto}
 .go a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 @media(max-width:700px){.stay{grid-template-columns:minmax(0,1fr)}}
+/* route timeline */
+.route{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:18px}
+.rhead{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:flex-start;justify-content:space-between}
+.rhead p{margin:4px 0 0;max-width:60ch}
+.stops{list-style:none;margin:14px 0 0;padding:0}
+.stops li{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:0 12px}
+.stops .km{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums;padding-top:2px;text-align:right}
+.stops .body{position:relative;padding:0 0 14px 20px;border-left:3px solid var(--line)}
+.stops li:last-child .body{border-left-color:transparent;padding-bottom:0}
+.stops .stop .body::before{content:"";position:absolute;left:-9px;top:3px;width:15px;height:15px;border-radius:50%;background:var(--card);border:3px solid var(--red)}
+.stops .stop.main .body::before{background:var(--red)}
+.stops .stop b{display:block;font-family:"Josefin Sans",Inter,sans-serif;font-size:18px;line-height:1.2}
+.stops .stop p,.stops .leg p{margin:2px 0 0;font-size:15px}
+.stops .leg .body{border-left-style:dashed;padding-top:2px;padding-bottom:16px}
+.stops .leg p{color:var(--mute);font-size:14px}
+.stops .acts{display:flex;flex-wrap:wrap;gap:0 16px}
+.stops .acts a{display:inline-flex;align-items:center;min-height:40px;font-weight:600;font-size:15px}
+.chip{display:inline-block;font-size:13px;font-weight:600;padding:2px 9px;border-radius:99px;margin:2px 6px 2px 0;text-decoration:none}
+.chip.ok{background:light-dark(#dff3e6,#0f3320);color:light-dark(#145c2e,#8fe0aa)}
+.chip.cau{background:light-dark(#fff1bf,#3a3005);color:light-dark(#5e4700,#ffd95a)}
+.chip.sev{background:#b3121f;color:#fff}
+.chip.na{background:var(--bg);color:var(--mute);border:1px solid var(--line)}
+.chip.warn{background:none;color:var(--red);border:1px solid currentColor}
+/* emergency */
+.sos{border-left:5px solid #b3121f}
+.sos h3{margin-bottom:4px}
+.sosgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:12px 0}
+.sosbig{display:flex;flex-direction:column;justify-content:center;min-height:64px;padding:10px 14px;border-radius:10px;background:#b3121f;color:#fff;text-decoration:none;font-size:14px;font-weight:600}
+.sosbig b{font:700 26px/1.1 "Josefin Sans",Inter,sans-serif}
+.sosbig.alt2{background:var(--deep);color:#fff}
+.soslist{margin:0;font-size:15px}
+.soslist dt{font-weight:600;margin-top:12px;color:var(--mute);font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+.soslist dd{margin:4px 0 0}
+.soslist a{font-weight:600;white-space:nowrap}
+.warnt{color:var(--red);font-weight:600}
+@media(max-width:700px){.sosgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.sosbig{padding:8px 10px;font-size:12px}.sosbig b{font-size:22px}}
+/* collapsible sections */
+details.fold>summary,details.fold2>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;min-height:44px}
+details.fold>summary::-webkit-details-marker,details.fold2>summary::-webkit-details-marker{display:none}
+details.fold>summary::after,details.fold2>summary::after{content:"";grid-column:2;grid-row:1/span 2;width:9px;height:9px;margin:0 6px 4px;border-right:2.5px solid var(--mute);border-bottom:2.5px solid var(--mute);transform:rotate(45deg)}
+details[open].fold>summary::after,details[open].fold2>summary::after{transform:rotate(-135deg);margin-bottom:-4px}
+details.fold>summary h3{grid-column:1}
+.sumline{grid-column:1;font-size:14px;color:var(--mute)}
+details[open].fold>summary .sumline{display:none}
+details.fold[open]>summary{margin-bottom:6px}
+details.fold2{border-top:1px solid var(--line);margin-top:12px}
+details.fold2>summary{font-weight:600;font-size:15px;color:var(--teal)}
+/* snow timing */
+.sngrid{overflow-x:auto;margin:8px 0 4px}
+.sngrid table{border-collapse:separate;border-spacing:2px;font-size:12px}
+.sngrid th{font-weight:600;color:var(--mute);text-align:left;white-space:nowrap;padding:0 2px}
+.sngrid th.pl{font-size:13px;color:var(--ink);position:sticky;left:0;background:var(--card);min-width:8.2em;padding-right:6px;line-height:1.2}
+.sngrid th.pl small{display:block;font-weight:400;font-size:12px}
+.sngrid td{width:22px;min-width:22px;height:28px;border-radius:3px;background:var(--bg)}
+.sngrid td.f,.snleg i.f{background:#d3e9ff}
+.sngrid td.l,.snleg i.l{background:#8cc4f5}
+.sngrid td.m,.snleg i.m{background:#3f86d6}
+.sngrid td.h,.snleg i.h{background:#173f8a}
+.sngrid td.r,.snleg i.r{background:repeating-linear-gradient(45deg,#8e9aa3 0 2px,transparent 2px 6px),var(--bg)}
+.sngrid td.you{outline:3px solid var(--red);outline-offset:-2px}
+.snleg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mute);margin:6px 0}
+.snleg span{display:inline-flex;align-items:center;gap:5px}
+.snleg i{display:inline-block;width:14px;height:14px;border-radius:3px;border:1px solid var(--line)}
+.snhead{font-size:15px;margin:8px 0;padding:10px 14px;border-radius:8px;background:var(--bg)}
+.snsum{margin:6px 0 0;padding:0;list-style:none;font-size:14px;display:grid;gap:4px}
+.snsum b{font-weight:600}
+/* cameras */
+#camHead{margin:4px 0 4px}
+.camgrp{margin:14px 0 8px}
+.camgrp h4{font:600 16px/1.3 Inter,sans-serif;margin:0 0 8px}
+.cams{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.cam{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--ink);display:flex;flex-direction:column}
+.cam img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:var(--bg)}
+.cam .off{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;padding:12px;text-align:center;font-size:14px;color:var(--mute);background:var(--bg)}
+.cam span{padding:8px 10px;font-size:14px}
+.cam span b{display:block;font-size:15px}
+@media(max-width:700px){.cams{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.cam span{font-size:13px;padding:6px 8px}.stops li{grid-template-columns:4.4em minmax(0,1fr)}}
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
 .item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px}
@@ -246,6 +323,47 @@ nav .s{display:none}
       <a id="stayDrive" href="https://www.google.com/maps/dir/?api=1&amp;origin=Vancouver%20BC&amp;destination=Woodhaven%20Sun%20Peaks%20BC&amp;travelmode=driving">Drive from Vancouver</a>
     </div>
   </div>
+  <details class="route fold" id="route">
+    <summary><h3>The drive, stop by stop</h3><span class="sumline" id="routeSum"></span></summary>
+    <div class="rhead">
+      <div>
+        <p class="note">Distances and times are approximate, from the start, with no stops and normal winter roads. Road status comes from the live DriveBC check on the Roads tab. <a href="#snowtime">Hour-by-hour snow on the drive ›</a></p>
+      </div>
+      <div class="ctl" role="group" aria-label="Direction" style="margin:0">
+        <button type="button" data-dir="go" id="dirGo">Dec 24 · to Sun Peaks</button>
+        <button type="button" data-dir="back" id="dirBack">Dec 27 · home</button>
+      </div>
+    </div>
+    <ol class="stops" id="stops"></ol>
+  </details>
+  <div class="route sos" id="sos">
+    <h3>Emergency &amp; help</h3>
+
+    <div class="sosgrid">
+      <a class="sosbig" href="tel:911"><b>911</b>Police, fire, ambulance</a>
+      <a class="sosbig alt2" href="tel:*222"><b>*222</b>BCAA roadside help (from a cell)</a>
+      <a class="sosbig alt2" href="tel:811"><b>811</b>HealthLink BC nurse, 24/7</a>
+    </div>
+    <details class="fold2" id="sosMore">
+    <summary>Hospitals, roadside, rental and other numbers</summary>
+    <p class="note">Saved in the app, so it works with no signal. Cell coverage on the Coquihalla can be unreliable (BC government advisory) and there are no roadside call boxes. Numbers checked Dec 19, 2026 on official pages unless marked.</p>
+    <dl class="soslist">
+      <dt>Roads</dt>
+      <dd><a href="tel:18005504997">1-800-550-4997</a> DriveBC road conditions line<br><a href="tel:18882682222">1-888-268-2222</a> BCAA roadside (BC) · <a href="tel:18002224357">1-800-222-4357</a> (North America)</dd>
+      <dt>Hospitals (emergency departments)</dt>
+      <dd><b>Royal Inland Hospital, Kamloops</b>: nearest ER to Sun Peaks, open 24 h. 311 Columbia St. <a href="tel:12503745111">250-374-5111</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;destination=Royal%20Inland%20Hospital%20Kamloops">Directions</a></dd>
+      <dd><b>Fraser Canyon Hospital, Hope</b>: 24/7 emergency. 1275 7th Ave. <a href="tel:16048695656">604-869-5656</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;destination=Fraser%20Canyon%20Hospital%20Hope%20BC">Directions</a></dd>
+      <dd><b>Nicola Valley Hospital, Merritt</b>: 3451 Voght St. <a href="tel:12503782242">250-378-2242</a>. <span class="warnt">Its ER closed temporarily at least 10 times in 2026, with patients sent to Kamloops. Call first, or go on to Royal Inland if it's not urgent.</span></dd>
+      <dt>In Sun Peaks</dt>
+      <dd><b>Sun Peaks Community Health Centre</b>, 3115 Creekside Way. <a href="tel:17786440635">778-644-0635</a>. Unconfirmed: one listing says Mon–Wed 9 AM–12 PM only, by appointment; no holiday hours posted. Don't count on it: use 811 or Royal Inland.</dd>
+      <dd><b>Resort Patrol dispatch</b> (on-mountain emergencies) <a href="tel:12505785521">250-578-5521</a> · <b>Guest Services</b> <a href="tel:12505785474">250-578-5474</a></dd>
+      <dt>Our rental</dt>
+      <dd><b>3 Peaks Rentals</b>, 3170 Creekside Way, Sun Peaks. <a href="tel:12503197902">250-319-7902</a> · <a href="mailto:bookings@3peaksrentals.com">bookings@3peaksrentals.com</a> (email from the resort directory). No after-hours line is posted, so ask for one at check-in.</dd>
+      <dt>Other</dt>
+      <dd>BC Poison Control <a href="tel:18005678911">1-800-567-8911</a> · Kamloops RCMP non-emergency <a href="tel:12508283000">250-828-3000</a> (Mon–Fri 8:30–4:30; Sun Peaks is likely served by Kamloops RCMP, not confirmed) · Avalanche conditions: <a href="https://avalanche.ca">avalanche.ca</a></dd>
+    </dl>
+    </details>
+  </div>
   <div class="days" id="days"></div>
 </div></section>
 
@@ -320,12 +438,25 @@ nav .s{display:none}
     <p class="note">Updates by itself every 10 minutes while the app is open. Works offline with the last update it got.</p>
     <div id="liveOut"></div>
   </div>
+  <details class="route fold" id="snowtime">
+    <summary><h3>Snow on the road, hour by hour</h3><span class="sumline" id="snSum">Waiting for the forecast</span></summary>
+    <p class="note">When snow is forecast at each point on the route, 5 AM to 9 PM. On driving days, pick when you leave; red outlines show roughly when you'll pass each point (driving time only, so add your stops).</p>
+    <div class="ctl" role="group" aria-label="Day" id="snDays" style="margin:10px 0 8px"></div>
+    <div class="ctl" style="margin-bottom:6px"><label for="snDep" id="snDepL">Leaving</label><select id="snDep"></select></div>
+    <div id="snOut"></div>
+  </details>
+  <details class="route fold" id="camFold">
+  <summary><h3 id="camHead">Highway cameras</h3><span class="sumline">13 live DriveBC pictures, Chilliwack to Kamloops</span></summary>
+  <p class="note">Live DriveBC camera pictures along our route, in driving order from Vancouver. DriveBC updates them about every 10–20 minutes; they reload when you tap Refresh now. They need signal and won't show offline. Tap a picture to open it on DriveBC.</p>
+  <div id="cams"></div>
+  </details>
   <h3 id="wxHead">Forecast</h3>
   <div class="wx" id="wx"></div>
   <p class="note">Winter tires (M+S or mountain snowflake) are required on the Coquihalla and the Sun Peaks road Oct 1 – Mar 31.</p>
   <div class="links">
     <a href="https://www.drivebc.ca/">DriveBC map &amp; events</a>
     <a href="https://www.drivebc.ca/cameras">DriveBC highway cameras</a>
+    <a href="#sos">Emergency numbers</a>
     <a href="https://open-meteo.com/en/docs#latitude=50.8838&amp;longitude=-119.8857&amp;timezone=America%2FVancouver">Open-Meteo, Sun Peaks</a>
     <a href="https://weather.gc.ca/">Environment Canada warnings</a>
   </div>
@@ -759,12 +890,13 @@ const refresh = async manual => {
   let start = today <= '2026-12-24' ? '2026-12-24' : today;
   const s0 = new Date(start + 'T12:00:00'); const e0 = new Date(s0); e0.setDate(e0.getDate() + 3);
   const lat = PLACES.map(p => p.lat).join(','), lon = PLACES.map(p => p.lon).join(',');
-  const [roadsR, localR, alertsR, dailyR, hourlyR] = await Promise.allSettled([
+  const [roadsR, localR, alertsR, dailyR, hourlyR, snowR] = await Promise.allSettled([
     Promise.all([getJSON(O511 + '&road_name=Highway%201'), getJSON(O511 + '&road_name=Highway%205')]),
     getJSON(O511 + '&bbox=-120.4,50.65,-119.8,51.0'),
     getJSON('https://api.weather.gc.ca/collections/weather-alerts/items?f=json&lang=en&limit=100&bbox=-122.6,49.0,-117.8,51.3'),
     getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&daily=weather_code,temperature_2m_max,temperature_2m_min,snowfall_sum,precipitation_probability_max&timezone=America%2FVancouver&start_date=${start}&end_date=${ymd(e0)}`),
-    getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,weather_code&hourly=snowfall&forecast_hours=12&timezone=America%2FVancouver`)
+    getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,weather_code&hourly=snowfall&forecast_hours=12&timezone=America%2FVancouver`),
+    getJSON(SN_URL)
   ]);
   const res = {t: Date.now(), segs: {}, alerts: [], warns: [], snow12: [], errs};
   SEGS.forEach(s => res.segs[s.k] = []);
@@ -811,14 +943,161 @@ const refresh = async manual => {
     wxData = {asOf: 'live, updated ' + fmtTime(Date.now()), days: d0.time, places: arr.map((x, i) => ({n: PLACES[i].n, c: x.daily.weather_code, hi: x.daily.temperature_2m_max, lo: x.daily.temperature_2m_min, sn: x.daily.snowfall_sum.map(v => Math.round(v * 10) / 10), p: x.daily.precipitation_probability_max, now: res.snow12[i] && res.snow12[i].now}))};
     res.wx = wxData;
   } else { errs.push('Open-Meteo forecast'); if (live.wx) res.wx = live.wx; }
-  res.ok = errs.length < 5;
+  if (snowR.status === 'fulfilled') {
+    const arr = Array.isArray(snowR.value) ? snowR.value : [snowR.value];
+    res.snowHrs = {t: Date.now(), time: arr[0].hourly.time, p: arr.map(x => ({s: x.hourly.snowfall.map(v => Math.round((v || 0) * 100) / 100), tc: x.hourly.temperature_2m, pr: x.hourly.precipitation}))};
+  } else { errs.push('Open-Meteo hourly snow'); if (live.snowHrs) res.snowHrs = live.snowHrs; }
+  res.ok = errs.length < 6;
   if (res.ok) { live = res; saveLive(); }
   busy = false; $('liveBtn').disabled = false; $('liveBtn').textContent = 'Refresh now';
   drawLive(!res.ok ? (live.t ? 'Could not reach the live sources. Showing the last update.' : 'Could not reach the live sources. No prior update is available.') : '');
   if (res.ok) notifyNew();
 };
 
+/* ---- route timeline (Plan tab) ---- */
+/* km and min are from Vancouver, approximate, no stops. seg = DriveBC segment key of the leg that follows */
+const STOPS = [
+  {n:'Vancouver', km:0, min:0, go:'Start. Leaving around 6–7 AM gets you over the Coquihalla in daylight and to Kamloops before stores close early.', back:'Home.'},
+  {n:'Chilliwack', km:100, min:75, go:'Optional early breakfast: Cookies Grill, just off Hwy 1, opens 5:30 AM.', back:'Almost home: about 1 h 15 to Vancouver.'},
+  {n:'Hope', km:150, min:105, main:1, eat:'Hope', go:'Main stop: breakfast, washrooms and fill up with gas. Last fuel for 115 km.', back:'Off the Coquihalla. Food, gas and washrooms.'},
+  {n:'Merritt', km:265, min:170, main:1, eat:'Merritt', go:'Gas, coffee, washrooms. Last fuel before Kamloops (85 km).', back:'Fill up here: no services for 115 km over the Coquihalla.'},
+  {n:'Kamloops', km:350, min:225, main:1, shop:1, go:'Groceries and gas before the climb. Stores close early on Christmas Eve.', back:'Gas and lunch. Last big town for 85 km.'},
+  {n:'Heffley Creek', km:372, min:245, go:'Leave Hwy 5 here and turn onto Sun Peaks Road.', back:'Turn onto Hwy 5 south toward Kamloops.'},
+  {n:'Sun Peaks · Woodhaven #12', km:405, min:280, main:1, go:'Check-in 4:00 PM.', back:'Check-out 10:00 AM.'}
+];
+/* legs between consecutive stops (same order as STOPS) */
+const LEGS = [
+  {seg:'h1w', cam:'h1w', x:'Hwy 1, busy freeway; all services.'},
+  {seg:'h1w', cam:'h1w', x:'Hwy 1 through the Fraser Valley.'},
+  {seg:'coq', cam:'coq', svc:'No services for about 115 km', x:'Coquihalla Summit, about 1,240 m: the heaviest snow. Chain-up areas at Portia and Box Canyon. Patchy cell coverage.'},
+  {seg:'h5m', cam:'h5m', svc:'No services for about 85 km', x:'High plateau near Helmer Lake, about 1,400 m. Snow and blowing snow are common.'},
+  {seg:'sp', cam:'sp', x:'Hwy 5 north out of Kamloops.'},
+  {seg:'sp', cam:'sp', svc:'No services', x:'Steep, winding mountain road. Winter tires required.'}
+];
+let dir = ymd(new Date()) >= '2026-12-26' ? 'back' : 'go';
+const hm = m => m < 60 ? m + ' min' : Math.floor(m / 60) + ' h' + (m % 60 ? ' ' + String(m % 60).padStart(2, '0') : '');
+const legStatus = k => {
+  if (!live.t) return '<span class="chip na">No live road check yet</span>';
+  if (live.errs?.includes('DriveBC highways')) return '<span class="chip na">DriveBC not reached in the last check</span>';
+  const list = ((live.segs && live.segs[k]) || []).filter(i => i.lvl === 'severe' || i.lvl === 'caution');
+  const when = ` · ${ago(live.t)}`;
+  const sv = list.find(i => i.lvl === 'severe');
+  if (sv) { const t = /avalanche/i.test(sv.text) ? 'Avalanche control' : /closed|closure/i.test(sv.text) ? 'Road closure' : 'Major ' + (sv.type || 'incident'); return `<a class="chip sev" href="#weather">${esc(t)}${list.length > 1 ? ` +${list.length - 1} more` : ''}${when} ›</a>`; }
+  if (list.length) return `<a class="chip cau" href="#weather">${list.length} caution${list.length > 1 ? 's' : ''}${when} ›</a>`;
+  return `<span class="chip ok">No problems reported${when}</span>`;
+};
+const drawRoute = () => {
+  const back = dir === 'back', total = STOPS[STOPS.length - 1];
+  const stops = back ? STOPS.slice().reverse() : STOPS, legs = back ? LEGS.slice().reverse() : LEGS;
+  $('dirGo').setAttribute('aria-pressed', !back); $('dirBack').setAttribute('aria-pressed', back);
+  const worst = ['h1w','coq','h5m','sp'].map(k => ((live.segs && live.segs[k]) || []).filter(i => i.lvl === 'severe' || i.lvl === 'caution')).flat();
+  $('routeSum').textContent = `${back ? 'Dec 27 · home' : 'Dec 24 · to Sun Peaks'} · 405 km, about 4 h 40 · ` + (!live.t ? 'no live road check yet' : live.errs?.includes('DriveBC highways') ? 'DriveBC not reached in the last check' : worst.some(i => i.lvl === 'severe') ? 'serious road problem reported, open for details' : worst.length ? `${worst.length} road caution${worst.length > 1 ? 's' : ''}` : 'no road problems reported');
+  $('stops').innerHTML = stops.map((s, i) => {
+    const km = back ? total.km - s.km : s.km, min = back ? total.min - s.min : s.min;
+    const acts = [];
+    if (s.eat) acts.push(`<a href="#eat" data-eat="${s.eat}">Breakfast &amp; coffee in ${s.eat}</a>`);
+    if (s.shop && !back) acts.push('<a href="#groceries">Grocery stores</a>');
+    const stop = `<li class="stop${s.main ? ' main' : ''}"><span class="km">${km ? `${km} km<br>${hm(min)}` : 'Start'}</span><div class="body"><b>${esc(s.n)}</b><p>${esc(back ? s.back : s.go)}</p>${acts.length ? `<div class="acts">${acts.join('')}</div>` : ''}</div></li>`;
+    const l = legs[i];
+    if (!l) return stop;
+    const d = Math.abs(stops[i + 1].km - s.km);
+    return stop + `<li class="leg"><span class="km"></span><div class="body">${legStatus(l.seg)}${l.svc ? `<span class="chip warn">${l.svc}</span>` : ''}<p>${d} km · ${esc(l.x)}</p><div class="acts"><a href="#cam-${l.cam}">Road cameras</a></div></div></li>`;
+  }).join('');
+};
+$('route').addEventListener('click', e => {
+  const b = e.target.closest('[data-dir]'); if (b) { dir = b.dataset.dir; drawRoute(); return; }
+  const a = e.target.closest('[data-eat]'); if (a) { $('eLoc').value = a.dataset.eat; drawEats(); }
+});
+
+/* ---- DriveBC cameras (Roads tab), in driving order from Vancouver ---- */
+const CAMS = [
+  {k:'h1w', n:'Hwy 1 · Vancouver to Hope', c:[[1097,'Vedder Canal Bridge','Chilliwack, looking east'],[240,'Bridal Falls','East of Chilliwack, looking east'],[231,'Hunter Creek','Just west of Hope, looking east']]},
+  {k:'coq', n:'Coquihalla · Hope to Merritt', c:[[666,'Portia chain-up','Start of the climb, looking north'],[674,'Box Canyon chain-up','Looking north'],[685,'Coquihalla Summit','Highest point, looking north'],[161,'Coquihalla Lakes','61 km south of Merritt, looking north'],[58,'Larson Hill','36 km south of Merritt, looking north'],[287,'Comstock','15 km south of Merritt, looking north']]},
+  {k:'h5m', n:'Hwy 5 · Merritt to Kamloops', c:[[56,'Helmer Lake','24 km north of Merritt, looking north'],[1056,'Logan Lake exit (336)','Looking north'],[61,'Walloper','30 km south of Kamloops, looking south']]},
+  {k:'sp', n:'Kamloops to Sun Peaks', c:[[605,'Hwy 5 at Halston Ave','Kamloops, looking north toward Sun Peaks']], more:'<a href="https://www.sunpeaksresort.com/webcams">Sun Peaks Resort webcams</a> (DriveBC has no camera on Sun Peaks Road)'}
+];
+const drawCams = () => {
+  const t = Math.floor(Date.now() / 300e3);   /* new pictures at most every 5 min */
+  $('cams').innerHTML = CAMS.map(g => `<div class="camgrp" id="cam-${g.k}"><h4>${esc(g.n)}</h4><div class="cams">${g.c.map(([id, n, d]) => `<a class="cam" href="https://www.drivebc.ca/cameras/${id}"><img src="https://www.drivebc.ca/images/${id}.jpg?t=${t}" alt="DriveBC camera: ${esc(n)}, ${esc(d)}" loading="lazy" onerror="this.outerHTML='<div class=off>Picture unavailable (no signal?)</div>'"><span><b>${esc(n)}</b>${esc(d)}</span></a>`).join('')}</div>${g.more ? `<p class="note">${g.more}</p>` : ''}</div>`).join('');
+};
+
+/* ---- hour-by-hour snow along the route (Roads tab) ---- */
+/* off = minutes from Vancouver with no stops; el = real elevation so the forecast isn't for the valley grid cell */
+const SNP = [
+  {n:'Hope', lat:49.38, lon:-121.44, el:60, off:105},
+  {n:'Coquihalla Summit', lat:49.595, lon:-121.082, el:1230, off:140},
+  {n:'Merritt', lat:50.11, lon:-120.79, el:600, off:170},
+  {n:'Helmer Lake plateau', lat:50.321, lon:-120.637, el:1385, off:190},
+  {n:'Kamloops', lat:50.67, lon:-120.33, el:350, off:225},
+  {n:'Sun Peaks', lat:50.8838, lon:-119.8857, el:1255, off:280}
+];
+const SN_URL = `https://api.open-meteo.com/v1/forecast?latitude=${SNP.map(p => p.lat)}&longitude=${SNP.map(p => p.lon)}&elevation=${SNP.map(p => p.el)}&hourly=snowfall,temperature_2m,precipitation&timezone=America%2FVancouver&start_date=2026-12-24&end_date=2026-12-27`;
+const SN_DAYS = ['2026-12-24','2026-12-25','2026-12-26','2026-12-27'];
+const SN_LBL = {h:'Heavy snow', m:'Moderate snow', l:'Light snow', f:'Flurries', r:'Rain or wet snow', '':'Dry'};
+const snLvl = (s, p, tc) => s >= 2.5 ? 'h' : s >= 1 ? 'm' : s >= 0.3 ? 'l' : s >= 0.05 ? 'f' : (p >= 0.1 && tc > -1 ? 'r' : '');
+let snDay = (() => { const t = ymd(new Date()); return SN_DAYS.includes(t) ? t : t > '2026-12-27' ? '2026-12-27' : '2026-12-24'; })();
+const snDep = {'2026-12-24': 420, '2026-12-27': 630};   /* default departures: 7:00 AM, and 10:30 AM after check-out */
+const DEP_RANGE = {'2026-12-24': [300, 720], '2026-12-27': [600, 840]};
+const clock = m => { m = ((Math.round(m) % 1440) + 1440) % 1440; const h = Math.floor(m / 60), mm = m % 60; return `${h % 12 || 12}${mm ? ':' + String(mm).padStart(2, '0') : ''} ${h < 12 ? 'AM' : 'PM'}`; };
+const drawSnow = () => {
+  const driving = snDay === '2026-12-24' || snDay === '2026-12-27', back = snDay === '2026-12-27';
+  $('snDays').innerHTML = SN_DAYS.map(d => `<button type="button" data-snday="${d}" aria-pressed="${d === snDay}">${dayLbl(d)}${d === '2026-12-24' || d === '2026-12-27' ? ' · drive' : ''}</button>`).join('');
+  $('snDep').hidden = $('snDepL').hidden = !driving;
+  if (driving) { const [a, b] = DEP_RANGE[snDay]; let o = ''; for (let m = a; m <= b; m += 30) o += `<option value="${m}"${m === snDep[snDay] ? ' selected' : ''}>Leave ${back ? 'Sun Peaks' : 'Vancouver'} ${clock(m)}</option>`; $('snDep').innerHTML = o; }
+  const d = live.snowHrs;
+  if (!d) { $('snSum').textContent = 'Waiting for the forecast'; $('snOut').innerHTML = '<p class="note">Waiting for the first live forecast. It needs signal once; after that it works offline.</p>'; return; }
+  const rows = (back ? SNP.slice().reverse() : SNP).map(p => ({...p, k: SNP.indexOf(p), at: back ? 280 - p.off : p.off}));
+  const idx = h => d.time.indexOf(`${snDay}T${String(h).padStart(2, '0')}:00`);
+  const cell = (k, h) => { const i = idx(h); if (i < 0) return null; const q = d.p[k]; return {s: q.s[i] || 0, tc: q.tc[i], lv: snLvl(q.s[i] || 0, q.pr[i] || 0, q.tc[i])}; };
+  const dep = snDep[snDay];
+  /* snow you'd drive through for a given departure: forecast at each point in the hour you pass it */
+  const exposure = m => rows.reduce((a, r) => { const c = cell(r.k, Math.floor((m + r.at) / 60)); return a + (c ? c.s : 0); }, 0);
+  let head = '';
+  if (driving) {
+    const hits = rows.map(r => { const t = dep + r.at, c = cell(r.k, Math.floor(t / 60)); return c && c.lv ? `${r.n} ~${clock(t)} (${SN_LBL[c.lv].toLowerCase()}, ${Math.round(c.tc)}°C)` : null; }).filter(Boolean);
+    const [a, b] = DEP_RANGE[snDay]; let best = dep, bestV = exposure(dep);
+    for (let m = a; m <= b; m += 30) { const v = exposure(m); if (v < bestV - 0.2) { best = m; bestV = v; } }
+    head = `<div class="snhead">${hits.length ? `<b>Leaving ${clock(dep)}, you'd likely meet snow at:</b> ${esc(hits.join(' · '))}.` : `<b>Leaving ${clock(dep)}:</b> no snow forecast at any point at the time you'd pass it.`}${best !== dep ? ` Least snow on the way: leaving around <b>${clock(best)}</b>${back ? '' : best + 225 > 900 ? ' (late for Christmas Eve grocery shopping in Kamloops)' : ''}.` : ''}</div>`;
+  }
+  const hrs = []; for (let h = 5; h <= 20; h++) hrs.push(h);
+  const grid = `<div class="sngrid"><table><thead><tr><th class="pl"></th>${hrs.map(h => `<th>${h % 3 === 0 ? clock(h * 60).replace(':00', '').replace(' AM', 'a').replace(' PM', 'p') : ''}</th>`).join('')}</tr></thead><tbody>${rows.map(r => {
+    const pass = driving ? dep + r.at : null;
+    return `<tr><th class="pl">${esc(r.n)}${driving ? `<small>you ~${clock(pass)}</small>` : ''}</th>${hrs.map(h => { const c = cell(r.k, h); if (!c) return '<td></td>'; const you = driving && Math.floor(pass / 60) === h; return `<td class="${c.lv}${you ? ' you' : ''}" title="${clock(h * 60)}: ${SN_LBL[c.lv]}${c.s ? `, ${c.s.toFixed(1)} cm` : ''}, ${Math.round(c.tc)}°C"></td>`; }).join('')}</tr>`;
+  }).join('')}</tbody></table></div>`;
+  const legend = `<div class="snleg">${['f','l','m','h','r'].map(l => `<span><i class="${l}"></i>${SN_LBL[l]}</span>`).join('')}${driving ? '<span><i style="outline:3px solid var(--red);outline-offset:-2px"></i>When you pass</span>' : ''}</div>`;
+  const sums = rows.map(r => {
+    const snowy = []; let tot = 0, peak = {s: 0, h: 0};
+    for (let h = 0; h < 24; h++) { const c = cell(r.k, h); if (!c) continue; if (c.s >= 0.05) { snowy.push(h); tot += c.s; if (c.s > peak.s) peak = {s: c.s, h}; } }
+    if (!snowy.length) return `<li><b>${esc(r.n)}</b>: no snow forecast all day</li>`;
+    const win = []; let s0 = snowy[0], p = snowy[0];
+    snowy.slice(1).concat(99).forEach(h => { if (h !== p + 1) { win.push(`${clock(s0 * 60)}–${clock((p + 1) * 60)}`); s0 = h; } p = h; });
+    return `<li><b>${esc(r.n)}</b>: snow ${win.join(', ')} · about ${tot < 1 ? '<1' : Math.round(tot)} cm over the day${peak.s >= 0.3 ? `, heaviest around ${clock(peak.h * 60)}` : ''}</li>`;
+  }).join('');
+  const far = Math.round((Date.parse(snDay + 'T12:00') - Date.now()) / 864e5);
+  $('snSum').textContent = driving ? `${dayLbl(snDay)}, leaving ${clock(dep)}: ` + (rows.filter(r => { const c = cell(r.k, Math.floor((dep + r.at) / 60)); return c && c.lv && c.lv !== 'r'; }).map(r => r.n).join(', ') || 'no snow where you\'ll be') + (rows.some(r => { const c = cell(r.k, Math.floor((dep + r.at) / 60)); return c && c.lv && c.lv !== 'r'; }) ? ' (snow)' : '')
+    : `${dayLbl(snDay)}: ` + (rows.filter(r => [...Array(24).keys()].some(h => { const c = cell(r.k, h); return c && c.s >= 0.05; })).map(r => r.n).join(', ') || 'no snow forecast on the route') + (rows.some(r => [...Array(24).keys()].some(h => { const c = cell(r.k, h); return c && c.s >= 0.05; })) ? ': some snow' : '');
+  $('snOut').innerHTML = head + grid + legend + `<ul class="snsum">${sums}</ul><p class="note">Open-Meteo forecast, updated ${ago(d.t)}${far > 2 ? `. This day is ${far} days away: the hour-by-hour timing will shift, so check again the evening before and the morning you leave` : ''}. Tap and hold a square for the amount and temperature.</p>`;
+};
+$('snowtime').addEventListener('click', e => { const b = e.target.closest('[data-snday]'); if (b) { snDay = b.dataset.snday; drawSnow(); } });
+$('snDep').addEventListener('change', e => { snDep[snDay] = +e.target.value; drawSnow(); });
+
+let rbOpen = false;
+document.addEventListener('toggle', e => { if (e.target.id === 'rbFold') rbOpen = e.target.open; }, true);
+
+/* ---- date-aware layout: what's open, and what comes first on the Plan tab ---- */
+const setupByDate = () => {
+  const t = ymd(new Date());
+  const drive = t === '2026-12-24' || t === '2026-12-27', pre = t < '2026-12-24';
+  $('route').open = pre || drive;
+  $('snowtime').open = drive;
+  $('camFold').open = drive;
+  /* at the chalet (Dec 25–26) and after the trip: day plan first, drive folded below it */
+  if (!pre && !drive) $('days').after($('route'));
+};
+setupByDate();
+
 const drawLive = msg => {
+  drawRoute(); drawCams(); drawSnow();
   if (live.wx) wxData = live.wx;
   drawWx();
   if (!live.t) { $('liveStatus').textContent = msg || 'Waiting for the first live update…'; return; }
@@ -829,7 +1108,7 @@ const drawLive = msg => {
     : `<div class="al" style="border-left-color:var(--teal);background:none">${live.errs?.length ? 'No route alerts in the available data. Some sources could not be checked.' : 'No route alerts reported in the last check.'}</div>`;
   const segs = SEGS.map(s => { const list = (live.segs && live.segs[s.k]) || []; const unavailable = live.errs?.includes('DriveBC highways') || (s.k === 'sp' && live.errs?.includes('DriveBC local roads')); return `<div class="seg"><span>${esc(s.n)}</span><span>${list.length ? list.map(i => `${i.lvl === 'severe' ? '<b style="color:#d11a2a">' : i.lvl === 'caution' ? '<b>' : '<span>'}${esc(i.type)}</${i.lvl === 'severe' || i.lvl === 'caution' ? 'b' : 'span'}>: ${esc(i.text)}`).join('<br>') : unavailable ? 'DriveBC data unavailable for part or all of this segment' : 'No DriveBC events reported in the last check'}</span></div>`; }).join('');
   const snow = (live.snow12 || []).map(s => `${esc(s.n)} ${s.cm} cm`).join(' · ');
-  $('liveOut').innerHTML = head + `<h3 style="margin-top:14px">Road by road</h3>${segs}` + (snow ? `<p class="note">Snow in the next 12 h: ${snow}</p>` : '') + '<p class="note">Sources: DriveBC Open511, Environment Canada alerts, Open-Meteo. Check the DriveBC map and cameras before you set off.</p>';
+  $('liveOut').innerHTML = head + `<details class="fold2" id="rbFold"${rbOpen ? ' open' : ''}><summary>Road by road: every DriveBC event on our route</summary>${segs}</details>` + (snow ? `<p class="note">Snow in the next 12 h: ${snow}</p>` : '') + '<p class="note">Sources: DriveBC Open511, Environment Canada alerts, Open-Meteo. Check the DriveBC map and cameras before you set off.</p>';
   showAlerts();
 };
 
@@ -889,13 +1168,16 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catc
 const tabs = ['itinerary','activities','sights','trails','eat','groceries','weather','saved'];
 const mq = matchMedia('(max-width:700px)');
 const route = jump => {
-  const h = location.hash.slice(1), cur = tabs.includes(h) ? h : 'itinerary';
+  const h = location.hash.slice(1), cur = tabs.includes(h) ? h : h.startsWith('cam-') || h === 'snowtime' ? 'weather' : 'itinerary';
   const app = mq.matches;
   document.body.classList.toggle('app', app);
   document.body.classList.toggle('home', cur === 'itinerary');
   tabs.forEach(t => document.getElementById(t).classList.toggle('on', t === cur));
   document.querySelectorAll('nav a').forEach(a => { if (app && a.getAttribute('href') === '#' + cur) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
-  if (app && jump) scrollTo(0, 0);
+  const sub = !tabs.includes(h) && h && document.getElementById(h);
+  if (sub) { if (sub.tagName === 'DETAILS') sub.open = true; const fd = sub.parentElement && sub.parentElement.closest('details'); if (fd) fd.open = true; }
+  if (sub) setTimeout(() => sub.scrollIntoView({block: 'start'}), 0);
+  else if (app && jump) scrollTo(0, 0);
 };
 addEventListener('hashchange', () => route(true));
 mq.addEventListener('change', () => route(false));
