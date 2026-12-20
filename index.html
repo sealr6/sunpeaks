@@ -92,6 +92,8 @@ button[aria-pressed=true]{background:var(--red);color:var(--onred);border-color:
 .rate b{color:light-dark(#8a5a00,#ffc94d)}
 .rate.none{color:var(--mute);font-size:14px}
 .item .rate a{display:inline;min-height:0}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+.btn2{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:8px;border:2px solid var(--red);color:var(--red);font-weight:600;text-decoration:none}
 .go{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:auto}
 .go a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 @media(max-width:700px){.stay{grid-template-columns:minmax(0,1fr)}}
@@ -511,6 +513,37 @@ const RATINGS = {
   'e-sincero': R(4.5, 604, 4.5, 20, W + '3156469/sincero-cafe')
 };
 
+/* Menu (m) and website (w) links, each loaded or seen linked from the official site, Dec 19, 2026. ml = button label */
+const PDF = 'Menu (PDF)', ORD = 'Menu & order';
+const MENUS = {
+  'e-mantles': {w:'https://www.sunpeaksgrand.com/dining/mantles-restaurant/', m:'https://www.sunpeaksresort.com/sites/default/files/2026-11/Winter_2026-27_Mantles_Menu_Dinner_Web.pdf', ml:'Dinner menu (PDF)'},
+  'e-cahilty': {w:'https://cahiltycreek.com/', m:'https://cahiltycreek.com/menu/'},
+  'e-capones': {w:'https://caponeskitchen.com/', m:'https://caponeskitchen.com/#regularmenu'},
+  'e-hounds': {w:'https://www.powderhoundssunpeaks.com/', m:'https://www.powderhoundssunpeaks.com/about-5'},
+  'e-oya': {w:'https://www.oyasunpeaks.com/', m:'https://www.oyasunpeaks.com/s/OYA-Menu-Food-and-Drinks.pdf', ml:PDF},
+  'e-mhp': {w:'https://mountainhighpizza.ca/', m:'https://direct.chownow.com/order/11122/locations/15348', ml:'Menu & order delivery'},
+  'e-fondue': {w:'https://sunpeakslodge.com/fondue-stube-menu/', m:'https://www.sunpeakslodge.com/wp-content/uploads/FS-Winter-26.27-Fondue-Menu-3-fold-half-a-legal-page.pdf', ml:PDF},
+  'e-flavors': {w:'https://flavorsofindiakamloops.ca/', m:'https://flavorsofindiakamloops.ca/s/order', ml:ORD},
+  'e-ustaad': {w:'https://www.ustaadg76.ca/', m:'https://www.ustaadg76.ca/menu'},
+  'e-maurya': {w:'https://mauryascuisine.com', m:"https://order.online/store/maurya's-rest.bar.banquet-kamloops-671165/?hideModal=true&pickup=true", ml:ORD},
+  'e-earls': {w:'https://www.earls.ca/locations/kamloops/', m:'https://earls.ca/locations/kamloops/menu/'},
+  'e-tiger': {none:true},
+  'e-mittz': {w:'https://mittzkitchen.com', m:'https://mittzkitchen.com/menu/'},
+  'e-bright': {w:'https://brighteyebrewing.com/', m:'https://brighteyebrewing.com/eat'},
+  'e-pams': {w:'https://pamskitchen.ca/', m:'https://pamskitchen.ca/menu'},
+  'e-kawakubo': {w:'https://www.kawakubo-revelstoke.com/', m:'https://www.kawakubo-revelstoke.com/menu/'},
+  'e-idiot': {w:'https://www.thevillageidiot.ca/', m:'https://www.thevillageidiot.ca/food-menu'},
+  'e-taco': {w:'https://www.thetacoclub.ca/', m:'https://www.thetacoclub.ca/food-menu'},
+  'e-begbie': {w:'https://www.mt-begbie.com/tasting-room/', m:'https://www.mt-begbie.com/wp-content/uploads/2026/06/Mt.-Begbie-Brewing-Co.-%E2%80%94-V6-Canvas-Lock-Master-CHIPS-PATCHED.pdf', ml:'Food menu (PDF)'},
+  'e-quarter': {w:'https://quartermastereatery-bc.com/', m:'https://quartermastereatery-bc.com/restaurant/', ml:'Sample menu'},
+  'r-bake': {none:true},
+  'r-mainst': {w:'https://mainstcaferevy.com/', m:'https://mainstcaferevy.com/menu'},
+  'r-terra': {w:'https://terravitakitchen.ca/', m:'https://terravitakitchen.ca/wp-content/uploads/Breakfast-Menu-September-2026.pdf', ml:'Breakfast menu (PDF)', m2:'https://terravitakitchen.ca/wp-content/uploads/Lunch-Menu-September-2026.pdf', ml2:'Lunch menu (PDF)'},
+  'e-sincero': {w:'https://www.sincero.ca/', m:'https://www.sincero.ca/team-4'},
+  'e-bella': {w:'https://bellavitarevelstoke.ca/', m:'https://bellavitarevelstoke.ca/menu'},
+  'e-den': {w:'https://www.thedenrevelstoke.ca/', m:'https://order.toasttab.com/online/the-den-4102-4104-1701-coursier-ave', ml:ORD}
+};
+
 const gros = [
   {id:'g-village',n:'Village grocery store, Sun Peaks',l:'Sun Peaks',x:'Small store for top-ups (milk, snacks, forgotten items). Limited stock and higher prices.',h:'Reduced holiday hours; may close Dec 25',q:'grocery store Sun Peaks BC'},
   {id:'g-saveon',n:'Save-On-Foods, North Kamloops',l:'Kamloops',x:'North Shore location is the closest full supermarket on the road up to Sun Peaks.',h:'Early close Dec 24; closed Dec 25',q:'Save-On-Foods North Kamloops'},
@@ -583,12 +616,23 @@ const rateHtml = e => {
   return '<div class="rate">' + r.map(x => `<span><b>★ ${x.v.toFixed(1)}</b> ${esc(x.s)}${x.n ? ` · ${fmtN(x.n)} reviews` : ''}</span>`).join('') + '</div>';
 };
 $('rateNote').textContent = RATE_NOTE;
+/* Menu + website buttons for a restaurant (MENUS holds verified menu/website links by id) */
+const eatLinks = e => {
+  const m = MENUS[e.id] || {};
+  const site = m.none ? null : (m.w || e.u), menu = m.m;
+  const b = [];
+  if (menu) b.push(`<a class="book" href="${esc(menu)}">${m.ml || 'Menu'}</a>`);
+  if (m.m2) b.push(`<a class="book" href="${esc(m.m2)}">${m.ml2 || 'Menu 2'}</a>`);
+  if (site && site !== menu) b.push(`<a class="btn2" href="${esc(site)}">Website</a>`);
+  if (!b.length) return '<div class="meta">No official menu link found; use the map link to find their phone number</div>';
+  return `<div class="btns">${b.join('')}</div>`;
+};
 const drawEats = () => {
   const L = $('eLoc').value, m = $('eMine').value, min = +$('eMin').value, so = $('eSort').value;
   let list = eats.filter(e => (cu === 'All' || e.c.includes(cu)) && (!L || e.l === L) && mine(e.id, m) && (!min || (mainRate(e) && mainRate(e).v >= min)));
   if (so === 'rate') list = list.slice().sort((a, b) => ((mainRate(b) || {v:0}).v - (mainRate(a) || {v:0}).v) || ((mainRate(b) || {n:0}).n - (mainRate(a) || {n:0}).n));
   if (so === 'count') list = list.slice().sort((a, b) => (mainRate(b) || {n:0}).n - (mainRate(a) || {n:0}).n);
-  $('eatList').innerHTML = list.length ? list.map(e => card(e, `<div class="tags"><span class="tag loc">${e.l}</span>${e.c.map(c=>`<span class="tag">${c}</span>`).join('')}<span class="tag${e.r?' req':''}">${e.r?'Reserve for 5':'Walk-in OK'}</span></div>${rateHtml(e)}<p>${esc(e.x)}</p><div class="meta">${esc(e.h || 'Holiday hours vary; call ahead Dec 24–26')}</div>${e.u ? `<a class="book" href="${esc(e.u)}">Website / reservations</a>` : ''}${go(e.q || e.n+' '+e.l+' BC')}`)).join('') : none;
+  $('eatList').innerHTML = list.length ? list.map(e => card(e, `<div class="tags"><span class="tag loc">${e.l}</span>${e.c.map(c=>`<span class="tag">${c}</span>`).join('')}<span class="tag${e.r?' req':''}">${e.r?'Reserve for 5':'Walk-in OK'}</span></div>${rateHtml(e)}<p>${esc(e.x)}</p><div class="meta">${esc(e.h || 'Holiday hours vary; call ahead Dec 24–26')}</div>${eatLinks(e)}${go(e.q || e.n+' '+e.l+' BC')}`)).join('') : none;
 };
 const drawGros = () => { $('groList').innerHTML = gros.map(g => card(g, `<div class="tags"><span class="tag loc">${g.l}</span></div><p>${esc(g.x)}</p><div class="meta">${esc(g.h)}</div>${go(g.q)}`)).join(''); };
 
