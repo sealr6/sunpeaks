@@ -289,7 +289,7 @@ nav .s{display:none}
   <p class="lede">Most restaurants run reduced hours on Dec 24–26 and many close Christmas Day. Call before driving anywhere for dinner.</p>
   <div class="ctl" id="cuisines" role="group" aria-label="Cuisine"></div>
   <div class="ctl">
-    <select id="eLoc" aria-label="Location"><option value="">All locations</option><option value="Sun Peaks">Sun Peaks (near our stay)</option><option value="Kamloops">Kamloops (~50 min drive)</option><option value="Revelstoke">Revelstoke (~3 h drive)</option></select>
+    <select id="eLoc" aria-label="Location"><option value="">All locations</option><option value="Sun Peaks">Sun Peaks (near our stay)</option><option value="Kamloops">Kamloops (~50 min drive)</option><option value="Revelstoke">Revelstoke (~3 h drive)</option><option value="way">On the way: Hope &amp; Merritt</option><option value="Hope">On the way: Hope only</option><option value="Merritt">On the way: Merritt only</option></select>
     <select id="eMine" aria-label="Status"><option value="">All items</option><option value="saved">Saved only</option><option value="booked">Booked only</option></select>
     <select id="eMin" aria-label="Minimum rating"><option value="0">Any rating</option><option value="4">4.0 ★ and up</option><option value="4.5">4.5 ★ and up</option></select>
     <select id="eSort" aria-label="Sort"><option value="">Sort: by town</option><option value="rate">Sort: highest rated</option><option value="count">Sort: most reviewed</option></select>
@@ -349,6 +349,7 @@ const M = q => 'https://www.google.com/maps/search/?api=1&query=' + encodeURICom
 const STAY = 'Woodhaven Sun Peaks BC';
 const D = q => 'https://www.google.com/maps/dir/?api=1&travelmode=driving&origin=' + encodeURIComponent(STAY) + '&destination=' + encodeURIComponent(q);
 const go = q => `<div class="go"><a href="${M(q)}">Map</a><a href="${D(q)}">Directions from our stay</a></div>`;
+const goHere = q => `<div class="go"><a href="${M(q)}">Map</a><a href="https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=${encodeURIComponent(q)}">Directions from where I am</a></div>`;
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 const days = [
@@ -476,6 +477,13 @@ const eats = [
   {id:'e-begbie',n:'Mt. Begbie Brewing',l:'Revelstoke',c:['Pub'],r:0,h:'Thu–Sun 12–8 PM, closed Mon–Wed',x:'Brewery taproom with empanadas and tacos.',u:'https://www.mt-begbie.com/'},
   {id:'e-quarter',n:'Quartermaster Eatery',l:'Revelstoke',c:['Canadian'],r:1,h:'3–9 PM daily; closed Christmas Day. Listed as temporarily closed on Wanderlog; confirm',x:'Seasonal BC farm-to-table dinner.',u:'https://quartermastereatery-bc.com/'},
   {id:'r-bake',n:'The Modern Bakeshop & Cafe',l:'Revelstoke',c:['Bakery/Café','Brunch'],r:0,h:'Roughly Mon–Sat 8 AM–3 PM, closed Sun. Listed as temporarily closed on Wanderlog; confirm',x:'Popular bakery and coffee stop.',u:'https://themodernbakeshopandcafe.com/'},
+  {id:'w-hope-tims',way:1,n:'Tim Hortons, Hope',l:'Hope',c:['Quick stop','Bakery/Café'],r:0,h:'Listed 24 h with drive-thru on Tim Hortons\' site (one directory says 5 AM–10 PM). No Dec 24 hours posted; (604) 869-0072',x:'Coffee and breakfast sandwiches on the highway strip (250 Old Hope Princeton Way). Fill up with gas in Hope too: no services for 115 km over the Coquihalla.',q:'Tim Hortons 250 Old Hope Princeton Way Hope BC'},
+  {id:'w-hope-rolly',way:1,n:'Rolly\'s Restaurant, Hope',l:'Hope',c:['Canadian','Brunch'],r:0,h:'6 AM–9 PM daily (Wanderlog). No Dec 24 hours posted; 604-869-7448',x:'Retro sit-down diner with all-day breakfast, room for 5. Earliest sit-down opening in Hope; downtown, about 1–2 km off the highway.',q:'Rolly\'s Restaurant 888 Fraser Ave Hope BC'},
+  {id:'w-hope-home',way:1,n:'Home Restaurant, Hope',l:'Hope',c:['Canadian','Brunch'],r:0,h:'7 AM–8 PM daily. No Dec 24 hours posted',x:'Family-style sit-down diner on the highway strip near the Coquihalla turnoff, so the least detour.',q:'Home Restaurant 665 Old Hope Princeton Way Hope BC'},
+  {id:'w-hope-moose',way:1,n:'Blue Moose Coffee House, Hope',l:'Hope',c:['Quick stop','Bakery/Café','Brunch'],r:0,h:'7 AM–5 PM daily. No Dec 24 hours posted',x:'Order-at-the-counter coffee and breakfast café downtown. Fast, but seating may be tight for 5.',q:'Blue Moose Coffee House 322 Wallace St Hope BC'},
+  {id:'w-mer-tims',way:1,n:'Tim Hortons, Merritt',l:'Merritt',c:['Quick stop','Bakery/Café'],r:0,h:'Listed 24 h with drive-thru on Tim Hortons\' site (one directory says 6 AM–11 PM). No Dec 24 hours posted; (250) 378-4661',x:'Coffee and breakfast sandwiches at 3340 River Ranch Rd, next to McDonald\'s. Last gas before Kamloops (85 km).',q:'Tim Hortons 3340 River Ranch Rd Merritt BC'},
+  {id:'w-mer-kekuli',way:1,n:'Kekuli Cafe, Merritt',l:'Merritt',c:['Quick stop','Bakery/Café','Brunch'],r:0,h:'Usually Mon–Fri 6:30 AM–4:30 PM. Its site lists Christmas Eve 9 AM–3 PM (year not stated); 250-378-3588',x:'Indigenous café famous for bannock. Counter service, quick.',q:'Kekuli Cafe 2051 Voght St Merritt BC'},
+  {id:'w-mer-home',way:1,n:'Home Restaurant, Merritt',l:'Merritt',c:['Canadian','Brunch'],r:0,h:'8 AM–8 PM daily. No Dec 24 hours posted',x:'Family-style sit-down diner, room for 5.',q:'Home Restaurant 3561 Voght St Merritt BC'},
   {id:'r-mainst',n:'Main Street Cafe',l:'Revelstoke',c:['Brunch','Vegetarian-friendly'],r:0,x:'Breakfast and lunch, with vegan and gluten-free options.',u:'https://mainstcaferevy.com/'},
   {id:'r-terra',n:'TerraVita Kitchen',l:'Revelstoke',c:['Bakery/Café','Brunch'],r:0,h:'7 AM–4 PM daily',x:'Farm-to-table bakery café; a breakfast or lunch stop.',u:'https://terravitakitchen.ca/'},
   {id:'e-sincero',n:'Sincero Cafe',l:'Revelstoke',c:['Vietnamese','Vegetarian-friendly'],r:0,x:'Vietnamese; local guides note good vegetarian options and gluten-free pho.',u:'https://www.sincero.ca/'},
@@ -510,6 +518,11 @@ const RATINGS = {
   'r-bake': R(4.5, 925, 4.5, 459, W + '1058772/the-modern-bakeshop--cafe'),
   'r-mainst': R(4.6, 652, 4.5, 323, W + '502030/main-street-cafe'),
   'r-terra': R(4.7, 567, 4.8, 32, W + '2520140/terravita-kitchen'),
+  'w-hope-rolly': R(4.4, 3289),
+  'w-hope-home': R(4.4, 4288),
+  'w-hope-moose': R(4.5, 2300),
+  'w-mer-kekuli': R(4.7, 1759),
+  'w-mer-home': R(4.4, 1152),
   'e-sincero': R(4.5, 604, 4.5, 20, W + '3156469/sincero-cafe')
 };
 
@@ -541,6 +554,13 @@ const MENUS = {
   'r-terra': {w:'https://terravitakitchen.ca/', m:'https://terravitakitchen.ca/wp-content/uploads/Breakfast-Menu-September-2026.pdf', ml:'Breakfast menu (PDF)', m2:'https://terravitakitchen.ca/wp-content/uploads/Lunch-Menu-September-2026.pdf', ml2:'Lunch menu (PDF)'},
   'e-sincero': {w:'https://www.sincero.ca/', m:'https://www.sincero.ca/team-4'},
   'e-bella': {w:'https://bellavitarevelstoke.ca/', m:'https://bellavitarevelstoke.ca/menu'},
+  'w-hope-tims': {w:'https://locations.timhortons.ca/en/bc/hope/250-old-hope-princeton-way/'},
+  'w-hope-rolly': {w:'https://rollysrestaurant.com/'},
+  'w-hope-home': {w:'https://homerestaurants.ca/hope-location/', m:'https://homerestaurants.ca/hope-menu/'},
+  'w-hope-moose': {w:'http://www.bluemoose.coffee/', m:'https://www.bluemoose.coffee/menu'},
+  'w-mer-tims': {w:'https://locations.timhortons.ca/en/bc/merritt/3340-river-ranch-rd/'},
+  'w-mer-kekuli': {w:'https://www.kekulicafe.com/locations', m:'https://www.kekulicafe.com/menu'},
+  'w-mer-home': {w:'https://homerestaurants.ca/merritt-location/', m:'https://homerestaurants.ca/merritt-menu/'},
   'e-den': {w:'https://www.thedenrevelstoke.ca/', m:'https://order.toasttab.com/online/the-den-4102-4104-1701-coursier-ave', ml:ORD}
 };
 
@@ -629,10 +649,10 @@ const eatLinks = e => {
 };
 const drawEats = () => {
   const L = $('eLoc').value, m = $('eMine').value, min = +$('eMin').value, so = $('eSort').value;
-  let list = eats.filter(e => (cu === 'All' || e.c.includes(cu)) && (!L || e.l === L) && mine(e.id, m) && (!min || (mainRate(e) && mainRate(e).v >= min)));
+  let list = eats.filter(e => (cu === 'All' || e.c.includes(cu)) && (!L || e.l === L || (L === 'way' && e.way)) && mine(e.id, m) && (!min || (mainRate(e) && mainRate(e).v >= min)));
   if (so === 'rate') list = list.slice().sort((a, b) => ((mainRate(b) || {v:0}).v - (mainRate(a) || {v:0}).v) || ((mainRate(b) || {n:0}).n - (mainRate(a) || {n:0}).n));
   if (so === 'count') list = list.slice().sort((a, b) => (mainRate(b) || {n:0}).n - (mainRate(a) || {n:0}).n);
-  $('eatList').innerHTML = list.length ? list.map(e => card(e, `<div class="tags"><span class="tag loc">${e.l}</span>${e.c.map(c=>`<span class="tag">${c}</span>`).join('')}<span class="tag${e.r?' req':''}">${e.r?'Reserve for 5':'Walk-in OK'}</span></div>${rateHtml(e)}<p>${esc(e.x)}</p><div class="meta">${esc(e.h || 'Holiday hours vary; call ahead Dec 24–26')}</div>${eatLinks(e)}${go(e.q || e.n+' '+e.l+' BC')}`)).join('') : none;
+  $('eatList').innerHTML = list.length ? list.map(e => card(e, `<div class="tags"><span class="tag loc">${e.way ? `On the way · ${e.l}` : e.l}</span>${e.c.map(c=>`<span class="tag">${c}</span>`).join('')}<span class="tag${e.r?' req':''}">${e.r?'Reserve for 5':'Walk-in OK'}</span></div>${rateHtml(e)}<p>${esc(e.x)}</p><div class="meta">${esc(e.h || 'Holiday hours vary; call ahead Dec 24–26')}</div>${eatLinks(e)}${e.way ? goHere(e.q) : go(e.q || e.n+' '+e.l+' BC')}`)).join('') : none;
 };
 const drawGros = () => { $('groList').innerHTML = gros.map(g => card(g, `<div class="tags"><span class="tag loc">${g.l}</span></div><p>${esc(g.x)}</p><div class="meta">${esc(g.h)}</div>${go(g.q)}`)).join(''); };
 
