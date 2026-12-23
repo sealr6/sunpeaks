@@ -483,7 +483,7 @@ nav .s{display:none}
   </details>
   <details class="route fold" id="snowtime">
     <summary><h3>Snow on the road, hour by hour</h3><span class="sumline" id="snSum">Waiting for the forecast</span></summary>
-    <p class="note">When snow is forecast at each point on the route, 5 AM to 9 PM. On driving days, pick when you leave; red outlines show roughly when you'll pass each point (driving time only, so add your stops).</p>
+    <p class="note">On driving days: what you'd meet at each point on the route for different departure times (driving time only, so add your stops). On other days: snow at each point, hour by hour, 5 AM to 9 PM.</p>
     <div class="ctl" role="group" aria-label="Day" id="snDays" style="margin:10px 0 8px"></div>
     <div class="ctl" style="margin-bottom:6px"><label for="snDep" id="snDepL">Leaving</label><select id="snDep"></select></div>
     <div id="snOut"></div>
@@ -1125,23 +1125,21 @@ const drawSnow = () => {
   const exposure = m => rows.reduce((a, r) => { const c = cell(r.k, Math.floor((m + r.at) / 60)); return a + (c ? c.s : 0); }, 0);
   let head = '', cmp = '';
   if (driving) {
-    const hits = rows.map(r => { const t = dep + r.at, c = cell(r.k, Math.floor(t / 60)); return c && c.lv ? `${r.n} ~${clock(t)} (${SN_LBL[c.lv].toLowerCase()}, ${Math.round(c.tc)}°C)` : null; }).filter(Boolean);
-    const [a, b] = DEP_RANGE[snDay]; let best = dep, bestV = exposure(dep);
-    for (let m = a; m <= b; m += 30) { const v = exposure(m); if (v < bestV - 0.2) { best = m; bestV = v; } }
     const opts = [...new Set(CMP_DEPS[snDay].concat(dep))].sort((x, y) => x - y);
     const lo = Math.min(...opts.map(exposure));
-    cmp = `<h4 class="cmph">Compare departure times</h4><p class="note" style="margin:0 0 4px">What you'd likely meet at each place, at the time you'd pass it. Tap a row to pick it.</p><div class="sncmp"><table><thead><tr><th>Leave ${back ? 'Sun Peaks' : 'Vancouver'}</th>${rows.map(r => `<th>${esc(r.s)}</th>`).join('')}<th>Arrive</th></tr></thead><tbody>${opts.map(m => {
+    const best = exposure(dep) - lo < 0.2 ? dep : opts.find(m => exposure(m) - lo < 0.2);
+    cmp = `<div class="sncmp"><table><thead><tr><th>Leave ${back ? 'Sun Peaks' : 'Vancouver'}</th>${rows.map(r => `<th>${esc(r.s)}</th>`).join('')}<th>Arrive</th></tr></thead><tbody>${opts.map(m => {
       const v = exposure(m);
       return `<tr data-dep="${m}" class="${m === dep ? 'sel' : ''}"><th>${clock(m)}<small>${v < 0.3 ? 'little or no snow' : `~${Math.round(v) || '<1'} cm on the way`}${opts.length > 1 && v - lo < 0.2 && v >= 0 ? ' · least' : ''}</small></th>${rows.map(r => { const t = m + r.at, c = cell(r.k, Math.floor(t / 60)); if (!c) return '<td>–</td>'; return `<td class="${c.lv}" title="${esc(r.n)} ~${clock(t)}: ${SN_LBL[c.lv]}${c.s ? `, ${c.s.toFixed(1)} cm/h` : ''}, ${Math.round(c.tc)}°C"><b>${clock(t)}</b>${SN_SHORT[c.lv]}<small>${Math.round(c.tc)}°</small></td>`; }).join('')}<td class="arr"><b>${clock(m + 280)}</b>${back ? 'Vancouver' : 'Sun Peaks'}</td></tr>`;
     }).join('')}</tbody></table></div>`;
-    head = `<div class="snhead">${hits.length ? `<b>Leaving ${clock(dep)}, you'd likely meet snow at:</b> ${esc(hits.join(' · '))}.` : `<b>Leaving ${clock(dep)}:</b> no snow forecast at any point at the time you'd pass it.`}${best !== dep ? ` Least snow on the way: leaving around <b>${clock(best)}</b>${back ? '' : best + 225 > 900 ? ' (late for Christmas Eve grocery shopping in Kamloops)' : ''}.` : ''}</div>`;
+    head = `<div class="snhead">${best === dep ? `<b>Leaving ${clock(dep)}</b> already has the least snow on the way of these times.` : `<b>Least snow on the way: leave around ${clock(best)}</b>${back ? '' : best + 225 > 900 ? ' (late for Christmas Eve grocery shopping in Kamloops)' : ''}. Your pick is ${clock(dep)}.`} Each row shows what you'd meet at each place, at the time you'd pass it. Tap a row to pick it.</div>`;
   }
   const hrs = []; for (let h = 5; h <= 20; h++) hrs.push(h);
   const grid = `<div class="sngrid"><table><thead><tr><th class="pl"></th>${hrs.map(h => `<th>${h % 3 === 0 ? clock(h * 60).replace(':00', '').replace(' AM', 'a').replace(' PM', 'p') : ''}</th>`).join('')}</tr></thead><tbody>${rows.map(r => {
     const pass = driving ? dep + r.at : null;
     return `<tr><th class="pl">${esc(r.n)}${driving ? `<small>you ~${clock(pass)}</small>` : ''}</th>${hrs.map(h => { const c = cell(r.k, h); if (!c) return '<td></td>'; const you = driving && Math.floor(pass / 60) === h; return `<td class="${c.lv}${you ? ' you' : ''}" title="${clock(h * 60)}: ${SN_LBL[c.lv]}${c.s ? `, ${c.s.toFixed(1)} cm` : ''}, ${Math.round(c.tc)}°C"></td>`; }).join('')}</tr>`;
   }).join('')}</tbody></table></div>`;
-  const legend = `<div class="snleg">${['f','l','m','h','r'].map(l => `<span><i class="${l}"></i>${SN_LBL[l]}</span>`).join('')}${driving ? '<span><i style="outline:3px solid var(--red);outline-offset:-2px"></i>When you pass</span>' : ''}</div>`;
+  const legend = `<div class="snleg">${['f','l','m','h','r'].map(l => `<span><i class="${l}"></i>${SN_LBL[l]}</span>`).join('')}${driving ? '<span><i style="outline:2px solid var(--red);outline-offset:-2px"></i>Your pick</span>' : ''}</div>`;
   const sums = rows.map(r => {
     const snowy = []; let tot = 0, peak = {s: 0, h: 0};
     for (let h = 0; h < 24; h++) { const c = cell(r.k, h); if (!c) continue; if (c.s >= 0.05) { snowy.push(h); tot += c.s; if (c.s > peak.s) peak = {s: c.s, h}; } }
@@ -1153,7 +1151,8 @@ const drawSnow = () => {
   const far = Math.round((Date.parse(snDay + 'T12:00') - Date.now()) / 864e5);
   $('snSum').textContent = driving ? `${dayLbl(snDay)}, leaving ${clock(dep)}: ` + (rows.filter(r => { const c = cell(r.k, Math.floor((dep + r.at) / 60)); return c && c.lv && c.lv !== 'r'; }).map(r => r.n).join(', ') || 'no snow where you\'ll be') + (rows.some(r => { const c = cell(r.k, Math.floor((dep + r.at) / 60)); return c && c.lv && c.lv !== 'r'; }) ? ' (snow)' : '')
     : `${dayLbl(snDay)}: ` + (rows.filter(r => [...Array(24).keys()].some(h => { const c = cell(r.k, h); return c && c.s >= 0.05; })).map(r => r.n).join(', ') || 'no snow forecast on the route') + (rows.some(r => [...Array(24).keys()].some(h => { const c = cell(r.k, h); return c && c.s >= 0.05; })) ? ': some snow' : '');
-  $('snOut').innerHTML = head + cmp + (driving ? '<h4 class="cmph">Hour by hour at each place</h4>' : '') + grid + legend + `<ul class="snsum">${sums}</ul><p class="note">Canada's GEM weather model (the one Environment Canada uses), via Open-Meteo, updated ${ago(d.t)}${far > 2 ? `. This day is ${far} days away: the hour-by-hour timing will shift, so check again the evening before and the morning you leave` : ''}. Tap and hold a square for the amount and temperature.</p>`;
+  /* drive days: one table (departure × place); other days: the hour-by-hour grid with a per-place summary */
+  $('snOut').innerHTML = (driving ? head + cmp + legend : grid + legend + `<ul class="snsum">${sums}</ul>`) + `<p class="note">Canada's GEM weather model (the one Environment Canada uses), via Open-Meteo, updated ${ago(d.t)}${far > 2 ? `. This day is ${far} days away: the timing will shift, so check again the evening before and the morning you leave` : ''}. Tap and hold a ${driving ? 'box' : 'square'} for the amount and temperature.</p>`;
 };
 $('snowtime').addEventListener('click', e => { const b = e.target.closest('[data-snday]'); if (b) { snDay = b.dataset.snday; drawSnow(); return; } const r = e.target.closest('tr[data-dep]'); if (r) { snDep[snDay] = +r.dataset.dep; drawSnow(); } });
 $('snDep').addEventListener('change', e => { snDep[snDay] = +e.target.value; drawSnow(); });
