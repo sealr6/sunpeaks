@@ -481,7 +481,7 @@ nav .s{display:none}
   <div class="wx" id="wx"></div>
   <details class="route fold" id="ecFold">
   <summary><h3>Environment Canada forecast</h3><span class="sumline" id="ecSum">Official forecast for Hope, Merritt and Kamloops</span></summary>
-  <p class="note">The official Government of Canada forecast, written by forecasters, for the towns on our route. It has no Sun Peaks forecast; Kamloops is the closest. Where it disagrees with the chart above about rain vs snow, plan for the snow.</p>
+  <p class="note">The official Government of Canada forecast, written by forecasters, for the towns on our route. It has no Sun Peaks forecast; Kamloops is the closest. The chart above uses the same Canadian model, but without the forecasters' adjustments, so where they disagree about rain vs snow, plan for the snow.</p>
   <div id="ecOut"></div>
   </details>
   <p class="note">Winter tires (M+S or mountain snowflake) are required on the Coquihalla and the Sun Peaks road Oct 1 – Mar 31.</p>
@@ -926,8 +926,8 @@ const refresh = async manual => {
     Promise.all([getJSON(O511 + '&road_name=Highway%201'), getJSON(O511 + '&road_name=Highway%205')]),
     getJSON(O511 + '&bbox=-120.4,50.65,-119.8,51.0'),
     getJSON('https://api.weather.gc.ca/collections/weather-alerts/items?f=json&lang=en&limit=100&bbox=-122.6,49.0,-117.8,51.3'),
-    getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&daily=weather_code,temperature_2m_max,temperature_2m_min,snowfall_sum,precipitation_probability_max&timezone=America%2FVancouver&start_date=${start}&end_date=${ymd(e0)}`),
-    getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,weather_code&hourly=snowfall&forecast_hours=12&timezone=America%2FVancouver`),
+    getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&daily=weather_code,temperature_2m_max,temperature_2m_min,snowfall_sum,precipitation_probability_max&models=gem_seamless&timezone=America%2FVancouver&start_date=${start}&end_date=${ymd(e0)}`),
+    getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,weather_code&hourly=snowfall&forecast_hours=12&models=gem_seamless&timezone=America%2FVancouver`),
     getJSON(SN_URL),
     Promise.all(EC_TOWNS.map(c => getJSON(`https://api.weather.gc.ca/collections/citypageweather-realtime/items/${c.id}?f=json&lang=en`)))
   ]);
@@ -1073,7 +1073,7 @@ const SNP = [
   {n:'Kamloops', s:'Kamloops', lat:50.67, lon:-120.33, el:350, off:225},
   {n:'Sun Peaks', s:'Sun Peaks', lat:50.8838, lon:-119.8857, el:1255, off:280}
 ];
-const SN_URL = `https://api.open-meteo.com/v1/forecast?latitude=${SNP.map(p => p.lat)}&longitude=${SNP.map(p => p.lon)}&elevation=${SNP.map(p => p.el)}&hourly=snowfall,temperature_2m,precipitation&timezone=America%2FVancouver&start_date=2026-12-24&end_date=2026-12-27`;
+const SN_URL = `https://api.open-meteo.com/v1/forecast?latitude=${SNP.map(p => p.lat)}&longitude=${SNP.map(p => p.lon)}&elevation=${SNP.map(p => p.el)}&hourly=snowfall,temperature_2m,precipitation&models=gem_seamless&timezone=America%2FVancouver&start_date=2026-12-24&end_date=2026-12-27`;
 const SN_DAYS = ['2026-12-24','2026-12-25','2026-12-26','2026-12-27'];
 const SN_LBL = {h:'Heavy snow', m:'Moderate snow', l:'Light snow', f:'Flurries', r:'Rain or wet snow', '':'Dry'};
 const snLvl = (s, p, tc) => s >= 2.5 ? 'h' : s >= 1 ? 'm' : s >= 0.3 ? 'l' : s >= 0.05 ? 'f' : (p >= 0.1 && tc > -1 ? 'r' : '');
@@ -1126,7 +1126,7 @@ const drawSnow = () => {
   const far = Math.round((Date.parse(snDay + 'T12:00') - Date.now()) / 864e5);
   $('snSum').textContent = driving ? `${dayLbl(snDay)}, leaving ${clock(dep)}: ` + (rows.filter(r => { const c = cell(r.k, Math.floor((dep + r.at) / 60)); return c && c.lv && c.lv !== 'r'; }).map(r => r.n).join(', ') || 'no snow where you\'ll be') + (rows.some(r => { const c = cell(r.k, Math.floor((dep + r.at) / 60)); return c && c.lv && c.lv !== 'r'; }) ? ' (snow)' : '')
     : `${dayLbl(snDay)}: ` + (rows.filter(r => [...Array(24).keys()].some(h => { const c = cell(r.k, h); return c && c.s >= 0.05; })).map(r => r.n).join(', ') || 'no snow forecast on the route') + (rows.some(r => [...Array(24).keys()].some(h => { const c = cell(r.k, h); return c && c.s >= 0.05; })) ? ': some snow' : '');
-  $('snOut').innerHTML = head + cmp + (driving ? '<h4 class="cmph">Hour by hour at each place</h4>' : '') + grid + legend + `<ul class="snsum">${sums}</ul><p class="note">Open-Meteo forecast, updated ${ago(d.t)}${far > 2 ? `. This day is ${far} days away: the hour-by-hour timing will shift, so check again the evening before and the morning you leave` : ''}. Tap and hold a square for the amount and temperature.</p>`;
+  $('snOut').innerHTML = head + cmp + (driving ? '<h4 class="cmph">Hour by hour at each place</h4>' : '') + grid + legend + `<ul class="snsum">${sums}</ul><p class="note">Canada's GEM weather model (the one Environment Canada uses), via Open-Meteo, updated ${ago(d.t)}${far > 2 ? `. This day is ${far} days away: the hour-by-hour timing will shift, so check again the evening before and the morning you leave` : ''}. Tap and hold a square for the amount and temperature.</p>`;
 };
 $('snowtime').addEventListener('click', e => { const b = e.target.closest('[data-snday]'); if (b) { snDay = b.dataset.snday; drawSnow(); return; } const r = e.target.closest('tr[data-dep]'); if (r) { snDep[snDay] = +r.dataset.dep; drawSnow(); } });
 $('snDep').addEventListener('change', e => { snDep[snDay] = +e.target.value; drawSnow(); });
@@ -1198,7 +1198,7 @@ const drawLive = msg => {
     : `<div class="al" style="border-left-color:var(--teal);background:none">${live.errs?.length ? 'No route alerts in the available data. Some sources could not be checked.' : 'No route alerts reported in the last check.'}</div>`;
   const segs = SEGS.map(s => { const list = (live.segs && live.segs[s.k]) || []; const unavailable = live.errs?.includes('DriveBC highways') || (s.k === 'sp' && live.errs?.includes('DriveBC local roads')); return `<div class="seg"><span>${esc(s.n)}</span><span>${list.length ? list.map(i => `${i.lvl === 'severe' ? '<b style="color:#d11a2a">' : i.lvl === 'caution' ? '<b>' : '<span>'}${esc(i.type)}</${i.lvl === 'severe' || i.lvl === 'caution' ? 'b' : 'span'}>: ${esc(i.text)}`).join('<br>') : unavailable ? 'DriveBC data unavailable for part or all of this segment' : 'No DriveBC events reported in the last check'}</span></div>`; }).join('');
   const snow = (live.snow12 || []).map(s => `${esc(s.n)} ${s.cm} cm`).join(' · ');
-  $('liveOut').innerHTML = head + `<details class="fold2" id="rbFold"${rbOpen ? ' open' : ''}><summary>Road by road: every DriveBC event on our route</summary>${segs}</details>` + (snow ? `<p class="note">Snow in the next 12 h: ${snow}</p>` : '') + '<p class="note">Sources: DriveBC Open511, Environment Canada alerts, Open-Meteo. Check the DriveBC map and cameras before you set off.</p>';
+  $('liveOut').innerHTML = head + `<details class="fold2" id="rbFold"${rbOpen ? ' open' : ''}><summary>Road by road: every DriveBC event on our route</summary>${segs}</details>` + (snow ? `<p class="note">Snow in the next 12 h: ${snow}</p>` : '') + '<p class="note">Sources: DriveBC Open511, Environment Canada alerts and forecasts, Canada\'s GEM model via Open-Meteo. Check the DriveBC map and cameras before you set off.</p>';
   showAlerts();
 };
 
