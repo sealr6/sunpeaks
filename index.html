@@ -124,6 +124,16 @@ button[aria-pressed=true]{background:var(--red);color:var(--onred);border-color:
 .chip.sev{background:#b3121f;color:#fff}
 .chip.na{background:var(--bg);color:var(--mute);border:1px solid var(--line)}
 .chip.warn{background:none;color:var(--red);border:1px solid currentColor}
+/* plan B */
+.pbseg{margin:12px 0;padding:12px 14px;border-radius:10px;background:var(--bg)}
+.pbseg.closed{background:light-dark(#ffe3e5,#3a0d12);box-shadow:inset 4px 0 0 #d11a2a}
+.pbseg h4{margin:0 0 4px;font-size:16px}
+.pbseg>p{margin:4px 0;font-size:14px}
+.pbseg ol{margin:8px 0 0;padding-left:1.3em;display:grid;gap:8px;font-size:14px}
+.pbseg ol b{font-size:15px}
+.pbseg ol a{font-weight:600}
+.pbnow{font-size:14px;margin:6px 0;padding:8px 10px;border-radius:8px;background:var(--card)}
+#pbPlan .al a{font-weight:700;margin-left:4px}
 /* emergency */
 .sos{border-left:5px solid #b3121f}
 .sos h3{margin-bottom:4px}
@@ -173,7 +183,8 @@ details.fold2>summary{font-weight:600;font-size:15px;color:var(--teal)}
 .ectown li{padding:6px 10px;border-radius:8px;background:var(--bg)}
 .ectown li.drv{box-shadow:inset 3px 0 0 var(--red)}
 .ectown li em{display:block;font-style:normal;font-weight:600;color:var(--red);margin-top:3px}
-#ecFold.warn>summary .sumline{color:var(--red);font-weight:600}
+#ecFold.warn>summary .sumline,#planb.warn>summary .sumline{color:var(--red);font-weight:600}
+#planb.warn{border-color:#d11a2a}
 .sncmp{overflow-x:auto;margin:4px 0 6px}
 .sncmp table{border-collapse:separate;border-spacing:3px;font-size:12px;min-width:100%}
 .sncmp thead th{font-weight:600;color:var(--mute);text-align:left;white-space:nowrap;padding:0 4px}
@@ -350,11 +361,12 @@ nav .s{display:none}
       <a id="stayDrive" href="https://www.google.com/maps/dir/?api=1&amp;origin=Vancouver%20BC&amp;destination=Woodhaven%20Sun%20Peaks%20BC&amp;travelmode=driving">Drive from Vancouver</a>
     </div>
   </div>
+  <div id="pbPlan" hidden></div>
   <details class="route fold" id="route">
     <summary><h3>The drive, stop by stop</h3><span class="sumline" id="routeSum"></span></summary>
     <div class="rhead">
       <div>
-        <p class="note">Distances and times are approximate, from the start, with no stops and normal winter roads. Road status comes from the live DriveBC check on the Roads tab. <a href="#snowtime">Hour-by-hour snow on the drive ›</a></p>
+        <p class="note">Distances and times are approximate, from the start, with no stops and normal winter roads. Road status comes from the live DriveBC check on the Roads tab. <a href="#snowtime">Hour-by-hour snow on the drive ›</a> <a href="#planb">Plan B if a road closes ›</a></p>
       </div>
       <div class="ctl" role="group" aria-label="Direction" style="margin:0">
         <button type="button" data-dir="go" id="dirGo">Dec 24 · to Sun Peaks</button>
@@ -465,6 +477,10 @@ nav .s{display:none}
     <p class="note">Updates by itself every 10 minutes while the app is open. Works offline with the last update it got.</p>
     <div id="liveOut"></div>
   </div>
+  <details class="route fold" id="planb">
+    <summary><h3>Plan B: if a road closes</h3><span class="sumline" id="pbSum">Backup routes for each part of the drive, with live status</span></summary>
+    <div id="pbOut"></div>
+  </details>
   <details class="route fold" id="snowtime">
     <summary><h3>Snow on the road, hour by hour</h3><span class="sumline" id="snSum">Waiting for the forecast</span></summary>
     <p class="note">When snow is forecast at each point on the route, 5 AM to 9 PM. On driving days, pick when you leave; red outlines show roughly when you'll pass each point (driving time only, so add your stops).</p>
@@ -889,11 +905,17 @@ const segOf = ev => {
     return null;
   }
   if (/^highway 1$/i.test(road)) {
-    if (lon < -121.35 && lat < 49.45 && lon > -123.3) return 'h1w';
+    if (lon < -121.35 && lat < 49.40 && lon > -123.3) return 'h1w';
     if (lon > -120.45 && lon < -118.15 && lat > 50.5) return 'h1e';
+    if (lat >= 49.40 && lat < 50.95 && lon < -120.4 && lon > -121.8) return 'a1fc';   /* backup: Fraser Canyon, Hope to Cache Creek to Kamloops */
   }
+  /* backup roads for Plan B: listed there only, never as route alerts */
+  if (/^highway 3$/i.test(road) && lon > -121.45 && lon < -120.45) return 'a3';
+  if (/^highway 5a$/i.test(road) && lat > 49.4) return lat < 50.12 ? 'a5as' : 'a5an';
+  if (/^highway 7$/i.test(road) && lon > -122.4 && lon < -121.4) return 'a7';
   return null;
 };
+const ALT = {a1fc:'Hwy 1 Fraser Canyon · Hope to Kamloops', a3:'Hwy 3 · Hope to Princeton', a5as:'Hwy 5A · Princeton to Merritt', a5an:'Hwy 5A · Merritt to Kamloops', a7:'Hwy 7 · Mission to Hope'};
 /* when does the event start? (Open511 schedule intervals look like "2026-12-21T22:00/2026-12-23T05:00") */
 const startsAt = ev => { const iv = ev.schedule && ev.schedule.intervals && ev.schedule.intervals[0]; const t = iv ? Date.parse(String(iv).split('/')[0]) : NaN; return isNaN(t) ? 0 : t; };
 const classify = ev => {
@@ -922,20 +944,24 @@ const refresh = async manual => {
   let start = today <= '2026-12-24' ? '2026-12-24' : today;
   const s0 = new Date(start + 'T12:00:00'); const e0 = new Date(s0); e0.setDate(e0.getDate() + 3);
   const lat = PLACES.map(p => p.lat).join(','), lon = PLACES.map(p => p.lon).join(',');
-  const [roadsR, localR, alertsR, dailyR, hourlyR, snowR, ecR] = await Promise.allSettled([
+  const [roadsR, localR, alertsR, dailyR, hourlyR, snowR, ecR, altR] = await Promise.allSettled([
     Promise.all([getJSON(O511 + '&road_name=Highway%201'), getJSON(O511 + '&road_name=Highway%205')]),
     getJSON(O511 + '&bbox=-120.4,50.65,-119.8,51.0'),
     getJSON('https://api.weather.gc.ca/collections/weather-alerts/items?f=json&lang=en&limit=100&bbox=-122.6,49.0,-117.8,51.3'),
     getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&daily=weather_code,temperature_2m_max,temperature_2m_min,snowfall_sum,precipitation_probability_max&models=gem_seamless&timezone=America%2FVancouver&start_date=${start}&end_date=${ymd(e0)}`),
     getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,weather_code&hourly=snowfall&forecast_hours=12&models=gem_seamless&timezone=America%2FVancouver`),
     getJSON(SN_URL),
-    Promise.all(EC_TOWNS.map(c => getJSON(`https://api.weather.gc.ca/collections/citypageweather-realtime/items/${c.id}?f=json&lang=en`)))
+    Promise.all(EC_TOWNS.map(c => getJSON(`https://api.weather.gc.ca/collections/citypageweather-realtime/items/${c.id}?f=json&lang=en`))),
+    /* backup roads: Hwy 3 and 5A, and Hwy 7 west of Hope (the Fraser Canyon comes with the Hwy 1 query) */
+    getJSON(O511 + '&bbox=-122.4,49.1,-120.2,50.2')
   ]);
   const res = {t: Date.now(), segs: {}, alerts: [], warns: [], snow12: [], errs};
   SEGS.forEach(s => res.segs[s.k] = []);
+  Object.keys(ALT).forEach(k => res.segs[k] = []);
   const evs = [];
   if (roadsR.status === 'fulfilled') roadsR.value.forEach(j => evs.push(...(j.events || []))); else errs.push('DriveBC highways');
   if (localR.status === 'fulfilled') evs.push(...(localR.value.events || [])); else errs.push('DriveBC local roads');
+  if (altR.status === 'fulfilled') evs.push(...(altR.value.events || [])); else res.altErr = true;
   const seen = new Set();
   evs.forEach(ev => {
     if (!ev || seen.has(ev.id)) return; seen.add(ev.id);
@@ -944,6 +970,7 @@ const refresh = async manual => {
     const type = String(ev.event_type || '').replace(/_/g, ' ').toLowerCase();
     const item = {id: ev.id, lvl, type: lvl === 'upcoming' ? 'upcoming ' + type : type, text: tidy(ev.description), upd: ev.updated};
     res.segs[k].push(item);
+    if (ALT[k]) return;
     /* optional Revelstoke leg: listed road by road, but no banner unless it's a closure or avalanche control (shown yellow) */
     if (k === 'h1e') { if (lvl !== 'severe') return; lvl = 'caution'; }
     if (lvl === 'severe' || lvl === 'caution') res.alerts.push({id: ev.id, lvl, where: SEGS.find(s => s.k === k).n, text: item.text});
@@ -1171,6 +1198,45 @@ const drawEC = () => {
   $('ecFold').classList.toggle('warn', !!clashes);
 };
 
+/* ---- Plan B: backup routes for each part of the drive (Roads tab, plus a banner on Plan when something's closed) ---- */
+const PB = [
+  {k:'h1w', n:'Vancouver to Hope (Hwy 1)', tip:'Most Hwy 1 closures in the Fraser Valley are crashes, often cleared in 1–3 hours. Leave at the nearest exit; Chilliwack has food and gas.', alts:[
+    {a:['a7'], t:'Hwy 7 (Lougheed Hwy), north of the Fraser River', x:'Through Mission and Harrison Mills, joins Hwy 1 again at Hope. About the same distance, adds about 30 min. Two lanes, with towns and gas along the way.', r:['Vancouver, BC', 'Hope, BC', ['Mission, BC', 'Harrison Mills, BC']]}]},
+  {k:'coq', n:'Coquihalla, Hope to Merritt (Hwy 5)', tip:'Avalanche-control closures usually last 1–3 hours, and DriveBC gives a next-update time. Wait in Hope (going) or Merritt (coming home): both have food, gas and washrooms. Don\'t wait at the closure gate.', alts:[
+    {a:['a3', 'a5as'], t:'Hwy 3 to Princeton, then Hwy 5A to Merritt', x:'About 220 km from Hope to Merritt instead of 115; adds about 1 h 30. Crosses Allison Pass (1,342 m), which gets heavy snow too, so check its status here first.', r:['Hope, BC', 'Merritt, BC', ['Princeton, BC']]},
+    {a:['a1fc'], t:'Hwy 1 through the Fraser Canyon', x:'Hope, Lytton and Cache Creek, then Hwy 1 east to Kamloops (skips Merritt). About 280 km from Hope to Kamloops instead of 200; adds about 1 h 30. Lower, but a narrow canyon road with tunnels and rockfall, and few services.', r:['Hope, BC', 'Kamloops, BC', ['Lytton, BC', 'Cache Creek, BC']]}]},
+  {k:'h5m', n:'Merritt to Kamloops (Hwy 5)', tip:'Closures here are usually crashes or blowing snow on the Helmer Lake plateau.', alts:[
+    {a:['a5an'], t:'Hwy 5A past Nicola Lake', x:'The old highway: about 90 km, adds about 20 min. Lower than the Helmer Lake plateau, so often less snow.', r:['Merritt, BC', 'Kamloops, BC', ['Quilchena, BC']]}]},
+  {k:'sp', n:'Kamloops to Sun Peaks', tip:'Sun Peaks Road is the only road up, so there is no detour. Wait in Kamloops, where everything is open, and watch DriveBC. If you\'ll miss check-in, call 3 Peaks Rentals at 250-319-7902.', alts:[]}
+];
+const pbMap = (r, back) => { const [o, d, w] = back ? [r[1], r[0], r[2].slice().reverse()] : r; return `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(o)}&destination=${encodeURIComponent(d)}&waypoints=${encodeURIComponent(w.join('|'))}&travelmode=driving`; };
+const altChip = keys => {
+  if (!live.t) return '<span class="chip na">No live road check yet</span>';
+  if ((live.altErr && keys.some(k => k !== 'a1fc')) || live.errs?.includes('DriveBC highways')) return '<span class="chip na">Backup road not checked in the last update</span>';
+  const list = keys.flatMap(k => (live.segs && live.segs[k]) || []).filter(i => i.lvl === 'severe' || i.lvl === 'caution');
+  const sv = list.find(i => i.lvl === 'severe');
+  if (sv) return `<span class="chip sev" title="${esc(sv.text)}">Closed or major problem · ${ago(live.t)}</span>`;
+  if (list.length) return `<span class="chip cau" title="${esc(list.map(i => i.text).join(' / '))}">${list.length} caution${list.length > 1 ? 's' : ''} · ${ago(live.t)}</span>`;
+  return `<span class="chip ok">No problems reported · ${ago(live.t)}</span>`;
+};
+const drawPlanB = () => {
+  const back = ymd(new Date()) >= '2026-12-26';
+  const checked = live.t && !live.errs?.includes('DriveBC highways');
+  const closedOf = k => checked ? ((live.segs && live.segs[k]) || []).find(i => i.lvl === 'severe') : null;
+  const order = back ? PB.slice().reverse() : PB;
+  const closed = order.filter(s => closedOf(s.k));
+  $('pbOut').innerHTML = `<p class="note">${back ? 'Shown for the drive home (Dec 27), from Sun Peaks to Vancouver.' : 'Shown for the drive up (Dec 24), from Vancouver to Sun Peaks.'} Live status for each backup road comes from the same DriveBC check. Times are rough and assume normal winter driving.</p>` + order.map(s => {
+    const c = closedOf(s.k);
+    return `<div class="pbseg${c ? ' closed' : ''}"><h4>${esc(s.n)}</h4>${legStatus(s.k)}${c ? `<div class="pbnow"><b>DriveBC now:</b> ${esc(c.text)}</div>` : ''}<p>${esc(s.tip)}</p>${s.alts.length ? `<ol>${s.alts.map(a => `<li><b>${esc(a.t)}</b> ${altChip(a.a)}<br>${esc(a.x)}<br><a href="${pbMap(a.r, back)}">Directions for this way ›</a></li>`).join('')}</ol>` : ''}</div>`;
+  }).join('') + '<p class="note">Before switching routes, check the backup road on the <a href="https://www.drivebc.ca/">DriveBC map</a>: in a big storm, several passes can close at once. If everything is closed, stay put somewhere with services.</p>';
+  $('pbSum').textContent = !live.t ? 'Backup routes for each part of the drive' : !checked ? 'DriveBC not reached in the last check' : closed.length ? `Closed now: ${closed.map(s => s.n).join(', ')}. Open for backup routes` : 'Nothing closed on our route right now. Backup routes inside';
+  $('planb').classList.toggle('warn', closed.length > 0);
+  if (closed.length && !$('planb').dataset.auto) { $('planb').open = true; $('planb').dataset.auto = '1'; }
+  const pb = $('pbPlan');
+  pb.hidden = !closed.length;
+  pb.innerHTML = closed.length ? `<div class="al severe"><b>Road closed: ${esc(closed.map(s => s.n).join(', '))}</b>${esc(closedOf(closed[0].k).text.slice(0, 160))}${closedOf(closed[0].k).text.length > 160 ? '…' : ''} <a href="#planb">See Plan B, the backup routes ›</a></div>` : '';
+};
+
 let rbOpen = false;
 document.addEventListener('toggle', e => { if (e.target.id === 'rbFold') rbOpen = e.target.open; }, true);
 
@@ -1187,7 +1253,7 @@ const setupByDate = () => {
 setupByDate();
 
 const drawLive = msg => {
-  drawRoute(); drawCams(); drawSnow(); drawEC();
+  drawRoute(); drawCams(); drawSnow(); drawEC(); drawPlanB();
   if (live.wx) wxData = live.wx;
   drawWx();
   if (!live.t) { $('liveStatus').textContent = msg || 'Waiting for the first live update…'; return; }
@@ -1258,7 +1324,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catc
 const tabs = ['itinerary','activities','sights','trails','eat','groceries','weather','saved'];
 const mq = matchMedia('(max-width:700px)');
 const route = jump => {
-  const h = location.hash.slice(1), cur = tabs.includes(h) ? h : h.startsWith('cam-') || h === 'snowtime' ? 'weather' : 'itinerary';
+  const h = location.hash.slice(1), cur = tabs.includes(h) ? h : h.startsWith('cam-') || h === 'snowtime' || h === 'planb' ? 'weather' : 'itinerary';
   const app = mq.matches;
   document.body.classList.toggle('app', app);
   document.body.classList.toggle('home', cur === 'itinerary');
