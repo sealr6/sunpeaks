@@ -165,6 +165,29 @@ details.fold2>summary{font-weight:600;font-size:15px;color:var(--teal)}
 .snleg span{display:inline-flex;align-items:center;gap:5px}
 .snleg i{display:inline-block;width:14px;height:14px;border-radius:3px;border:1px solid var(--line)}
 .snhead{font-size:15px;margin:8px 0;padding:10px 14px;border-radius:8px;background:var(--bg)}
+.cmph{margin:14px 0 2px;font-size:15px}
+.ectown{margin:10px 0}
+.ectown h4{margin:0 0 4px;font-size:16px}
+.ectown h4 span{font-weight:400;font-size:13px;color:var(--mute);margin-left:8px}
+.ectown ul{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:14px}
+.ectown li{padding:6px 10px;border-radius:8px;background:var(--bg)}
+.ectown li.drv{box-shadow:inset 3px 0 0 var(--red)}
+.ectown li em{display:block;font-style:normal;font-weight:600;color:var(--red);margin-top:3px}
+#ecFold.warn>summary .sumline{color:var(--red);font-weight:600}
+.sncmp{overflow-x:auto;margin:4px 0 6px}
+.sncmp table{border-collapse:separate;border-spacing:3px;font-size:12px;min-width:100%}
+.sncmp thead th{font-weight:600;color:var(--mute);text-align:left;white-space:nowrap;padding:0 4px}
+.sncmp tbody th{position:sticky;left:0;background:var(--card);text-align:left;font-size:14px;white-space:nowrap;padding:4px 8px 4px 4px;border-radius:6px}
+.sncmp tbody th small{display:block;font-weight:400;font-size:11px;color:var(--mute)}
+.sncmp td{background:var(--bg);border-radius:6px;padding:4px 6px;white-space:nowrap;line-height:1.25;vertical-align:top}
+.sncmp td b{display:block;font-variant-numeric:tabular-nums}
+.sncmp td small{display:block;opacity:.8}
+.sncmp td.f{background:#d3e9ff}.sncmp td.l{background:#8cc4f5}.sncmp td.m{background:#3f86d6;color:#fff}.sncmp td.h{background:#173f8a;color:#fff}
+.sncmp td.r{background:repeating-linear-gradient(45deg,#c9d0d5 0 2px,var(--bg) 2px 6px)}
+.sncmp td.arr{background:none;color:var(--mute)}
+.sncmp tbody tr{cursor:pointer}
+.sncmp tr.sel th{box-shadow:inset 0 0 0 2px var(--red);color:var(--red)}
+.sncmp tr.sel td:not(.arr){box-shadow:inset 0 0 0 2px var(--red)}
 .snsum{margin:6px 0 0;padding:0;list-style:none;font-size:14px;display:grid;gap:4px}
 .snsum b{font-weight:600}
 /* cameras */
@@ -456,6 +479,11 @@ nav .s{display:none}
   </details>
   <h3 id="wxHead">Forecast</h3>
   <div class="wx" id="wx"></div>
+  <details class="route fold" id="ecFold">
+  <summary><h3>Environment Canada forecast</h3><span class="sumline" id="ecSum">Official forecast for Hope, Merritt and Kamloops</span></summary>
+  <p class="note">The official Government of Canada forecast, written by forecasters, for the towns on our route. It has no Sun Peaks forecast; Kamloops is the closest. Where it disagrees with the chart above about rain vs snow, plan for the snow.</p>
+  <div id="ecOut"></div>
+  </details>
   <p class="note">Winter tires (M+S or mountain snowflake) are required on the Coquihalla and the Sun Peaks road Oct 1 – Mar 31.</p>
   <div class="links">
     <a href="https://www.drivebc.ca/">DriveBC map &amp; events</a>
@@ -894,13 +922,14 @@ const refresh = async manual => {
   let start = today <= '2026-12-24' ? '2026-12-24' : today;
   const s0 = new Date(start + 'T12:00:00'); const e0 = new Date(s0); e0.setDate(e0.getDate() + 3);
   const lat = PLACES.map(p => p.lat).join(','), lon = PLACES.map(p => p.lon).join(',');
-  const [roadsR, localR, alertsR, dailyR, hourlyR, snowR] = await Promise.allSettled([
+  const [roadsR, localR, alertsR, dailyR, hourlyR, snowR, ecR] = await Promise.allSettled([
     Promise.all([getJSON(O511 + '&road_name=Highway%201'), getJSON(O511 + '&road_name=Highway%205')]),
     getJSON(O511 + '&bbox=-120.4,50.65,-119.8,51.0'),
     getJSON('https://api.weather.gc.ca/collections/weather-alerts/items?f=json&lang=en&limit=100&bbox=-122.6,49.0,-117.8,51.3'),
     getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&daily=weather_code,temperature_2m_max,temperature_2m_min,snowfall_sum,precipitation_probability_max&timezone=America%2FVancouver&start_date=${start}&end_date=${ymd(e0)}`),
     getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,weather_code&hourly=snowfall&forecast_hours=12&timezone=America%2FVancouver`),
-    getJSON(SN_URL)
+    getJSON(SN_URL),
+    Promise.all(EC_TOWNS.map(c => getJSON(`https://api.weather.gc.ca/collections/citypageweather-realtime/items/${c.id}?f=json&lang=en`)))
   ]);
   const res = {t: Date.now(), segs: {}, alerts: [], warns: [], snow12: [], errs};
   SEGS.forEach(s => res.segs[s.k] = []);
@@ -951,7 +980,16 @@ const refresh = async manual => {
     const arr = Array.isArray(snowR.value) ? snowR.value : [snowR.value];
     res.snowHrs = {t: Date.now(), time: arr[0].hourly.time, p: arr.map(x => ({s: x.hourly.snowfall.map(v => Math.round((v || 0) * 100) / 100), tc: x.hourly.temperature_2m, pr: x.hourly.precipitation}))};
   } else { errs.push('Open-Meteo hourly snow'); if (live.snowHrs) res.snowHrs = live.snowHrs; }
-  res.ok = errs.length < 6;
+  if (ecR.status === 'fulfilled') {
+    try {
+      res.ec = {t: Date.now(), towns: ecR.value.map((f, i) => {
+        const p = f.properties || {}, fg = p.forecastGroup || {}, ts = (fg.timestamp && fg.timestamp.en) || p.lastUpdated;
+        return {n: EC_TOWNS[i].n, k: EC_TOWNS[i].k, issued: ts, now: p.currentConditions && p.currentConditions.temperature ? p.currentConditions.temperature.value.en : null,
+          per: (fg.forecasts || []).map(x => { const name = (x.period && x.period.value && x.period.value.en) || ''; return {name: (x.period.textForecastName && x.period.textForecastName.en) || name, night: /night/i.test(name), d: ecDate(ts, name), text: (x.textSummary && x.textSummary.en) || ''}; })};
+      })};
+    } catch (e) { errs.push('Environment Canada forecast'); if (live.ec) res.ec = live.ec; }
+  } else { errs.push('Environment Canada forecast'); if (live.ec) res.ec = live.ec; }
+  res.ok = errs.length < 7;
   if (res.ok) { live = res; saveLive(); }
   busy = false; $('liveBtn').disabled = false; $('liveBtn').textContent = 'Refresh now';
   drawLive(!res.ok ? (live.t ? 'Could not reach the live sources. Showing the last update.' : 'Could not reach the live sources. No prior update is available.') : '');
@@ -1028,12 +1066,12 @@ const drawCams = () => {
 /* ---- hour-by-hour snow along the route (Roads tab) ---- */
 /* off = minutes from Vancouver with no stops; el = real elevation so the forecast isn't for the valley grid cell */
 const SNP = [
-  {n:'Hope', lat:49.38, lon:-121.44, el:60, off:105},
-  {n:'Coquihalla Summit', lat:49.595, lon:-121.082, el:1230, off:140},
-  {n:'Merritt', lat:50.11, lon:-120.79, el:600, off:170},
-  {n:'Helmer Lake plateau', lat:50.321, lon:-120.637, el:1385, off:190},
-  {n:'Kamloops', lat:50.67, lon:-120.33, el:350, off:225},
-  {n:'Sun Peaks', lat:50.8838, lon:-119.8857, el:1255, off:280}
+  {n:'Hope', s:'Hope', lat:49.38, lon:-121.44, el:60, off:105},
+  {n:'Coquihalla Summit', s:'Coq. Summit', lat:49.595, lon:-121.082, el:1230, off:140},
+  {n:'Merritt', s:'Merritt', lat:50.11, lon:-120.79, el:600, off:170},
+  {n:'Helmer Lake plateau', s:'Helmer Lake', lat:50.321, lon:-120.637, el:1385, off:190},
+  {n:'Kamloops', s:'Kamloops', lat:50.67, lon:-120.33, el:350, off:225},
+  {n:'Sun Peaks', s:'Sun Peaks', lat:50.8838, lon:-119.8857, el:1255, off:280}
 ];
 const SN_URL = `https://api.open-meteo.com/v1/forecast?latitude=${SNP.map(p => p.lat)}&longitude=${SNP.map(p => p.lon)}&elevation=${SNP.map(p => p.el)}&hourly=snowfall,temperature_2m,precipitation&timezone=America%2FVancouver&start_date=2026-12-24&end_date=2026-12-27`;
 const SN_DAYS = ['2026-12-24','2026-12-25','2026-12-26','2026-12-27'];
@@ -1041,7 +1079,9 @@ const SN_LBL = {h:'Heavy snow', m:'Moderate snow', l:'Light snow', f:'Flurries',
 const snLvl = (s, p, tc) => s >= 2.5 ? 'h' : s >= 1 ? 'm' : s >= 0.3 ? 'l' : s >= 0.05 ? 'f' : (p >= 0.1 && tc > -1 ? 'r' : '');
 let snDay = (() => { const t = ymd(new Date()); return SN_DAYS.includes(t) ? t : t > '2026-12-27' ? '2026-12-27' : '2026-12-24'; })();
 const snDep = {'2026-12-24': 420, '2026-12-27': 630};   /* default departures: 7:00 AM, and 10:30 AM after check-out */
-const DEP_RANGE = {'2026-12-24': [300, 720], '2026-12-27': [600, 840]};
+const DEP_RANGE = {'2026-12-24': [300, 720], '2026-12-27': [360, 840]};
+const CMP_DEPS = {'2026-12-24': [360, 420, 480, 540, 600, 660], '2026-12-27': [420, 480, 540, 600, 660, 720]};
+const SN_SHORT = {h:'Heavy snow', m:'Snow', l:'Light snow', f:'Flurries', r:'Rain', '':'Dry'};
 const clock = m => { m = ((Math.round(m) % 1440) + 1440) % 1440; const h = Math.floor(m / 60), mm = m % 60; return `${h % 12 || 12}${mm ? ':' + String(mm).padStart(2, '0') : ''} ${h < 12 ? 'AM' : 'PM'}`; };
 const drawSnow = () => {
   const driving = snDay === '2026-12-24' || snDay === '2026-12-27', back = snDay === '2026-12-27';
@@ -1056,11 +1096,17 @@ const drawSnow = () => {
   const dep = snDep[snDay];
   /* snow you'd drive through for a given departure: forecast at each point in the hour you pass it */
   const exposure = m => rows.reduce((a, r) => { const c = cell(r.k, Math.floor((m + r.at) / 60)); return a + (c ? c.s : 0); }, 0);
-  let head = '';
+  let head = '', cmp = '';
   if (driving) {
     const hits = rows.map(r => { const t = dep + r.at, c = cell(r.k, Math.floor(t / 60)); return c && c.lv ? `${r.n} ~${clock(t)} (${SN_LBL[c.lv].toLowerCase()}, ${Math.round(c.tc)}°C)` : null; }).filter(Boolean);
     const [a, b] = DEP_RANGE[snDay]; let best = dep, bestV = exposure(dep);
     for (let m = a; m <= b; m += 30) { const v = exposure(m); if (v < bestV - 0.2) { best = m; bestV = v; } }
+    const opts = [...new Set(CMP_DEPS[snDay].concat(dep))].sort((x, y) => x - y);
+    const lo = Math.min(...opts.map(exposure));
+    cmp = `<h4 class="cmph">Compare departure times</h4><p class="note" style="margin:0 0 4px">What you'd likely meet at each place, at the time you'd pass it. Tap a row to pick it.</p><div class="sncmp"><table><thead><tr><th>Leave ${back ? 'Sun Peaks' : 'Vancouver'}</th>${rows.map(r => `<th>${esc(r.s)}</th>`).join('')}<th>Arrive</th></tr></thead><tbody>${opts.map(m => {
+      const v = exposure(m);
+      return `<tr data-dep="${m}" class="${m === dep ? 'sel' : ''}"><th>${clock(m)}<small>${v < 0.3 ? 'little or no snow' : `~${Math.round(v) || '<1'} cm on the way`}${opts.length > 1 && v - lo < 0.2 && v >= 0 ? ' · least' : ''}</small></th>${rows.map(r => { const t = m + r.at, c = cell(r.k, Math.floor(t / 60)); if (!c) return '<td>–</td>'; return `<td class="${c.lv}" title="${esc(r.n)} ~${clock(t)}: ${SN_LBL[c.lv]}${c.s ? `, ${c.s.toFixed(1)} cm/h` : ''}, ${Math.round(c.tc)}°C"><b>${clock(t)}</b>${SN_SHORT[c.lv]}<small>${Math.round(c.tc)}°</small></td>`; }).join('')}<td class="arr"><b>${clock(m + 280)}</b>${back ? 'Vancouver' : 'Sun Peaks'}</td></tr>`;
+    }).join('')}</tbody></table></div>`;
     head = `<div class="snhead">${hits.length ? `<b>Leaving ${clock(dep)}, you'd likely meet snow at:</b> ${esc(hits.join(' · '))}.` : `<b>Leaving ${clock(dep)}:</b> no snow forecast at any point at the time you'd pass it.`}${best !== dep ? ` Least snow on the way: leaving around <b>${clock(best)}</b>${back ? '' : best + 225 > 900 ? ' (late for Christmas Eve grocery shopping in Kamloops)' : ''}.` : ''}</div>`;
   }
   const hrs = []; for (let h = 5; h <= 20; h++) hrs.push(h);
@@ -1080,10 +1126,50 @@ const drawSnow = () => {
   const far = Math.round((Date.parse(snDay + 'T12:00') - Date.now()) / 864e5);
   $('snSum').textContent = driving ? `${dayLbl(snDay)}, leaving ${clock(dep)}: ` + (rows.filter(r => { const c = cell(r.k, Math.floor((dep + r.at) / 60)); return c && c.lv && c.lv !== 'r'; }).map(r => r.n).join(', ') || 'no snow where you\'ll be') + (rows.some(r => { const c = cell(r.k, Math.floor((dep + r.at) / 60)); return c && c.lv && c.lv !== 'r'; }) ? ' (snow)' : '')
     : `${dayLbl(snDay)}: ` + (rows.filter(r => [...Array(24).keys()].some(h => { const c = cell(r.k, h); return c && c.s >= 0.05; })).map(r => r.n).join(', ') || 'no snow forecast on the route') + (rows.some(r => [...Array(24).keys()].some(h => { const c = cell(r.k, h); return c && c.s >= 0.05; })) ? ': some snow' : '');
-  $('snOut').innerHTML = head + grid + legend + `<ul class="snsum">${sums}</ul><p class="note">Open-Meteo forecast, updated ${ago(d.t)}${far > 2 ? `. This day is ${far} days away: the hour-by-hour timing will shift, so check again the evening before and the morning you leave` : ''}. Tap and hold a square for the amount and temperature.</p>`;
+  $('snOut').innerHTML = head + cmp + (driving ? '<h4 class="cmph">Hour by hour at each place</h4>' : '') + grid + legend + `<ul class="snsum">${sums}</ul><p class="note">Open-Meteo forecast, updated ${ago(d.t)}${far > 2 ? `. This day is ${far} days away: the hour-by-hour timing will shift, so check again the evening before and the morning you leave` : ''}. Tap and hold a square for the amount and temperature.</p>`;
 };
-$('snowtime').addEventListener('click', e => { const b = e.target.closest('[data-snday]'); if (b) { snDay = b.dataset.snday; drawSnow(); } });
+$('snowtime').addEventListener('click', e => { const b = e.target.closest('[data-snday]'); if (b) { snDay = b.dataset.snday; drawSnow(); return; } const r = e.target.closest('tr[data-dep]'); if (r) { snDep[snDay] = +r.dataset.dep; drawSnow(); } });
 $('snDep').addEventListener('change', e => { snDep[snDay] = +e.target.value; drawSnow(); });
+
+/* ---- Environment Canada city forecasts (Roads tab), checked against the hourly chart ---- */
+const EC_TOWNS = [{id:'bc-36', n:'Hope', k:0}, {id:'bc-49', n:'Merritt', k:2}, {id:'bc-45', n:'Kamloops', k:4}];
+const vanYmd = t => new Intl.DateTimeFormat('en-CA', {timeZone: 'America/Vancouver', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date(t));
+const ecDate = (ts, name) => {
+  const wd = String(name).split(' ')[0].toLowerCase(), base = Date.parse(ts) || Date.now();
+  for (let k = 0; k < 8; k++) { const t = base + k * 864e5; if (new Intl.DateTimeFormat('en-US', {timeZone: 'America/Vancouver', weekday: 'long'}).format(new Date(t)).toLowerCase() === wd) return vanYmd(t); }
+  return '';
+};
+/* does our hourly source call this EC period mostly rain while EC says snow / flurries / freezing rain? */
+const ecClash = (k, per) => {
+  /* a bare "30 percent chance of flurries" isn't a firm call, so it doesn't count */
+  const firm = per.text.replace(/\d+ percent chance of (flurries|snow)[^.]*\./gi, '');
+  const d = live.snowHrs; if (!d || !per.d || !/snow|flurr|freezing/i.test(firm)) return '';
+  let rain = 0, snow = 0;
+  const [a, b] = per.night ? [18, 30] : [6, 18];
+  for (let h = a; h < b; h++) {
+    const day = h < 24 ? per.d : vanYmd(Date.parse(per.d + 'T12:00:00-08:00') + 864e5), i = d.time.indexOf(`${day}T${String(h % 24).padStart(2, '0')}:00`);
+    if (i < 0) continue; const q = d.p[k], lv = snLvl(q.s[i] || 0, q.pr[i] || 0, q.tc[i]);
+    if (lv === 'r') rain++; else if (lv) snow++;
+  }
+  return rain >= 2 && rain > snow ? `The hourly chart shows rain here; Environment Canada expects ${/freezing/i.test(per.text) ? 'snow or freezing rain' : 'snow'}. Plan for the snow.` : '';
+};
+const drawEC = () => {
+  const e = live.ec;
+  if (!e) { $('ecOut').innerHTML = '<p class="note">Waiting for the first Environment Canada update. It needs signal once.</p>'; return; }
+  const tripDays = ['2026-12-24', '2026-12-25', '2026-12-26', '2026-12-27'];
+  let clashes = 0;
+  const html = e.towns.map(t => {
+    const pers = t.per.slice(0, 6);
+    return `<div class="ectown"><h4>${esc(t.n)}${t.now != null && t.now !== '' ? `<span>now ${Math.round(t.now)}°C</span>` : ''}</h4><ul>${pers.map(p => {
+      const c = ecClash(t.k, p); if (c) clashes++;
+      const drive = !p.night && (p.d === '2026-12-24' || p.d === '2026-12-27');
+      return `<li class="${drive ? 'drv' : ''}"><b>${esc(p.name)}${drive ? ' · drive day' : tripDays.includes(p.d) ? ' · trip' : ''}</b> ${esc(p.text)}${c ? `<em>${esc(c)}</em>` : ''}</li>`;
+    }).join('')}</ul></div>`;
+  }).join('');
+  $('ecOut').innerHTML = html + `<p class="note">Environment Canada, issued ${esc(fmtTime(Date.parse(e.towns[0].issued) || e.t))}. It covers about the next 6 days; the drive days appear once they're in range. <a href="https://weather.gc.ca/en/location/index.html?coords=49.37,-121.371">Open on weather.gc.ca</a></p>`;
+  $('ecSum').textContent = clashes ? `Disagrees with the hourly chart about rain vs snow in ${clashes} place${clashes > 1 ? 's' : ''}: open to see` : 'Official forecast for Hope, Merritt and Kamloops';
+  $('ecFold').classList.toggle('warn', !!clashes);
+};
 
 let rbOpen = false;
 document.addEventListener('toggle', e => { if (e.target.id === 'rbFold') rbOpen = e.target.open; }, true);
@@ -1101,7 +1187,7 @@ const setupByDate = () => {
 setupByDate();
 
 const drawLive = msg => {
-  drawRoute(); drawCams(); drawSnow();
+  drawRoute(); drawCams(); drawSnow(); drawEC();
   if (live.wx) wxData = live.wx;
   drawWx();
   if (!live.t) { $('liveStatus').textContent = msg || 'Waiting for the first live update…'; return; }
