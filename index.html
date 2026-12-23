@@ -972,8 +972,10 @@ const refresh = async manual => {
   busy = true; $('liveBtn').disabled = true; $('liveBtn').textContent = 'Updating…';
   const errs = [];
   const now = new Date(), today = ymd(now);
-  let start = today <= '2026-12-24' ? '2026-12-24' : today;
+  /* forecast cards: Dec 23 (the day before we leave) through Dec 27; once the trip is under way, start from today */
+  let start = today <= '2026-12-23' ? '2026-12-23' : today;
   const s0 = new Date(start + 'T12:00:00'); const e0 = new Date(s0); e0.setDate(e0.getDate() + 3);
+  if (ymd(e0) < '2026-12-27') e0.setTime(new Date('2026-12-27T12:00:00').getTime());
   const lat = PLACES.map(p => p.lat).join(','), lon = PLACES.map(p => p.lon).join(',');
   const [roadsR, localR, alertsR, dailyR, hourlyR, snowR, ecR, altR] = await Promise.allSettled([
     Promise.all([getJSON(O511 + '&road_name=Highway%201'), getJSON(O511 + '&road_name=Highway%205')]),
