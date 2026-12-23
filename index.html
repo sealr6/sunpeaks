@@ -230,6 +230,11 @@ details.fold2>summary{font-weight:600;font-size:15px;color:var(--teal)}
 .wx .item h3{margin-bottom:4px}
 .wd{display:grid;grid-template-columns:4.2em minmax(0,1fr) auto;gap:8px;align-items:center;font-size:15px;padding:6px 0;border-top:1px solid var(--line)}
 .wd b{font-variant-numeric:tabular-nums}
+.ecck{font-size:12px;line-height:1.3;margin-top:3px}
+.ecck.ok{color:light-dark(#145c2e,#8fe0aa)}
+.ecck.no{color:var(--red);font-weight:600}
+.ecck.na{color:var(--mute)}
+.wx .item>.ecck{font-size:13px;margin:2px 0 6px}
 .bar{height:8px;border-radius:4px;background:var(--line);position:relative;overflow:hidden}
 .bar i{position:absolute;top:0;bottom:0;background:linear-gradient(90deg,#8fd3ff,#ff8a7a);border-radius:4px}
 .roads{display:grid;gap:8px;margin:14px 0}
@@ -495,9 +500,10 @@ nav .s{display:none}
   </details>
   <h3 id="wxHead">Forecast</h3>
   <div class="wx" id="wx"></div>
+  <p class="note" id="wxNote"></p>
   <details class="route fold" id="ecFold">
-  <summary><h3>Environment Canada forecast</h3><span class="sumline" id="ecSum">Official forecast for Hope, Merritt and Kamloops</span></summary>
-  <p class="note">The official Government of Canada forecast, written by forecasters, for the towns on our route. It has no Sun Peaks forecast; Kamloops is the closest. The chart above uses the same Canadian model, but without the forecasters' adjustments, so where they disagree about rain vs snow, plan for the snow.</p>
+  <summary><h3>Environment Canada forecast</h3><span class="sumline" id="ecSum">Official forecast for Hope, Merritt, Kamloops and Revelstoke</span></summary>
+  <p class="note">The official Government of Canada forecast, written by forecasters, for the towns on our route. It has no Sun Peaks or Coquihalla Summit forecast. The charts above use Canada's GEM model without the forecasters' adjustments, so where they disagree about rain vs snow, plan for the snow.</p>
   <div id="ecOut"></div>
   </details>
   <p class="note">Winter tires (M+S or mountain snowflake) are required on the Coquihalla and the Sun Peaks road Oct 1 – Mar 31.</p>
@@ -758,6 +764,9 @@ const PLACES = [
   {n:'Coquihalla Summit', lat:49.6047, lon:-121.0861},
   {n:'Revelstoke', lat:50.9981, lon:-118.1957}
 ];
+const code = c => ({0:'Clear',1:'Mostly clear',2:'Partly cloudy',3:'Overcast',45:'Fog',48:'Freezing fog',51:'Drizzle',53:'Drizzle',55:'Drizzle',56:'Freezing drizzle',57:'Freezing drizzle',61:'Light rain',63:'Rain',65:'Heavy rain',66:'Freezing rain',67:'Freezing rain',71:'Light snow',73:'Snow',75:'Heavy snow',77:'Snow grains',80:'Showers',81:'Showers',82:'Heavy showers',85:'Snow showers',86:'Heavy snow showers',95:'Thunderstorm'}[c] || 'Mixed');
+const dayLbl = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString(undefined, {weekday:'short', day:'numeric'}); };
+const T0 = -25, T1 = 10, pct = v => Math.max(0, Math.min(100, (v - T0) / (T1 - T0) * 100)).toFixed(1);
 /* Dec 19 snapshot, shown until the first live forecast arrives */
 let wxData = {asOf:'Dec 19 snapshot', days:['2026-12-24','2026-12-25','2026-12-26','2026-12-27'], places:[
   {n:'Sun Peaks village',c:[71,3,45,3],hi:[-8.3,-7,-8,-7.4],lo:[-15,-13.5,-14.7,-15.1],sn:[0.6,0,0,0],p:[47,23,31,30]},
@@ -765,13 +774,35 @@ let wxData = {asOf:'Dec 19 snapshot', days:['2026-12-24','2026-12-25','2026-12-2
   {n:'Coquihalla Summit',c:[73,71,45,3],hi:[-5.7,-5.2,-9,-7.4],lo:[-16.3,-15.6,-17.3,-16],sn:[4.3,0.8,0,0],p:[80,54,46,51]},
   {n:'Revelstoke',c:[73,71,3,3],hi:[-1.9,-2.5,-3.1,-2.4],lo:[-12.2,-11.5,-14.5,-15.9],sn:[4,0.4,0,0],p:[72,50,35,40]}
 ]};
-const code = c => ({0:'Clear',1:'Mostly clear',2:'Partly cloudy',3:'Overcast',45:'Fog',48:'Freezing fog',51:'Drizzle',53:'Drizzle',55:'Drizzle',56:'Freezing drizzle',57:'Freezing drizzle',61:'Light rain',63:'Rain',65:'Heavy rain',66:'Freezing rain',67:'Freezing rain',71:'Light snow',73:'Snow',75:'Heavy snow',77:'Snow grains',80:'Showers',81:'Showers',82:'Heavy showers',85:'Snow showers',86:'Heavy snow showers',95:'Thunderstorm'}[c] || 'Mixed');
-const dayLbl = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString(undefined, {weekday:'short', day:'numeric'}); };
-const T0 = -25, T1 = 5, pct = v => Math.max(0, Math.min(100, (v - T0) / (T1 - T0) * 100)).toFixed(1);
-const drawWx = () => {
-  $('wxHead').textContent = 'Forecast · ' + wxData.asOf;
-  $('wx').innerHTML = wxData.places.map(w => `<div class="item"><h3>${esc(w.n)}</h3>${w.now ? `<div class="meta">Now: ${esc(w.now)}</div>` : ''}${w.c.map((c,i)=>`<div class="wd"><span>${dayLbl(wxData.days[i])}</span><span><span class="meta">${code(c)}${w.sn[i]?` · ${w.sn[i]} cm`:''} · ${w.p[i]}%</span><div class="bar" aria-hidden="true"><i style="left:${pct(w.lo[i])}%;right:${100-pct(w.hi[i])}%"></i></div></span><b>${Math.round(w.lo[i])}° / ${Math.round(w.hi[i])}°</b></div>`).join('')}<small>Low / high °C · snow · chance of precipitation</small></div>`).join('');
+/* Environment Canada check for one forecast card row (towns EC covers), or a note for places it doesn't */
+const RAINC = c => (c >= 51 && c <= 67) || (c >= 80 && c <= 82), SNOWC = c => (c >= 71 && c <= 77) || c === 85 || c === 86;
+const ecCheck = (place, d, gemCode, gemHi) => {
+  const t = live.ec && live.ec.towns && live.ec.towns.find(x => x.n === place.replace(' village', ''));
+  if (!t || !t.per[0] || t.per[0].temp === undefined) return '';
+  const p = t.per.find(x => x.d === d && !x.night);
+  if (!p) return '<div class="ecck na">Env Canada: not in its forecast yet</div>';
+  const firm = p.text.replace(/\d+ percent chance of (flurries|snow)[^.]*\./gi, '');
+  const ecSnowy = /snow|flurr|freezing/i.test(firm), ecRainy = /rain|showers|drizzle/i.test(p.text) && !ecSnowy;
+  const typeOff = (RAINC(gemCode) && ecSnowy) || (SNOWC(gemCode) && ecRainy);
+  const tempOff = p.temp != null && gemHi != null && Math.abs(p.temp - gemHi) > 3;
+  const what = `${esc(p.abbr || 'forecast')}${p.temp != null ? `, high ${Math.round(p.temp)}°` : ''}`;
+  return typeOff || tempOff ? `<div class="ecck no" title="${esc(p.text)}">⚠ Env Canada differs: ${what}${typeOff && ecSnowy ? '. Plan for snow' : ''}</div>` : `<div class="ecck ok" title="${esc(p.text)}">✓ Env Canada agrees: ${what}</div>`;
 };
+const ecPlaceNote = place => {
+  if (!live.ec) return '';
+  if (/Coquihalla/.test(place)) {
+    const w = (live.warns || []).filter(x => /coquihalla/i.test(x.where || ''));
+    return w.length ? `<div class="ecck no">⚠ Env Canada ${esc(w[0].name || 'statement')} for the Coquihalla: ${esc(w[0].text)}</div>` : '<div class="ecck ok">✓ No Env Canada highway statement for the Coquihalla right now (it has no Summit forecast to compare)</div>';
+  }
+  if (/Sun Peaks/.test(place)) return '<div class="ecck na">Env Canada has no Sun Peaks forecast to compare (Kamloops is 900 m lower)</div>';
+  return '';
+};
+const drawWx = () => {
+  $('wxHead').textContent = 'Forecast · ' + wxData.asOf + (live.wx ? ' · Canada\'s GEM model' : '');
+  $('wx').innerHTML = wxData.places.map(w => `<div class="item"><h3>${esc(w.n)}</h3>${w.now ? `<div class="meta">Now: ${esc(w.now)}</div>` : ''}${ecPlaceNote(w.n)}${w.c.map((c,i)=>`<div class="wd"><span>${dayLbl(wxData.days[i])}</span><span><span class="meta">${code(c)}${w.sn[i]?` · ${w.sn[i]} cm`:''} · ${w.p[i]}%</span><div class="bar" aria-hidden="true"><i style="left:${pct(w.lo[i])}%;right:${100-pct(w.hi[i])}%"></i></div>${live.wx ? ecCheck(w.n, wxData.days[i], c, w.hi[i]) : ''}</span><b>${Math.round(w.lo[i])}° / ${Math.round(w.hi[i])}°</b></div>`).join('')}<small>Low / high °C · snow · chance of precipitation</small></div>`).join('');
+  $('wxNote').innerHTML = live.ec ? 'Each day is checked against Environment Canada\'s official forecast where it has one: ✓ means it agrees (rain vs snow, and high within 3°); ⚠ means it differs, so go with Environment Canada. Hold a check line for its full text.' : '';
+};
+
 
 let st = {};
 try { st = JSON.parse(localStorage.getItem('spTrip') || '{}') || {}; } catch (e) {}
@@ -951,7 +982,7 @@ const refresh = async manual => {
     getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&daily=weather_code,temperature_2m_max,temperature_2m_min,snowfall_sum,precipitation_probability_max&models=gem_seamless&timezone=America%2FVancouver&start_date=${start}&end_date=${ymd(e0)}`),
     getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,weather_code&hourly=snowfall&forecast_hours=12&models=gem_seamless&timezone=America%2FVancouver`),
     getJSON(SN_URL),
-    Promise.all(EC_TOWNS.map(c => getJSON(`https://api.weather.gc.ca/collections/citypageweather-realtime/items/${c.id}?f=json&lang=en`))),
+    Promise.all(EC_TOWNS.map(c => getJSON(`https://api.weather.gc.ca/collections/citypageweather-realtime/items/${c.id}?f=json&lang=en`).catch(() => null))),
     /* backup roads: Hwy 3 and 5A, and Hwy 7 west of Hope (the Fraser Canyon comes with the Hwy 1 query) */
     getJSON(O511 + '&bbox=-122.4,49.1,-120.2,50.2')
   ]);
@@ -1009,14 +1040,20 @@ const refresh = async manual => {
   } else { errs.push('Open-Meteo hourly snow'); if (live.snowHrs) res.snowHrs = live.snowHrs; }
   if (ecR.status === 'fulfilled') {
     try {
-      res.ec = {t: Date.now(), towns: ecR.value.map((f, i) => {
+      const towns = ecR.value.map((f, i) => {
+        if (!f) return null;
         const p = f.properties || {}, fg = p.forecastGroup || {}, ts = (fg.timestamp && fg.timestamp.en) || p.lastUpdated;
         return {n: EC_TOWNS[i].n, k: EC_TOWNS[i].k, issued: ts, now: p.currentConditions && p.currentConditions.temperature ? p.currentConditions.temperature.value.en : null,
-          per: (fg.forecasts || []).map(x => { const name = (x.period && x.period.value && x.period.value.en) || ''; return {name: (x.period.textForecastName && x.period.textForecastName.en) || name, night: /night/i.test(name), d: ecDate(ts, name), text: (x.textSummary && x.textSummary.en) || ''}; })};
-      })};
+          per: (fg.forecasts || []).map(x => {
+            const name = (x.period && x.period.value && x.period.value.en) || '', tt = x.temperatures && x.temperatures.temperature && x.temperatures.temperature[0];
+            return {name: (x.period.textForecastName && x.period.textForecastName.en) || name, night: /night/i.test(name), d: ecDate(ts, name), text: (x.textSummary && x.textSummary.en) || '', abbr: (x.abbreviatedForecast && x.abbreviatedForecast.textSummary && x.abbreviatedForecast.textSummary.en) || '', temp: tt && tt.value ? +tt.value.en : null};
+          })};
+      }).filter(Boolean);
+      if (!towns.length) throw new Error('no towns');
+      res.ec = {t: Date.now(), towns};
     } catch (e) { errs.push('Environment Canada forecast'); if (live.ec) res.ec = live.ec; }
   } else { errs.push('Environment Canada forecast'); if (live.ec) res.ec = live.ec; }
-  res.ok = errs.length < 7;
+  res.ok = errs.length < 8;
   if (res.ok) { live = res; saveLive(); }
   busy = false; $('liveBtn').disabled = false; $('liveBtn').textContent = 'Refresh now';
   drawLive(!res.ok ? (live.t ? 'Could not reach the live sources. Showing the last update.' : 'Could not reach the live sources. No prior update is available.') : '');
@@ -1158,7 +1195,7 @@ $('snowtime').addEventListener('click', e => { const b = e.target.closest('[data
 $('snDep').addEventListener('change', e => { snDep[snDay] = +e.target.value; drawSnow(); });
 
 /* ---- Environment Canada city forecasts (Roads tab), checked against the hourly chart ---- */
-const EC_TOWNS = [{id:'bc-36', n:'Hope', k:0}, {id:'bc-49', n:'Merritt', k:2}, {id:'bc-45', n:'Kamloops', k:4}];
+const EC_TOWNS = [{id:'bc-36', n:'Hope', k:0}, {id:'bc-49', n:'Merritt', k:2}, {id:'bc-45', n:'Kamloops', k:4}, {id:'bc-65', n:'Revelstoke', k:null}];
 const vanYmd = t => new Intl.DateTimeFormat('en-CA', {timeZone: 'America/Vancouver', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date(t));
 const ecDate = (ts, name) => {
   const wd = String(name).split(' ')[0].toLowerCase(), base = Date.parse(ts) || Date.now();
@@ -1169,7 +1206,7 @@ const ecDate = (ts, name) => {
 const ecClash = (k, per) => {
   /* a bare "30 percent chance of flurries" isn't a firm call, so it doesn't count */
   const firm = per.text.replace(/\d+ percent chance of (flurries|snow)[^.]*\./gi, '');
-  const d = live.snowHrs; if (!d || !per.d || !/snow|flurr|freezing/i.test(firm)) return '';
+  const d = live.snowHrs; if (k == null || !d || !per.d || !/snow|flurr|freezing/i.test(firm)) return '';
   let rain = 0, snow = 0;
   const [a, b] = per.night ? [18, 30] : [6, 18];
   for (let h = a; h < b; h++) {
@@ -1193,7 +1230,7 @@ const drawEC = () => {
     }).join('')}</ul></div>`;
   }).join('');
   $('ecOut').innerHTML = html + `<p class="note">Environment Canada, issued ${esc(fmtTime(Date.parse(e.towns[0].issued) || e.t))}. It covers about the next 6 days; the drive days appear once they're in range. <a href="https://weather.gc.ca/en/location/index.html?coords=49.37,-121.371">Open on weather.gc.ca</a></p>`;
-  $('ecSum').textContent = clashes ? `Disagrees with the hourly chart about rain vs snow in ${clashes} place${clashes > 1 ? 's' : ''}: open to see` : 'Official forecast for Hope, Merritt and Kamloops';
+  $('ecSum').textContent = clashes ? `Disagrees with the hourly chart about rain vs snow in ${clashes} place${clashes > 1 ? 's' : ''}: open to see` : 'Official forecast for Hope, Merritt, Kamloops and Revelstoke';
   $('ecFold').classList.toggle('warn', !!clashes);
 };
 
