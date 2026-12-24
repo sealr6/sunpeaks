@@ -199,6 +199,9 @@ details.fold2>summary{font-weight:600;font-size:15px;color:var(--teal)}
 .plans button[aria-pressed="true"]{border-color:var(--ink);box-shadow:0 0 0 2px var(--ink) inset}
 .plans button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
 .pmap{margin:10px 0}
+.bestgo{background:var(--card);border:2px solid #1f9d55;border-left-width:8px;border-radius:12px;padding:14px 16px;margin-bottom:16px}.bestgo.y{border-color:#f2b705}.bestgo.r{border-color:#d11a2a}
+.bestgo h3{font-size:21px;margin:2px 0 6px}.bestgo p{margin:4px 0;font-size:15px}.bgk{font-weight:600;color:var(--mute);font-size:13px!important;text-transform:uppercase;letter-spacing:.04em}
+.bgalt{list-style:none;margin:8px 0;padding:0;display:grid;gap:4px;font-size:14px}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:#1f9d55}.dot.y{background:#f2b705}.dot.r{background:#d11a2a}
 #lmap{width:100%;height:340px;border-radius:10px;background:var(--bg);z-index:0}
 .mlbl{font:600 12px/1.2 Inter,sans-serif;padding:1px 5px}
 .phead{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
@@ -498,6 +501,7 @@ nav .s{display:none}
 
 <section class="band alt" id="weather"><div class="wrap">
   <h2>Weather &amp; roads</h2>
+  <div id="bestGo" class="bestgo" hidden></div>
   <div class="live" id="live">
     <div class="livehead">
       <div>
@@ -1495,9 +1499,22 @@ const freshSnow = (k, day, dep) => {
 };
 const SNOWWARN = /snowfall|winter storm|blizzard|freezing rain|snow squall|freezing drizzle/i;
 /* each plan gets its own level (red / yellow / green) from what's on its route; ★ marks the least disrupted of the three */
-const planScore = k => {
-  const P = PLANS[k], day = driveDay(), dep = snDep[day], checked = roadsChecked(k);
-  const ev = checked ? P.segs.flatMap(s => (live.segs && live.segs[s]) || []) : [];
+/* rough minutes from Vancouver to each road section, so timed closures (avalanche control windows) only count if you'd be there then */
+const SEG_AT = {h1w: 60, coq: 140, h5m: 205, sp: 290, a1fc: 170, a1ck: 260, c99sw: 80, c99d: 175, c99n: 230, c97: 290};
+const MON = {January:0,February:1,March:2,April:3,May:4,June:5,July:6,August:7,September:8,October:9,November:10,December:11};
+const evWindow = (txt, day) => {
+  const m = /Starting (\d+):(\d+) (AM|PM) \w+ on \w+ (\w+) (\d+), (\d{4}) until (\d+):(\d+) (AM|PM) \w+ on \w+ (\w+) (\d+), (\d{4})/.exec(txt || ''); if (!m) return null;
+  const d1 = `-${String(MON[m[4]] + 1).padStart(2, '0')}-${m[5].padStart(2, '0')}`, d2 = `-${String(MON[m[10]] + 1).padStart(2, '0')}-${m[11].padStart(2, '0')}`;
+  if (d1 !== day || d2 !== day) return d1 > day || d2 < day ? 'off' : null;
+  const mm = (h, mi, ap) => (+h % 12 + (ap === 'PM' ? 12 : 0)) * 60 + +mi;
+  return [mm(m[1], m[2], m[3]), mm(m[7], m[8], m[9])];
+};
+const planScore = (k, depO, dayO) => {
+  const P = PLANS[k], day = dayO || driveDay(), dep = depO == null ? snDep[day] : depO, checked = roadsChecked(k), back = day === '2026-12-27';
+  const ev = checked ? P.segs.flatMap(s => ((live.segs && live.segs[s]) || []).filter(i => {
+    const w = evWindow(i.text, day); if (w === 'off') return false; if (!w) return true;
+    const at = dep + (back ? P.min - (SEG_AT[s] || 0) : (SEG_AT[s] || 0)); return at >= w[0] - 40 && at <= w[1] + 20;
+  })) : [];
   const sev = ev.filter(i => i.lvl === 'severe'), cau = ev.filter(i => i.lvl === 'caution');
   const shut = sev.filter(i => /closed|closure|avalanche/i.test(i.text)), adv = sev.length - shut.length;
   const w = planWarns(k), wSnow = w.filter(x => x.lvl === 'severe' && SNOWWARN.test(x.name || '')), wOther = w.filter(x => x.lvl === 'severe' && !SNOWWARN.test(x.name || '')), wStat = w.filter(x => x.lvl !== 'severe');
@@ -1528,6 +1545,34 @@ const planColors = S => {
 };
 const RANK_LBL = {g: 'Most workable', y: 'Second choice', r: 'Least workable'};
 const bestPlan = S => S.slice().sort((a, b) => a.score - b.score)[0].k;
+/* suggested departure: tries every 30 min for each route; adds a penalty for driving in the dark (daylight about 8 AM to 4:15 PM) */
+const recDay = () => { const t = ymd(new Date()), n = new Date(), nm = n.getHours() * 60 + n.getMinutes(); return t < '2026-12-24' || (t === '2026-12-24' && nm < DEP_RANGE['2026-12-24'][1]) ? '2026-12-24' : t <= '2026-12-27' ? '2026-12-27' : null; };
+const darkMin = (dep, dur) => { const a = dep, b = dep + dur, s = 480, e = 975; return dur - Math.max(0, Math.min(b, e) - Math.max(a, s)); };
+const recommend = () => {
+  const day = recDay(); if (!day || !live.t) return null;
+  const n = new Date(), nm = ymd(n) === day ? n.getHours() * 60 + n.getMinutes() + 20 : 0, [a, b] = DEP_RANGE[day], all = [];
+  for (const k of PLAN_KEYS) for (let d = a; d <= b; d += 30) { if (d < nm) continue; const s = planScore(k, d, day), dk = darkMin(d, PLANS[k].min); all.push({k, dep: d, s, dk, tot: s.score + dk / 60 * 1.5}); }
+  if (!all.length) return null;
+  all.sort((x, y) => x.tot - y.tot);
+  const perPlan = PLAN_KEYS.map(k => all.find(x => x.k === k)).filter(Boolean);
+  return {day, top: all[0], perPlan};
+};
+const drawRec = () => {
+  const el = $('bestGo'); if (!el) return; const R = recommend();
+  if (!R) { el.hidden = !live.t ? false : true; if (!live.t) el.innerHTML = '<h3>Suggested departure</h3><p class="note">Waiting for the first live check…</p>'; return; }
+  el.hidden = false;
+  const {day, top} = R, back = day === '2026-12-27', P = PLANS[top.k], from = back ? 'Sun Peaks' : 'Vancouver', to = back ? 'home in Vancouver' : 'Woodhaven #12';
+  const col = planColors(PLAN_KEYS.map(k => planScore(k, top.dep, day)));
+  const alt = R.perPlan.filter(x => x.k !== top.k).map(x => `<li><span class="dot ${col[x.k]}"></span><b>${PLANS[x.k].n}</b> · best at ${clock(x.dep)} · ${esc(x.s.label)}</li>`).join('');
+  const why = top.s.why.slice(0, 3).join(' · ') + (top.dk > 20 ? ` · about ${hm(top.dk)} of it in the dark` : ' · all in daylight');
+  el.className = 'bestgo';
+  el.innerHTML = `<p class="bgk">Suggested for ${dayLbl(day)}</p><h3>Leave ${from} at ${clock(top.dep)} by ${P.n} · ${esc(P.t)}</h3>
+    <p>Reach ${to} around ${clock(top.dep + P.min)} without stops (plan for longer in snow)${back ? '' : '; check-in is 4 PM'}. ${esc(top.s.label)}: ${esc(why)}.</p>
+    ${alt ? `<ul class="bgalt">${alt}</ul>` : ''}
+    <div class="btns"><button type="button" class="book" id="bgUse">Show this plan and time</button></div>
+    <p class="note">Worked out from DriveBC (closures, advisories, avalanche-control times), Environment Canada warnings, hourly GEM snow along each route, drive time and daylight, as of the last update. It's a guide: check DriveBC before you leave.</p>`;
+  $('bgUse').onclick = () => { plan = top.k; try { localStorage.setItem('spPlan', plan); } catch (e) {} snDep[day] = top.dep; snDay = day; drawLive(); $('planView').scrollIntoView({behavior: 'smooth', block: 'start'}); };
+};
 const DOT = {g: '🟢', y: '🟡', r: '🔴', '': '⚪'};
 /* route map: Leaflet + OpenStreetMap tiles, road geometry from the public OSRM router (town coordinates only), kept on the phone after the first load */
 let mapFor = '', lf = null, lfMap = null, lfLayers = [], lfBounds = null;
@@ -1572,11 +1617,12 @@ const fitMap = () => { if (lfMap && lfBounds) { lfMap.invalidateSize(); lfMap.fi
 const evLine = i => `${i.lvl === 'severe' ? '<b style="color:#d11a2a">' : i.lvl === 'caution' ? '<b>' : '<span>'}${esc(i.type)}</${i.lvl === 'severe' || i.lvl === 'caution' ? 'b' : 'span'}>: ${esc(i.text)}`;
 const drawPlan = () => {
   const P = PLANS[plan], day = driveDay(), back = day === '2026-12-27', dep = snDep[day];
-  const S = live.t ? PLAN_KEYS.map(planScore) : null, col = S ? planColors(S) : {}, me = S && S.find(s => s.k === plan);
+  const S = live.t ? PLAN_KEYS.map(k => planScore(k)) : null, col = S ? planColors(S) : {}, me = S && S.find(s => s.k === plan);
   const best = S ? bestPlan(S) : null;
   const lab = (k, s) => !s ? 'No live check yet' : RANK_LBL[col[k]] + ' · ' + s.label + (s.checked ? '' : ' · roads not checked');
   $('planSel').innerHTML = PLAN_KEYS.map(k => { const Q = PLANS[k], s = S && S.find(x => x.k === k); return `<option value="${k}"${k === plan ? ' selected' : ''}>${DOT[col[k] || '']} ${Q.n} · ${esc(Q.t.replace(/ \(.*\)$/, ''))} · ${esc(lab(k, s))}</option>`; }).join('');
   $('planPick').innerHTML = PLAN_KEYS.map(k => { const s = S && S.find(x => x.k === k); return `<button type="button" data-plan="${k}" class="${col[k] || ''}" aria-pressed="${k === plan}"><b>${PLANS[k].n}</b><i>${s ? RANK_LBL[col[k]] : 'No live check yet'}</i>${s ? `<small>${esc(s.label)}</small>` : ''}</button>`; }).join('');
+  drawRec();
   $('planWhy').innerHTML = S ? `<b>${P.n}:</b> ${esc(me.why.join(' · ') || 'nothing reported')}.${me.checked ? '' : ' <b>DriveBC wasn\'t reached in the last update, so road closures aren\'t counted.</b>'}<br>The colours rank the three routes for ${dayLbl(day)}, leaving ${back ? 'Sun Peaks' : 'Vancouver'} at ${clock(dep)} (change the time in the snow table below): green is the most workable, red the least. The line under each plan says what's actually on it, so a green plan can still have a snowfall warning. The ranking counts closures and major DriveBC advisories, snowfall warnings and heavy snow, fresh snow on the road, other warnings, road cautions and extra driving time.` : '';
   const stops = P.stops, last = stops[stops.length - 1];
   $('planHead').innerHTML = `<div class="phead"><h3>${P.n}: ${esc(P.t)}</h3><span class="note">${back ? 'Dec 27 · home' : 'Dec 24 · to Sun Peaks'} · ${last.km} km · about ${hm(last.min)} without stops</span></div><p>${esc(P.x)}</p><div class="links"><a href="${pbMap(['Vancouver, BC', 'Sun Peaks, BC', P.via], back)}">Open ${P.n} in Google Maps ›</a></div>`;
