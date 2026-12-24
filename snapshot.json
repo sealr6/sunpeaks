@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 15:30 -07:00",
-    "fetched_at_utc":  "2026-12-24T22:30:07Z",
+    "fetched_at_local":  "2026-12-24 15:40 -07:00",
+    "fetched_at_utc":  "2026-12-24T22:40:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -261,21 +261,6 @@
                                                               ]
                                             },
                                "lonlat":  "-119.00003,49.057299999999998"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-112158",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Slippery sections between Junction Highway 12 (Lytton) and Colvin Road (near Spences Bridge). Last update: December 24th, 2026 at 11:16am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T11:16:22-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-24T13:48/"
-                                                              ]
-                                            },
-                               "lonlat":  "-121.57671999999999,50.223680000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-110906",
@@ -1183,8 +1168,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3A BOTH",
-                               "description":  "Slippery sections and Snowing between Brilliant Powerplant Road (1 mile east of Brilliant) and Baker Street (near Nelson). Last update: December 24th, 2026 at 11:11am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T11:11:49-07:00",
+                               "description":  "Slippery sections and Snowing between Brilliant Powerplant Road (1 mile east of Brilliant) and Baker Street (near Nelson). Last update: December 24th, 2026 at 3:38pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T15:38:18-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T04:05/"
@@ -1718,6 +1703,21 @@
                                "lonlat":  "-122.33817000000001,49.038150000000002"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-111665",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 23 BOTH",
+                               "description":  "Compact snow, Slippery sections and Limited visibility with snow between Junction Highway 1 and Downie Ck. Bridge (Revelstoke). Last update: December 24th, 2026 at 7:01am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-24T07:01:43-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-20T10:31/"
+                                                              ]
+                                            },
+                               "lonlat":  "-118.21051,51.010469999999998"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-100077",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -1733,19 +1733,19 @@
                                "lonlat":  "-122.94833151,49.189938980000001"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112026",
+                               "id":  "drivebc.ca/RIDE-112158",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 97B BOTH",
-                               "description":  "Slippery sections between Black Road and the end of Highway 97B (Salmon Arm). Last update: December 24th, 2026 at 6:32am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T06:32:46-07:00",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Slippery sections between Junction Highway 12 (Lytton) and Colvin Road (near Spences Bridge). Last update: December 24th, 2026 at 11:16am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-24T11:16:22-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-23T12:05/"
+                                                                  "2026-12-24T13:48/"
                                                               ]
                                             },
-                               "lonlat":  "-119.21083,50.664029999999997"
+                               "lonlat":  "-121.57671999999999,50.223680000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-110615",
@@ -1973,19 +1973,19 @@
                                "lonlat":  "-120.83219,50.488460000000003"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111665",
+                               "id":  "drivebc.ca/RIDE-112026",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 23 BOTH",
-                               "description":  "Compact snow, Slippery sections and Limited visibility with snow between Junction Highway 1 and Downie Ck. Bridge (Revelstoke). Last update: December 24th, 2026 at 7:01am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T07:01:43-07:00",
+                               "roads":  "Highway 97B BOTH",
+                               "description":  "Slippery sections between Black Road and the end of Highway 97B (Salmon Arm). Last update: December 24th, 2026 at 6:32am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-24T06:32:46-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-20T10:31/"
+                                                                  "2026-12-23T12:05/"
                                                               ]
                                             },
-                               "lonlat":  "-118.21051,51.010469999999998"
+                               "lonlat":  "-119.21083,50.664029999999997"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111780",
