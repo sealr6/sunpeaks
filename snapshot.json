@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 14:50 -07:00",
-    "fetched_at_utc":  "2026-12-24T21:50:07Z",
+    "fetched_at_local":  "2026-12-24 15:00 -07:00",
+    "fetched_at_utc":  "2026-12-24T22:00:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1643,6 +1643,21 @@
                                "lonlat":  "-119.24216,50.337330000000001"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-112198",
+                               "event_type":  "INCIDENT",
+                               "severity":  "MAJOR",
+                               "headline":  "INCIDENT",
+                               "roads":  "Highway 1 E",
+                               "description":  "Vehicle stall at Highway 1, In Surrey and East end of Port Mann Bridge. Right lane blocked. Watch for traffic control. Last update: December 24th, 2026 at 2:51pm PCT. Next update: December 24th, 2026 at 3:45pm PCT.",
+                               "updated":  "2026-12-24T14:51:28-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-24T21:51/"
+                                                              ]
+                                            },
+                               "lonlat":  "-122.8096,49.211869999999998"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-111876",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -2378,7 +2393,7 @@
                                                    },
                              "Merritt":  {
                                              "total_cm":  0,
-                                             "min_temp_c":  -2.2
+                                             "min_temp_c":  -2.8
                                          },
                              "Kamloops":  {
                                               "total_cm":  0,
@@ -2390,27 +2405,27 @@
                                            },
                              "Boston Bar":  {
                                                 "total_cm":  0,
-                                                "min_temp_c":  1.5
+                                                "min_temp_c":  1.4
                                             },
                              "Lytton":  {
                                             "total_cm":  0,
-                                            "min_temp_c":  -1.6
+                                            "min_temp_c":  -1.9
                                         },
                              "Cache Creek":  {
                                                  "total_cm":  0,
                                                  "min_temp_c":  -1.7
                                              },
                              "Whistler":  {
-                                              "total_cm":  0.7,
+                                              "total_cm":  1.6,
                                               "min_temp_c":  -3
                                           },
                              "Duffey Lake summit":  {
-                                                        "total_cm":  0.6,
+                                                        "total_cm":  0.8,
                                                         "min_temp_c":  -8.7
                                                     },
                              "Lillooet":  {
                                               "total_cm":  0,
-                                              "min_temp_c":  -1.1
+                                              "min_temp_c":  -1.6
                                           }
                          }
 }
