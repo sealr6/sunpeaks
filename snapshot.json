@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 16:00 -07:00",
-    "fetched_at_utc":  "2026-12-24T23:00:07Z",
+    "fetched_at_local":  "2026-12-24 16:10 -07:00",
+    "fetched_at_utc":  "2026-12-24T23:10:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -598,8 +598,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Compact snow, Slippery sections and Limited visibility with snow between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 24th, 2026 at 6:58am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T06:58:37-07:00",
+                               "description":  "Compact snow, Slippery sections and Limited visibility with snow between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 24th, 2026 at 4:04pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T16:04:42-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-22T17:58/"
@@ -1393,8 +1393,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 23 BOTH",
-                               "description":  "Compact snow, Slippery sections and Blowing snow between Junction Highway 31 and Junction Highway 1 (Revelstoke). Last update: December 24th, 2026 at 3:52pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T15:52:29-07:00",
+                               "description":  "Compact snow, Slippery sections and Blowing snow between Junction Highway 31 and Junction Highway 1 (Revelstoke). Last update: December 24th, 2026 at 4:04pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T16:04:36-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-20T10:31/"
@@ -1566,21 +1566,6 @@
                                                               ]
                                             },
                                "lonlat":  "-119.82857,49.259709999999998"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-112034",
-                               "event_type":  "INCIDENT",
-                               "severity":  "MAJOR",
-                               "headline":  "INCIDENT",
-                               "roads":  "Highway 5 BOTH",
-                               "description":  "Adverse weather from Highway 5, Hope to Merritt. Expect delays. Last update: December 24th, 2026 at 10:42am PCT. Next update: December 24th, 2026 at 3:00pm PCT. Heavy snowfall and limited visibility expected between Hope and Merritt. Be prepared and plan accordingly. Commercial vehicles must carry chains and comply with mandatory chain-up requirements when activated or directed by CVSE. Watch for crews and equipment working.",
-                               "updated":  "2026-12-24T10:42:53-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-23T15:30/"
-                                                              ]
-                                            },
-                               "lonlat":  "-121.35626999999999,49.363869999999999"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112178",
@@ -1993,8 +1978,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 23 BOTH",
-                               "description":  "Compact snow, Slippery sections and Limited visibility with snow between Junction Highway 1 and Downie Ck. Bridge (Revelstoke). Last update: December 24th, 2026 at 7:01am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T07:01:43-07:00",
+                               "description":  "Compact snow, Slippery sections and Limited visibility with snow between Junction Highway 1 and Downie Ck. Bridge (Revelstoke). Last update: December 24th, 2026 at 4:04pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T16:04:37-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-20T10:31/"
@@ -2008,8 +1993,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Compact snow, Slippery sections and Limited visibility with snow between Victoria Road W (Revelstoke) and Albert Canyon Chain Up Area (3 miles east of East Boundary of Mount Revelstoke National Park). Last update: December 24th, 2026 at 6:58am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T06:58:38-07:00",
+                               "description":  "Compact snow, Slippery sections and Limited visibility with snow between Victoria Road W (Revelstoke) and Albert Canyon Chain Up Area (3 miles east of East Boundary of Mount Revelstoke National Park). Last update: December 24th, 2026 at 4:04pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T16:04:41-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T09:55/"
@@ -2031,21 +2016,6 @@
                                                               ]
                                             },
                                "lonlat":  "-117.27594000000001,50.51041"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-110238",
-                               "event_type":  "CONSTRUCTION",
-                               "severity":  "MINOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Highway 15 N",
-                               "description":  "Utility work from Highway 15, In Surrey and 2 Avenue to In Surrey and 4 Avenue. Starting 8:00 AM PCT on Monday December 14, 2026 until 4:00 PM PCT on Thursday December 24, 2026. From 8:00 AM to 4:00 PM PCT, weekdays. Last update: December 10th, 2026 at 8:39am PCT. Crews will be working along the shoulder.",
-                               "updated":  "2026-12-10T08:39:07-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-14T15:00/2026-12-24T23:00"
-                                                              ]
-                                            },
-                               "lonlat":  "-122.73524,49.005569999999999"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-103722",
@@ -2083,8 +2053,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Compact snow, Slippery sections and Limited visibility with snow between Perry River Bridge (25 miles east of Sicamous) and Three Valley Avalanche Gate (18 miles west of Revelstoke). Last update: December 24th, 2026 at 6:58am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T06:58:36-07:00",
+                               "description":  "Compact snow, Slippery sections and Limited visibility with snow between Perry River Bridge (25 miles east of Sicamous) and Three Valley Avalanche Gate (18 miles west of Revelstoke). Last update: December 24th, 2026 at 4:04pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T16:04:40-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T09:54/"
@@ -2302,16 +2272,16 @@
                           "type":  "warning",
                           "region":  "Coquihalla Highway - Hope to Merritt",
                           "status":  "continued",
-                          "expires":  "2026-12-25T04:33:51.185Z",
-                          "text":  "What:\n- Moderate to heavy snowfall affecting holiday travel\n- Potential freezing rain this morning.\n\nWhen:\nNow easing late this afternoon.\n\nWhere:\n- Coquihalla - from Hope to Merritt: Total snowfall accumulations of 20 - 40 cm \n- Highway 3 - from Hope to Princeton via Allison Pass: Total snowfall accumulations of 10 - 20 cm \n- Manning - Skagit Valley: Total snowfall accumulations of 10 - 20 cm \n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures is bringing snow to the higher elevation interior highways today with the highest snowfall amounts near Coquihalla Summit. Snow will ease this afternoon. \n\nThere exists a potential of freezing rain this morning, leading to potentially slick roads and black ice.\n\nAdditionally, the Coquihalla could see another 5-10 cm on Christmas day.\n\nTravel will likely be hazardous. Visibility will likely be reduced at times. Road closures are possible.\n\nWeather in the mountains can change suddenly resulting in hazardous driving conditions.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel. Prepare for some disruptions to transportation, services, and utilities. The site https://shiftintowinter.ca/ reminds drivers to know before you go. Adjust to winter driving behaviour and use winter tires and chains.\n\nRoad conditions are available at https://www.drivebc.ca/.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
+                          "expires":  "2026-12-25T05:34:31.384Z",
+                          "text":  "What:\n- Moderate to heavy snowfall affecting holiday travel\n\nWhen:\nNow to early this evening.\n\nWhere:\n- Coquihalla - from Hope to Merritt: Total snowfall accumulations of 20 - 30 cm \n- Highway 3 - from Hope to Princeton via Allison Pass: Total snowfall accumulations of 10 - 15 cm \n- Manning - Skagit Valley: Total snowfall accumulations of 10 cm \n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures is bringing snow to the higher elevation interior highways today. Snow will ease early this evening. \n\nAdditionally, the Coquihalla could see another 5-10 cm on Christmas day.\n\nTravel will likely be challenging.\n\nWeather in the mountains can change suddenly resulting in hazardous driving conditions.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel. The site https://shiftintowinter.ca/ reminds drivers to know before you go. Adjust to winter driving behaviour and use winter tires and chains.\n\nRoad conditions are available at https://www.drivebc.ca/.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
                       },
                       {
                           "name":  "snowfall warning",
                           "type":  "warning",
                           "region":  "Highway 3 - Hope to Princeton via Allison Pass",
                           "status":  "continued",
-                          "expires":  "2026-12-25T04:33:51.185Z",
-                          "text":  "What:\n- Moderate to heavy snowfall affecting holiday travel\n- Potential freezing rain this morning.\n\nWhen:\nNow easing late this afternoon.\n\nWhere:\n- Coquihalla - from Hope to Merritt: Total snowfall accumulations of 20 - 40 cm \n- Highway 3 - from Hope to Princeton via Allison Pass: Total snowfall accumulations of 10 - 20 cm \n- Manning - Skagit Valley: Total snowfall accumulations of 10 - 20 cm \n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures is bringing snow to the higher elevation interior highways today with the highest snowfall amounts near Coquihalla Summit. Snow will ease this afternoon. \n\nThere exists a potential of freezing rain this morning, leading to potentially slick roads and black ice.\n\nAdditionally, the Coquihalla could see another 5-10 cm on Christmas day.\n\nTravel will likely be hazardous. Visibility will likely be reduced at times. Road closures are possible.\n\nWeather in the mountains can change suddenly resulting in hazardous driving conditions.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel. Prepare for some disruptions to transportation, services, and utilities. The site https://shiftintowinter.ca/ reminds drivers to know before you go. Adjust to winter driving behaviour and use winter tires and chains.\n\nRoad conditions are available at https://www.drivebc.ca/.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
+                          "expires":  "2026-12-25T05:34:31.384Z",
+                          "text":  "What:\n- Moderate to heavy snowfall affecting holiday travel\n\nWhen:\nNow to early this evening.\n\nWhere:\n- Coquihalla - from Hope to Merritt: Total snowfall accumulations of 20 - 30 cm \n- Highway 3 - from Hope to Princeton via Allison Pass: Total snowfall accumulations of 10 - 15 cm \n- Manning - Skagit Valley: Total snowfall accumulations of 10 cm \n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures is bringing snow to the higher elevation interior highways today. Snow will ease early this evening. \n\nAdditionally, the Coquihalla could see another 5-10 cm on Christmas day.\n\nTravel will likely be challenging.\n\nWeather in the mountains can change suddenly resulting in hazardous driving conditions.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel. The site https://shiftintowinter.ca/ reminds drivers to know before you go. Adjust to winter driving behaviour and use winter tires and chains.\n\nRoad conditions are available at https://www.drivebc.ca/.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
                       },
                       {
                           "name":  "snowfall warning",
@@ -2326,8 +2296,8 @@
                           "type":  "warning",
                           "region":  "Manning - Skagit Valley",
                           "status":  "continued",
-                          "expires":  "2026-12-25T04:33:51.185Z",
-                          "text":  "What:\n- Moderate to heavy snowfall affecting holiday travel\n- Potential freezing rain this morning.\n\nWhen:\nNow easing late this afternoon.\n\nWhere:\n- Coquihalla - from Hope to Merritt: Total snowfall accumulations of 20 - 40 cm \n- Highway 3 - from Hope to Princeton via Allison Pass: Total snowfall accumulations of 10 - 20 cm \n- Manning - Skagit Valley: Total snowfall accumulations of 10 - 20 cm \n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures is bringing snow to the higher elevation interior highways today with the highest snowfall amounts near Coquihalla Summit. Snow will ease this afternoon. \n\nThere exists a potential of freezing rain this morning, leading to potentially slick roads and black ice.\n\nAdditionally, the Coquihalla could see another 5-10 cm on Christmas day.\n\nTravel will likely be hazardous. Visibility will likely be reduced at times. Road closures are possible.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel. Prepare for some disruptions to transportation, services, and utilities.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
+                          "expires":  "2026-12-25T05:34:31.384Z",
+                          "text":  "What:\n- Moderate to heavy snowfall affecting holiday travel\n\nWhen:\nNow to early this evening.\n\nWhere:\n- Coquihalla - from Hope to Merritt: Total snowfall accumulations of 20 - 30 cm \n- Highway 3 - from Hope to Princeton via Allison Pass: Total snowfall accumulations of 10 - 15 cm \n- Manning - Skagit Valley: Total snowfall accumulations of 10 cm \n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures is bringing snow to the higher elevation interior highways today. Snow will ease early this evening. \n\nAdditionally, the Coquihalla could see another 5-10 cm on Christmas day.\n\nTravel will likely be challenging.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
                       },
                       {
                           "name":  "snowfall warning",
