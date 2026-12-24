@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 13:50 -07:00",
-    "fetched_at_utc":  "2026-12-24T20:50:07Z",
+    "fetched_at_local":  "2026-12-24 14:00 -07:00",
+    "fetched_at_utc":  "2026-12-24T21:00:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -2358,39 +2358,39 @@
                   ],
     "snow_next_12h_cm":  {
                              "Coquihalla Summit":  {
-                                                       "total_cm":  2.5,
+                                                       "total_cm":  2.4,
                                                        "min_temp_c":  -8.3
                                                    },
                              "Merritt":  {
                                              "total_cm":  0,
-                                             "min_temp_c":  -1.8
+                                             "min_temp_c":  -2.2
                                          },
                              "Kamloops":  {
                                               "total_cm":  0,
                                               "min_temp_c":  -4.1
                                           },
                              "Sun Peaks":  {
-                                               "total_cm":  1.2,
+                                               "total_cm":  1.1,
                                                "min_temp_c":  -2.8
                                            },
                              "Boston Bar":  {
                                                 "total_cm":  0,
-                                                "min_temp_c":  1
+                                                "min_temp_c":  1.5
                                             },
                              "Lytton":  {
                                             "total_cm":  0,
-                                            "min_temp_c":  -1.3
+                                            "min_temp_c":  -1.6
                                         },
                              "Cache Creek":  {
                                                  "total_cm":  0,
                                                  "min_temp_c":  -1.7
                                              },
                              "Whistler":  {
-                                              "total_cm":  0.3,
+                                              "total_cm":  0.7,
                                               "min_temp_c":  -3
                                           },
                              "Duffey Lake summit":  {
-                                                        "total_cm":  0.1,
+                                                        "total_cm":  0.6,
                                                         "min_temp_c":  -8.7
                                                     },
                              "Lillooet":  {
