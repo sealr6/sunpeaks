@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 13:30 -07:00",
-    "fetched_at_utc":  "2026-12-24T20:30:07Z",
+    "fetched_at_local":  "2026-12-24 13:40 -07:00",
+    "fetched_at_utc":  "2026-12-24T20:40:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -43,29 +43,14 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 22 BOTH",
-                               "description":  "Slippery sections and Compact snow between Second Street (near Trail) and the end of Highway 22 (Castlegar). Last update: December 24th, 2026 at 11:15am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T11:15:02-07:00",
+                               "description":  "Compact snow, Slushy with slippery sections and Snowing between Second Street (near Trail) and the end of Highway 22 (Castlegar). Last update: December 24th, 2026 at 1:37pm PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-24T13:37:47-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T04:00/"
                                                               ]
                                             },
                                "lonlat":  "-117.71566,49.096910000000001"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-111347",
-                               "event_type":  "CONSTRUCTION",
-                               "severity":  "MINOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Highway 1 S",
-                               "description":  "Road maintenance from Highway 1, In Revelstoke and Victoria Rd to In Revelstoke and At Alpine Lane W. Starting 8:00 AM PCT on Wednesday January 13, 2027 until 5:00 PM PCT on Thursday January 14, 2027. From 8:00 AM to 5:00 PM PCT, Wednesday and Thursday. Right lane closed. Last update: December 17th, 2026 at 2:10pm PCT.",
-                               "updated":  "2026-12-17T14:10:31-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2027-01-13T15:00/2027-01-15T00:00"
-                                                              ]
-                                            },
-                               "lonlat":  "-118.21581999999999,51.009439999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111729",
@@ -118,8 +103,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Slippery sections and Compact snow between Junction Highway 22 (near Castlegar) and Meadows Road (10 miles west of Salmo). Last update: December 24th, 2026 at 11:14am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T11:14:43-07:00",
+                               "description":  "Compact snow, Snowing and Slushy with slippery sections between Junction Highway 22 (near Castlegar) and Meadows Road (10 miles west of Salmo). Last update: December 24th, 2026 at 1:36pm PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-24T13:36:53-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-23T12:08/"
@@ -278,19 +263,19 @@
                                "lonlat":  "-119.00003,49.057299999999998"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112184",
-                               "event_type":  "CONSTRUCTION",
+                               "id":  "drivebc.ca/RIDE-112158",
+                               "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Highway 11 S",
-                               "description":  "Road maintenance from Highway 11, In Abbotsford and Bateman Rd to In Abbotsford and South Fraser Way. Starting 8:30 AM PCT on Thursday December 24, 2026 until 2:30 PM PCT on Thursday December 24, 2026. Left lane closed. Last update: December 24th, 2026 at 9:34am PCT.",
-                               "updated":  "2026-12-24T09:34:23-07:00",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Slippery sections between Junction Highway 12 (Lytton) and Colvin Road (near Spences Bridge). Last update: December 24th, 2026 at 11:16am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-24T11:16:22-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-24T15:30/2026-12-24T21:30"
+                                                                  "2026-12-24T13:48/"
                                                               ]
                                             },
-                               "lonlat":  "-122.28565,49.0747"
+                               "lonlat":  "-121.57671999999999,50.223680000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-110906",
@@ -403,8 +388,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Slippery sections and Compact snow between Riverside Drive (near Grand Forks) and Paulson Cross Country Recsite (near Christina Lake). Last update: December 24th, 2026 at 11:14am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T11:14:27-07:00",
+                               "description":  "Slippery sections and Compact snow between Riverside Drive (near Grand Forks) and Paulson Cross Country Recsite (near Christina Lake). Last update: December 24th, 2026 at 1:35pm PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-24T13:35:56-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T04:00/"
@@ -808,8 +793,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Compact snow and Slippery sections between Gowrie Street (1 mile east of Greenwood) and Wilgress South Road (2 miles west of Eholt Summit). Last update: December 24th, 2026 at 11:14am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T11:14:21-07:00",
+                               "description":  "Compact snow and Slippery sections between Gowrie Street (1 mile east of Greenwood) and Wilgress South Road (2 miles west of Eholt Summit). Last update: December 24th, 2026 at 1:35pm PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-24T13:35:32-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-20T22:51/"
@@ -1133,19 +1118,19 @@
                                "lonlat":  "-117.81018,50.249119999999998"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111763",
+                               "id":  "drivebc.ca/RIDE-112173",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 6 EW BOTH",
-                               "description":  "Slippery sections and Compact snow between Needles Ferry (Needles) and Junction Highway 23 (Nakusp). Last update: December 24th, 2026 at 11:12am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T11:12:13-07:00",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Slippery sections and Compact snow between Nicoamen River Road (near Spences Bridge) and Juniper Beach Prov Park Access Road (8 miles east of Cache Creek). Last update: December 24th, 2026 at 8:45am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-24T08:45:17-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-21T04:02/"
+                                                                  "2026-12-24T14:26/"
                                                               ]
                                             },
-                               "lonlat":  "-118.08257999999999,49.871850000000002"
+                               "lonlat":  "-121.35836,50.414270000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111719",
@@ -1183,8 +1168,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Compact snow and Slippery sections between Nine Mile Place Road (20 miles east of Osoyoos) and Beadman Road (near Rock Creek). Last update: December 24th, 2026 at 11:14am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T11:14:14-07:00",
+                               "description":  "Compact snow and Slippery sections between Nine Mile Place Road (20 miles east of Osoyoos) and Beadman Road (near Rock Creek). Last update: December 24th, 2026 at 1:35pm PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-24T13:35:22-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-20T22:51/"
@@ -1213,8 +1198,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Slippery sections and Compact snow between Highway 3B and Columbia Avenue (Castlegar). Last update: December 24th, 2026 at 11:14am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T11:14:39-07:00",
+                               "description":  "Compact snow, Snowing and Slushy with slippery sections between Highway 3B and Columbia Avenue (Castlegar). Last update: December 24th, 2026 at 1:36pm PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-24T13:36:53-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-20T22:52/"
@@ -1538,19 +1523,19 @@
                                "lonlat":  "-121.61158,50.796210000000002"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112174",
-                               "event_type":  "ROAD_CONDITION",
+                               "id":  "drivebc.ca/RIDE-111347",
+                               "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 12 BOTH",
-                               "description":  "Slippery sections between Six Mile Road (27 miles north of Lytton) and the end of Highway 12 (Lillooet). Last update: December 24th, 2026 at 7:26am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T07:26:14-07:00",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Highway 1 S",
+                               "description":  "Road maintenance from Highway 1, In Revelstoke and Victoria Rd to In Revelstoke and At Alpine Lane W. Starting 8:00 AM PCT on Wednesday January 13, 2027 until 5:00 PM PCT on Thursday January 14, 2027. From 8:00 AM to 5:00 PM PCT, Wednesday and Thursday. Right lane closed. Last update: December 17th, 2026 at 2:10pm PCT.",
+                               "updated":  "2026-12-17T14:10:31-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-24T14:26/"
+                                                                  "2027-01-13T15:00/2027-01-15T00:00"
                                                               ]
                                             },
-                               "lonlat":  "-121.68210999999999,50.445459999999997"
+                               "lonlat":  "-118.21581999999999,51.009439999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-101659",
@@ -1566,21 +1551,6 @@
                                                               ]
                                             },
                                "lonlat":  "-121.50308697,50.250226920000003"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-112173",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Slippery sections and Compact snow between Nicoamen River Road (near Spences Bridge) and Juniper Beach Prov Park Access Road (8 miles east of Cache Creek). Last update: December 24th, 2026 at 8:45am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T08:45:17-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-24T14:26/"
-                                                              ]
-                                            },
-                               "lonlat":  "-121.35836,50.414270000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111766",
@@ -1738,8 +1708,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Slippery sections and Compact snow between 68th Avenue (near Christina Lake) and Paulson Cross Country Recsite (15 miles east of Christina Lake). Last update: December 24th, 2026 at 11:14am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T11:14:31-07:00",
+                               "description":  "Slippery sections and Compact snow between 68th Avenue (near Christina Lake) and Paulson Cross Country Recsite (15 miles east of Christina Lake). Last update: December 24th, 2026 at 1:36pm PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-24T13:36:13-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-13T11:52/"
@@ -1761,6 +1731,21 @@
                                                               ]
                                             },
                                "lonlat":  "-119.00870999999999,50.764989999999997"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-112184",
+                               "event_type":  "CONSTRUCTION",
+                               "severity":  "MINOR",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Highway 11 S",
+                               "description":  "Road maintenance from Highway 11, In Abbotsford and Bateman Rd to In Abbotsford and South Fraser Way. Starting 8:30 AM PCT on Thursday December 24, 2026 until 2:30 PM PCT on Thursday December 24, 2026. Left lane closed. Last update: December 24th, 2026 at 9:34am PCT.",
+                               "updated":  "2026-12-24T09:34:23-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-24T15:30/2026-12-24T21:30"
+                                                              ]
+                                            },
+                               "lonlat":  "-122.28565,49.0747"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112023",
@@ -2098,8 +2083,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Slippery sections and Compact snow between East Lake Drive (15 miles east of Christina Lake) and Mannix Road (24 miles west of Castlegar). Last update: December 24th, 2026 at 11:14am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T11:14:35-07:00",
+                               "description":  "Compact snow, Snowing and Slushy with slippery sections between East Lake Drive (15 miles east of Christina Lake) and Mannix Road (24 miles west of Castlegar). Last update: December 24th, 2026 at 1:36pm PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-24T13:36:52-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-13T11:52/"
@@ -2128,8 +2113,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Slippery sections and Compact snow between Gowrie Street (2 miles west of Eholt Summit) and Bluff Street (near Grand Forks). Last update: December 24th, 2026 at 11:14am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T11:14:24-07:00",
+                               "description":  "Slippery sections and Compact snow between Gowrie Street (2 miles west of Eholt Summit) and Bluff Street (near Grand Forks). Last update: December 24th, 2026 at 1:35pm PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-24T13:35:47-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-16T03:40/"
@@ -2143,8 +2128,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3A BOTH",
-                               "description":  "Slippery sections and Compact snow between Marron Valley Road (1 mile west of Castlegar) and Brilliant Powerplant Road (1 mile east of Brilliant). Last update: December 24th, 2026 at 11:14am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T11:14:46-07:00",
+                               "description":  "Compact snow, Slushy with slippery sections and Snowing between Marron Valley Road (1 mile west of Castlegar) and Brilliant Powerplant Road (1 mile east of Brilliant). Last update: December 24th, 2026 at 1:37pm PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-24T13:37:44-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T04:00/"
@@ -2168,19 +2153,19 @@
                                "lonlat":  "-118.40009000000001,50.05462"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112158",
+                               "id":  "drivebc.ca/RIDE-111763",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Slippery sections between Junction Highway 12 (Lytton) and Colvin Road (near Spences Bridge). Last update: December 24th, 2026 at 11:16am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T11:16:22-07:00",
+                               "roads":  "Highway 6 EW BOTH",
+                               "description":  "Slippery sections and Compact snow between Needles Ferry (Needles) and Junction Highway 23 (Nakusp). Last update: December 24th, 2026 at 11:12am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-24T11:12:13-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-24T13:48/"
+                                                                  "2026-12-21T04:02/"
                                                               ]
                                             },
-                               "lonlat":  "-121.57671999999999,50.223680000000002"
+                               "lonlat":  "-118.08257999999999,49.871850000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112161",
@@ -2188,8 +2173,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Compact snow and Slippery sections between Junction Highway 33 (near Rock Creek) and Boundary Creek Road (1 mile east of Greenwood). Last update: December 24th, 2026 at 11:14am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T11:14:18-07:00",
+                               "description":  "Compact snow and Slippery sections between Junction Highway 33 (near Rock Creek) and Boundary Creek Road (1 mile east of Greenwood). Last update: December 24th, 2026 at 1:35pm PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-24T13:35:28-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-24T13:49/"
@@ -2233,14 +2218,29 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3B BOTH",
-                               "description":  "Slippery sections and Compact snow between Highway 22 Junction W (Rossland) and Highway 3 Junction W (8 miles north of Nancy Greene Summit). Last update: December 24th, 2026 at 11:14am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T11:14:49-07:00",
+                               "description":  "Compact snow, Slushy with slippery sections and Snowing between Highway 22 Junction W (Rossland) and Highway 3 Junction W (8 miles north of Nancy Greene Summit). Last update: December 24th, 2026 at 1:37pm PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-24T13:37:45-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-09T01:35/"
                                                               ]
                                             },
                                "lonlat":  "-117.81578,49.078249999999997"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-112174",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 12 BOTH",
+                               "description":  "Slippery sections between Six Mile Road (27 miles north of Lytton) and the end of Highway 12 (Lillooet). Last update: December 24th, 2026 at 7:26am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-24T07:26:14-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-24T14:26/"
+                                                              ]
+                                            },
+                               "lonlat":  "-121.68210999999999,50.445459999999997"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-108695",
