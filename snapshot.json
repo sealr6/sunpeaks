@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 14:20 -07:00",
-    "fetched_at_utc":  "2026-12-24T21:20:07Z",
+    "fetched_at_local":  "2026-12-24 14:30 -07:00",
+    "fetched_at_utc":  "2026-12-24T21:30:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1371,6 +1371,21 @@
                                                               ]
                                             },
                                "lonlat":  "-121.45913,50.967570000000002"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-112196",
+                               "event_type":  "CONSTRUCTION",
+                               "severity":  "MINOR",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Highway 23 BOTH",
+                               "description":  "Vehicle recovery at Highway 23, 3km Southeast of Blanket Creek Provincial Pk. Starting 3:00 PM PCT on Thursday December 24, 2026 until 4:00 PM PCT on Thursday December 24, 2026. Single lane alternating traffic. Expect minor delays. Watch for traffic control. Last update: December 24th, 2026 at 2:23pm PCT.",
+                               "updated":  "2026-12-24T14:23:25-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-24T22:00/2026-12-24T23:00"
+                                                              ]
+                                            },
+                               "lonlat":  "-118.06662,50.807659999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-101663",
