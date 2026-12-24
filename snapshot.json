@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 16:30 -07:00",
-    "fetched_at_utc":  "2026-12-24T23:30:07Z",
+    "fetched_at_local":  "2026-12-24 16:40 -07:00",
+    "fetched_at_utc":  "2026-12-24T23:40:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -433,8 +433,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 5A BOTH",
-                               "description":  "Slippery sections between Planet Mine Road and Hillside Way (Kamloops). Last update: December 24th, 2026 at 3:52pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T15:52:40-07:00",
+                               "description":  "Slippery sections between Planet Mine Road and Hillside Way (Kamloops). Last update: December 24th, 2026 at 4:34pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T16:34:59-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-24T01:22/"
@@ -471,21 +471,6 @@
                                                               ]
                                             },
                                "lonlat":  "-120.63346,49.749079999999999"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-112017",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 33 BOTH",
-                               "description":  "Compact snow and Slippery sections between Mission Creek Bridge and Highway 97 (Kelowna). Last update: December 24th, 2026 at 6:35am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T06:35:54-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-23T11:52/"
-                                                              ]
-                                            },
-                               "lonlat":  "-119.14984,49.866329999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111730",
@@ -983,19 +968,19 @@
                                "lonlat":  "-119.38493,50.133920000000003"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112100",
+                               "id":  "drivebc.ca/RIDE-112017",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 5 BOTH",
-                               "description":  "Snowing, Slippery sections and Compact snow between Exit 286: Merritt - 97C (Merritt) and Exit 315: Helmer Road (7 miles south of Surrey Lake Summit). Last update: December 24th, 2026 at 3:44pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T15:44:19-07:00",
+                               "roads":  "Highway 33 BOTH",
+                               "description":  "Compact snow and Slippery sections between Mission Creek Bridge and Highway 97 (Kelowna). Last update: December 24th, 2026 at 6:35am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-24T06:35:54-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-24T03:54/"
+                                                                  "2026-12-23T11:52/"
                                                               ]
                                             },
-                               "lonlat":  "-120.74878,50.08981"
+                               "lonlat":  "-119.14984,49.866329999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111763",
@@ -1418,21 +1403,6 @@
                                "lonlat":  "-121.45913,50.967570000000002"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112196",
-                               "event_type":  "CONSTRUCTION",
-                               "severity":  "MINOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Highway 23 BOTH",
-                               "description":  "Vehicle recovery at Highway 23, 3km Southeast of Blanket Creek Provincial Pk. Starting 3:00 PM PCT on Thursday December 24, 2026 until 4:30 PM PCT on Thursday December 24, 2026. Single lane alternating traffic. Expect minor delays. Watch for traffic control. Last update: December 24th, 2026 at 3:24pm PCT.",
-                               "updated":  "2026-12-24T15:24:18-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-24T22:00/2026-12-24T23:30"
-                                                              ]
-                                            },
-                               "lonlat":  "-118.06662,50.807659999999998"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-112039",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -1843,8 +1813,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 5 BOTH",
-                               "description":  "Slippery sections between East Kamloops (Kamloops) and McLure Ferry Road (15 miles south of Barriere). Last update: December 24th, 2026 at 7:19am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T07:19:25-07:00",
+                               "description":  "Slippery sections between East Kamloops (Kamloops) and McLure Ferry Road (15 miles south of Barriere). Last update: December 24th, 2026 at 4:34pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T16:34:58-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-24T01:22/"
@@ -1943,19 +1913,19 @@
                                "lonlat":  "-121.45715,49.396160000000002"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112091",
+                               "id":  "drivebc.ca/RIDE-112100",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 5 BOTH",
-                               "description":  "Slippery sections between Exit 336: Walloper Interchange (14 miles north of Surrey Lake Summit) and Exit 362: Afton Interchange (Kamloops). Last update: December 24th, 2026 at 3:52pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T15:52:34-07:00",
+                               "description":  "Snowing, Slippery sections and Compact snow between Exit 286: Merritt - 97C (Merritt) and Exit 315: Helmer Road (7 miles south of Surrey Lake Summit). Last update: December 24th, 2026 at 3:44pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T15:44:19-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-24T01:22/"
+                                                                  "2026-12-24T03:54/"
                                                               ]
                                             },
-                               "lonlat":  "-120.55750999999999,50.484450000000002"
+                               "lonlat":  "-120.74878,50.08981"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112129",
