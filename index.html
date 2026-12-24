@@ -321,7 +321,7 @@ nav .n{display:none}
 nav .s{display:none}
 @media(prefers-reduced-motion:no-preference){.flake{animation:fall 9s linear infinite}}
 @keyframes fall{from{transform:translateY(-20px)}to{transform:translateY(260px)}}
-</style>
+.sncmp td.pass{opacity:.45;background:transparent}#snLive{margin-left:6px}#snLiveMsg{margin:4px 0 8px}</style>
 </head>
 <body>
 <a id="alertBar" class="alertbar" href="#weather" hidden></a>
@@ -537,7 +537,7 @@ nav .s{display:none}
     <summary><h3>Snow on the road, hour by hour</h3><span class="sumline" id="snSum">Waiting for the forecast</span></summary>
     <p class="note">On driving days: what you'd meet at each point on this route for different departure times (driving time only, so add your stops). On other days: snow at each point, hour by hour, 5 AM to 9 PM.</p>
     <div class="ctl" role="group" aria-label="Day" id="snDays" style="margin:10px 0 8px"></div>
-    <div class="ctl" style="margin-bottom:6px"><label for="snDep" id="snDepL">Leaving</label><select id="snDep"></select></div>
+    <div class="ctl" style="margin-bottom:6px"><label for="snDep" id="snDepL">Leaving</label><select id="snDep"></select><button type="button" id="snLive" hidden>📍 Where am I? Update from my location</button></div><p class="note" id="snLiveMsg" hidden></p>
     <div id="snOut"></div>
   </details>
   <details class="route fold" id="camFold">
@@ -1281,7 +1281,47 @@ const snDep = {'2026-12-24': 420, '2026-12-27': 630};   /* default departures: 7
 const DEP_RANGE = {'2026-12-24': [300, 1020], '2026-12-27': [360, 840]};
 /* on a driving day, departures earlier than now are gone: the earliest one left is the next half hour */
 const depMin = day => { const n = new Date(); if (ymd(n) !== day) return 0; return Math.ceil((n.getHours() * 60 + n.getMinutes()) / 30) * 30; };
-const fixDep = () => Object.keys(snDep).forEach(day => { const m = depMin(day); if (m > snDep[day] && m <= DEP_RANGE[day][1]) snDep[day] = m; });
+/* live mode: the phone's location (kept on the phone, never sent anywhere) is placed on the route line and turned into a "virtual" departure time */
+let liveFix = null;
+const LIVE_X = {
+  A: [{n:'Vancouver', lat:49.2827, lon:-123.1207, off:0}, {n:'Heffley Creek', lat:50.85, lon:-120.27, off:240}],
+  B: [{n:'Vancouver', lat:49.2827, lon:-123.1207, off:0}, {n:'Yale', lat:49.56, lon:-121.43, off:125}, {n:'China Bar Tunnel', lat:49.78, lon:-121.45, off:142}, {n:'Savona', lat:50.75, lon:-120.85, off:275}, {n:'Heffley Creek', lat:50.85, lon:-120.27, off:320}],
+  C: [{n:'Vancouver', lat:49.2827, lon:-123.1207, off:0}, {n:'Heffley Creek', lat:50.85, lon:-120.27, off:360}]
+};
+const locate = (lat, lon, k) => {
+  const pts = SN_R[k].pts.concat(LIVE_X[k]).slice().sort((a, b) => a.off - b.off), cx = Math.cos(lat * Math.PI / 180) * 111.3, best = {d: 1e9};
+  const xy = p => [p.lon * cx, p.lat * 111.1], [x, y] = xy({lat, lon});
+  for (let i = 0; i < pts.length - 1; i++) {
+    const [ax, ay] = xy(pts[i]), [bx, by] = xy(pts[i + 1]), dx = bx - ax, dy = by - ay, L = dx * dx + dy * dy;
+    const u = L ? Math.max(0, Math.min(1, ((x - ax) * dx + (y - ay) * dy) / L)) : 0, d = Math.hypot(x - ax - u * dx, y - ay - u * dy);
+    if (d < best.d) Object.assign(best, {d, off: pts[i].off + u * (pts[i + 1].off - pts[i].off), near: (u < 0.5 ? pts[i] : pts[i + 1]).n, a: pts[i].n, b: pts[i + 1].n});
+  }
+  return best;
+};
+/* recompute the virtual departure for the current plan from the stored fix */
+const applyFix = () => {
+  if (!liveFix || liveFix.day !== snDay) return false;
+  const L = locate(liveFix.lat, liveFix.lon, plan), back = snDay === '2026-12-27', prog = back ? SN_R[plan].tot - L.off : L.off;
+  Object.assign(liveFix, {plan, d: L.d, near: L.near, a: back ? L.b : L.a, b: back ? L.a : L.b});
+  if (L.d > 25) return false;
+  liveFix.dep = Math.round(liveFix.min - prog); snDep[snDay] = liveFix.dep; return true;
+};
+const liveOn = () => !!(liveFix && liveFix.day === snDay && liveFix.plan === plan && liveFix.d <= 25 && snDep[snDay] === liveFix.dep);
+const getFix = quiet => {
+  const msg = $('snLiveMsg');
+  if (!navigator.geolocation) { msg.hidden = false; msg.textContent = 'This phone/browser can\'t share location with the app.'; return; }
+  if (!quiet) { msg.hidden = false; msg.textContent = 'Finding you…'; }
+  navigator.geolocation.getCurrentPosition(p => {
+    const n = new Date(); liveFix = {day: ymd(n), lat: p.coords.latitude, lon: p.coords.longitude, min: n.getHours() * 60 + n.getMinutes()};
+    if (liveFix.day !== snDay && SN_DAYS.includes(liveFix.day)) snDay = liveFix.day;
+    const ok = applyFix();
+    msg.hidden = false;
+    msg.textContent = ok ? `Updated ${clock(liveFix.min)}. Your location stays on this phone. It refreshes by itself every 5 minutes while this page is open.` : `You're about ${Math.round(liveFix.d)} km from the ${PLANS[plan].n} route, so the table still shows planned departure times. Pick the plan you're driving above, then tap again.`;
+    drawSnow(); drawPlan();
+  }, e => { if (quiet) return; msg.hidden = false; msg.textContent = e.code === 1 ? 'Location is blocked for this app. Allow location for sealr6.github.io in your browser settings, then tap again.' : 'Couldn\'t get your location (no GPS fix yet). Try again in a minute.'; }, {enableHighAccuracy: true, timeout: 20000, maximumAge: 60000});
+};
+setInterval(() => { if (liveFix && document.visibilityState === 'visible' && ymd(new Date()) === liveFix.day) getFix(true); }, 300000);
+const fixDep = () => Object.keys(snDep).forEach(day => { if (liveFix && liveFix.day === day && snDep[day] === liveFix.dep) return; const m = depMin(day); if (m > snDep[day] && m <= DEP_RANGE[day][1]) snDep[day] = m; });
 const CMP_DEPS = {'2026-12-24': [360, 420, 480, 540, 600, 660, 720, 780, 840, 900, 960], '2026-12-27': [420, 480, 540, 600, 660, 720]};
 const SN_SHORT = {h:'Heavy snow', m:'Snow', l:'Light snow', f:'Flurries', r:'Rain', '':'Dry'};
 const clock = m => { m = ((Math.round(m) % 1440) + 1440) % 1440; const h = Math.floor(m / 60), mm = m % 60; return `${h % 12 || 12}${mm ? ':' + String(mm).padStart(2, '0') : ''} ${h < 12 ? 'AM' : 'PM'}`; };
@@ -1289,7 +1329,10 @@ const drawSnow = () => {
   const driving = snDay === '2026-12-24' || snDay === '2026-12-27', back = snDay === '2026-12-27';
   $('snDays').innerHTML = SN_DAYS.map(d => `<button type="button" data-snday="${d}" aria-pressed="${d === snDay}">${dayLbl(d)}${d === '2026-12-24' || d === '2026-12-27' ? ' · drive' : ''}</button>`).join('');
   $('snDep').hidden = $('snDepL').hidden = !driving;
-  if (driving) { const [a0, b] = DEP_RANGE[snDay], a = Math.min(b, Math.max(a0, depMin(snDay))); let o = ''; for (let m = a; m <= b; m += 30) o += `<option value="${m}"${m === snDep[snDay] ? ' selected' : ''}>Leave ${back ? 'Sun Peaks' : 'Vancouver'} ${clock(m)}</option>`; $('snDep').innerHTML = o; }
+  if (liveFix && liveFix.day === snDay && liveFix.plan !== plan) applyFix();
+  const onLive = driving && liveOn();
+  $('snLive').hidden = !(driving && ymd(new Date()) === snDay);
+  if (driving) { const [a0, b] = DEP_RANGE[snDay], a = Math.min(b, Math.max(a0, depMin(snDay))); let o = onLive ? `<option value="${liveFix.dep}" selected>📍 You: near ${esc(liveFix.near)} (${clock(liveFix.min)})</option>` : ''; for (let m = a; m <= b; m += 30) o += `<option value="${m}"${m === snDep[snDay] ? ' selected' : ''}>Leave ${back ? 'Sun Peaks' : 'Vancouver'} ${clock(m)}</option>`; $('snDep').innerHTML = o; }
   const R = SN_R[plan], PTS = R.pts, TOT = R.tot, d = live[R.data];
   if (!d) { $('snSum').textContent = 'Waiting for the forecast'; $('snOut').innerHTML = '<p class="note">Waiting for the first live forecast. It needs signal once; after that it works offline.</p>'; return; }
   const rows = (back ? PTS.slice().reverse() : PTS).map(p => ({...p, k: PTS.indexOf(p), at: back ? TOT - p.off : p.off}));
@@ -1301,14 +1344,15 @@ const drawSnow = () => {
   const exposure = m => rows.reduce((a, r) => { const c = cell(r.k, Math.floor((m + r.at) / 60)); return a + (c ? c.s : 0); }, 0);
   let head = '', cmp = '';
   if (driving) {
-    const mn = depMin(snDay), left = CMP_DEPS[snDay].filter(m => m >= mn), opts = [...new Set((left.length ? left : []).concat(dep))].sort((x, y) => x - y);
+    const mn = depMin(snDay), left = CMP_DEPS[snDay].filter(m => m >= mn), opts = onLive ? [dep] : [...new Set((left.length ? left : []).concat(dep))].sort((x, y) => x - y);
+    const nowM = (() => { const n = new Date(); return n.getHours() * 60 + n.getMinutes(); })();
     const lo = Math.min(...opts.map(exposure));
     const best = exposure(dep) - lo < 0.2 ? dep : opts.find(m => exposure(m) - lo < 0.2);
-    cmp = `<div class="sncmp"><table><thead><tr><th>Leave ${back ? 'Sun Peaks' : 'Vancouver'}</th>${rows.map(r => `<th>${esc(r.s)}</th>`).join('')}<th>Arrive</th></tr></thead><tbody>${opts.map(m => {
+    cmp = `<div class="sncmp"><table><thead><tr><th>${onLive ? 'From where you are' : `Leave ${back ? 'Sun Peaks' : 'Vancouver'}`}</th>${rows.map(r => `<th>${esc(r.s)}</th>`).join('')}<th>Arrive</th></tr></thead><tbody>${opts.map(m => {
       const v = exposure(m);
-      return `<tr data-dep="${m}" class="${m === dep ? 'sel' : ''}"><th>${clock(m)}<small>${v < 0.3 ? 'little or no snow' : `~${Math.round(v) || '<1'} cm on the way`}${opts.length > 1 && v - lo < 0.2 && v >= 0 ? ' · least' : ''}</small></th>${rows.map(r => { const t = m + r.at, c = cell(r.k, Math.floor(t / 60)); if (!c) return '<td>–</td>'; return `<td class="${c.lv}" title="${esc(r.n)} ~${clock(t)}: ${SN_LBL[c.lv]}${c.s ? `, ${c.s.toFixed(1)} cm/h` : ''}, ${Math.round(c.tc)}°C"><b>${clock(t)}</b>${SN_SHORT[c.lv]}<small>${Math.round(c.tc)}°</small></td>`; }).join('')}<td class="arr"><b>${clock(m + TOT)}</b>${back ? 'Vancouver' : 'Sun Peaks'}</td></tr>`;
+      return `<tr data-dep="${m}" class="${m === dep ? 'sel' : ''}"><th>${onLive ? '📍 Now' : clock(m)}<small>${v < 0.3 ? 'little or no snow' : `~${Math.round(v) || '<1'} cm on the way`}${opts.length > 1 && v - lo < 0.2 && v >= 0 ? ' · least' : ''}</small></th>${rows.map(r => { const t = m + r.at, c = cell(r.k, Math.floor(t / 60)); if (onLive && t < nowM - 5) return `<td class="pass"><b>${clock(t)}</b>passed</td>`; if (!c) return '<td>–</td>'; return `<td class="${c.lv}" title="${esc(r.n)} ~${clock(t)}: ${SN_LBL[c.lv]}${c.s ? `, ${c.s.toFixed(1)} cm/h` : ''}, ${Math.round(c.tc)}°C"><b>${clock(t)}</b>${SN_SHORT[c.lv]}<small>${Math.round(c.tc)}°</small></td>`; }).join('')}<td class="arr"><b>${clock(m + TOT)}</b>${back ? 'Vancouver' : 'Sun Peaks'}</td></tr>`;
     }).join('')}</tbody></table></div>`;
-    head = `<div class="snhead"><b>${PLANS[plan].n}: ${esc(PLANS[plan].t)}</b>, about ${hm(TOT)} of driving. ${best === dep ? `<b>Leaving ${clock(dep)}</b> already has the least snow on the way of these times.` : `<b>Least snow on the way: leave around ${clock(best)}</b>${back ? '' : best + kamAt > 900 ? ' (late for Christmas Eve grocery shopping in Kamloops)' : ''}. Your pick is ${clock(dep)}.`} Each row shows what you'd meet at each place, at the time you'd pass it. Tap a row to pick it.</div>`;
+    head = onLive ? `<div class="snhead"><b>📍 From your location</b>: between ${esc(liveFix.a)} and ${esc(liveFix.b)}, near ${esc(liveFix.near)}, at ${clock(liveFix.min)}${liveFix.d > 5 ? ` (about ${Math.round(liveFix.d)} km off the route line, so times are rough)` : ''}. The row shows when you'd reach each place from here at normal speed, without stops, and the weather then. Places behind you show as passed. You'd arrive about <b>${clock(dep + TOT)}</b>.</div>` : `<div class="snhead"><b>${PLANS[plan].n}:${esc(PLANS[plan].t)}</b>, about ${hm(TOT)} of driving. ${best === dep ? `<b>Leaving ${clock(dep)}</b> already has the least snow on the way of these times.` : `<b>Least snow on the way: leave around ${clock(best)}</b>${back ? '' : best + kamAt > 900 ? ' (late for Christmas Eve grocery shopping in Kamloops)' : ''}. Your pick is ${clock(dep)}.`} Each row shows what you'd meet at each place, at the time you'd pass it. Tap a row to pick it.</div>`;
   }
   const hrs = []; for (let h = 5; h <= 23; h++) hrs.push(h);
   const grid = `<div class="sngrid"><table><thead><tr><th class="pl"></th>${hrs.map(h => `<th>${h % 3 === 0 ? clock(h * 60).replace(':00', '').replace(' AM', 'a').replace(' PM', 'p') : ''}</th>`).join('')}</tr></thead><tbody>${rows.map(r => {
@@ -1332,6 +1376,7 @@ const drawSnow = () => {
 };
 $('snowtime').addEventListener('click', e => { const b = e.target.closest('[data-snday]'); if (b) { snDay = b.dataset.snday; drawSnow(); return; } const r = e.target.closest('tr[data-dep]'); if (r) { snDep[snDay] = +r.dataset.dep; drawSnow(); drawPlan(); } });
 $('snDep').addEventListener('change', e => { snDep[snDay] = +e.target.value; drawSnow(); drawPlan(); });
+$('snLive').addEventListener('click', () => getFix(false));
 
 /* ---- Environment Canada city forecasts (Roads tab), checked against the hourly chart ---- */
 const EC_TOWNS = [{id:'bc-36', n:'Hope', k:0}, {id:'bc-49', n:'Merritt', k:2}, {id:'bc-45', n:'Kamloops', k:4}, {id:'bc-65', n:'Revelstoke', k:null}];
