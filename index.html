@@ -828,7 +828,19 @@ let wxData = {asOf:'Dec 19 snapshot', days:['2026-12-24','2026-12-25','2026-12-2
 ]};
 /* Environment Canada check for one forecast card row (towns EC covers), or a note for places it doesn't */
 const RAINC = c => (c >= 51 && c <= 67) || (c >= 80 && c <= 82), SNOWC = c => (c >= 71 && c <= 77) || c === 85 || c === 86;
-const ecCheck = (place, d, gemCode, gemHi) => {
+/* EC alert text: "What:" summary lines (or the first paragraph) plus the "When:" line */
+const alertSum = txt => {
+  const L = String(txt || '').split('\n').map(s => s.trim()), what = [], hdr = /^(what|when|where|additional information|impacts?|remarks)\s*:/i;
+  let when = '', sec = 'what';
+  for (let i = 0; i < L.length; i++) {
+    const s = L[i]; if (!s) { if (what.length && sec === 'what') sec = 'done'; continue; }
+    const h = hdr.exec(s);
+    if (h) { sec = h[1].toLowerCase(); const rest = s.slice(h[0].length).trim(); if (sec === 'what' && rest) what.push(rest); if (sec === 'when') { when = rest || (L.slice(i + 1).find(x => x) || ''); } continue; }
+    if (sec === 'what' && what.length < 3) what.push(s.replace(/^-\s*/, ''));
+  }
+  const out = what.join(' ').replace(/\s+/g, ' ').trim();
+  return (out || L.find(x => x && !hdr.test(x)) || '') + (when ? ` When: ${when.replace(/^-\s*/, '')}` : '');
+};const ecCheck = (place, d, gemCode, gemHi) => {
   const t = ecAllTowns().find(x => x.n === place.replace(' village', ''));
   if (!t || !t.per[0] || t.per[0].temp === undefined) return '';
   const p = t.per.find(x => x.d === d && !x.night);
@@ -843,12 +855,12 @@ const ecCheck = (place, d, gemCode, gemHi) => {
 const ecPlaceNote = place => {
   if (!live.ec) return '';
   if (/Coquihalla/.test(place)) {
-    const w = (live.warns || []).filter(x => /coquihalla/i.test(x.where || ''));
-    return w.length ? `<div class="ecck no">⚠ Env Canada ${esc(w[0].name || 'statement')} for the Coquihalla: ${esc(w[0].text)}</div>` : '<div class="ecck ok">✓ No Env Canada highway statement for the Coquihalla right now (it has no Summit forecast to compare)</div>';
+    const w = (live.warns || []).filter(x => /coquihalla/i.test(x.where || '')).sort((a, b) => (a.lvl === 'severe' ? 0 : 1) - (b.lvl === 'severe' ? 0 : 1));
+    return w.length ? `<div class="ecck no">⚠ Env Canada ${esc(w[0].name || 'statement')} for ${esc(w[0].where)}: ${esc(w[0].text)}${w.length > 1 ? ` (+ ${w.slice(1).map(x => esc(x.name + ', ' + x.where.replace(/^Coquihalla Highway - /, ''))).join('; ')})` : ''}</div>` : '<div class="ecck ok">✓ No Env Canada highway statement for the Coquihalla right now (it has no Summit forecast to compare)</div>';
   }
   if (/Sun Peaks/.test(place)) return '<div class="ecck na">Env Canada has no Sun Peaks forecast to compare (Kamloops is 900 m lower)</div>';
   if (/Duffey/.test(place)) {
-    const w = allWarns().filter(x => /highway 99|duffey|pemberton|lillooet/i.test(x.where || ''));
+    const w = allWarns().filter(x => /highway 99|duffey|pemberton|lillooet/i.test(x.where || '')).sort((a, b) => (a.lvl === 'severe' ? 0 : 1) - (b.lvl === 'severe' ? 0 : 1));
     return w.length ? `<div class="ecck no">⚠ Env Canada ${esc(w[0].name || 'alert')} for ${esc(w[0].where)}: ${esc(w[0].text)}</div>` : '<div class="ecck ok">✓ No Env Canada warning for the Duffey Lake Road area right now (it has no forecast for the pass)</div>';
   }
   if (/Boston Bar/.test(place)) return '<div class="ecck na">Env Canada has no Boston Bar forecast; see Lytton</div>';
@@ -1088,8 +1100,8 @@ const refresh = async manual => {
       if (p.status_en === 'ended' || (p.expiration_datetime && p.expiration_datetime < nowIso)) return;
       const key = p.alert_name_en + '|' + p.feature_name_en; if (wseen.has(key)) return; wseen.add(key);
       const lvl = p.alert_type === 'warning' ? 'severe' : 'caution';
-      res.warns.push({lvl, name: p.alert_name_en, where: p.feature_name_en, text: String(p.alert_text_en || '').split('\n')[0]});
-      res.alerts.push({id: 'eccc:' + key, lvl, where: p.feature_name_en, text: (p.alert_name_en || 'Weather alert') + ': ' + String(p.alert_text_en || '').split('\n')[0]});
+      res.warns.push({lvl, name: p.alert_name_en, where: p.feature_name_en, text: alertSum(p.alert_text_en)});
+      res.alerts.push({id: 'eccc:' + key, lvl, where: p.feature_name_en, text: (p.alert_name_en || 'Weather alert') + ': ' + alertSum(p.alert_text_en)});
     });
   } else errs.push('Environment Canada alerts');
   if (hourlyR.status === 'fulfilled') {
@@ -1136,7 +1148,7 @@ const refresh = async manual => {
         const p = f.properties || {};
         if (!PC_REGIONS.test(p.feature_name_en || '') || /coastal flood/i.test(p.alert_name_en || '') || p.status_en === 'ended' || (p.expiration_datetime && p.expiration_datetime < nowIso)) return;
         const key = p.alert_name_en + '|' + p.feature_name_en; if (seenC.has(key)) return; seenC.add(key);
-        warns.push({lvl: p.alert_type === 'warning' ? 'severe' : 'caution', name: p.alert_name_en, where: p.feature_name_en, text: String(p.alert_text_en || '').split('\n')[0]});
+        warns.push({lvl: p.alert_type === 'warning' ? 'severe' : 'caution', name: p.alert_name_en, where: p.feature_name_en, text: alertSum(p.alert_text_en)});
       });
       res.ecC = {t: Date.now(), warns, towns: tf.map((f, i) => ecTown(f, EC_C[i])).filter(Boolean)};
     } catch (e) { if (live.ecC) res.ecC = live.ecC; }
@@ -1267,6 +1279,9 @@ const snLvl = (s, p, tc) => s >= 2.5 ? 'h' : s >= 1 ? 'm' : s >= 0.3 ? 'l' : s >
 let snDay = (() => { const t = ymd(new Date()); return SN_DAYS.includes(t) ? t : t > '2026-12-27' ? '2026-12-27' : '2026-12-24'; })();
 const snDep = {'2026-12-24': 420, '2026-12-27': 630};   /* default departures: 7:00 AM, and 10:30 AM after check-out */
 const DEP_RANGE = {'2026-12-24': [300, 720], '2026-12-27': [360, 840]};
+/* on a driving day, departures earlier than now are gone: the earliest one left is the next half hour */
+const depMin = day => { const n = new Date(); if (ymd(n) !== day) return 0; return Math.ceil((n.getHours() * 60 + n.getMinutes()) / 30) * 30; };
+const fixDep = () => Object.keys(snDep).forEach(day => { const m = depMin(day); if (m > snDep[day] && m <= DEP_RANGE[day][1]) snDep[day] = m; });
 const CMP_DEPS = {'2026-12-24': [360, 420, 480, 540, 600, 660], '2026-12-27': [420, 480, 540, 600, 660, 720]};
 const SN_SHORT = {h:'Heavy snow', m:'Snow', l:'Light snow', f:'Flurries', r:'Rain', '':'Dry'};
 const clock = m => { m = ((Math.round(m) % 1440) + 1440) % 1440; const h = Math.floor(m / 60), mm = m % 60; return `${h % 12 || 12}${mm ? ':' + String(mm).padStart(2, '0') : ''} ${h < 12 ? 'AM' : 'PM'}`; };
@@ -1274,7 +1289,7 @@ const drawSnow = () => {
   const driving = snDay === '2026-12-24' || snDay === '2026-12-27', back = snDay === '2026-12-27';
   $('snDays').innerHTML = SN_DAYS.map(d => `<button type="button" data-snday="${d}" aria-pressed="${d === snDay}">${dayLbl(d)}${d === '2026-12-24' || d === '2026-12-27' ? ' · drive' : ''}</button>`).join('');
   $('snDep').hidden = $('snDepL').hidden = !driving;
-  if (driving) { const [a, b] = DEP_RANGE[snDay]; let o = ''; for (let m = a; m <= b; m += 30) o += `<option value="${m}"${m === snDep[snDay] ? ' selected' : ''}>Leave ${back ? 'Sun Peaks' : 'Vancouver'} ${clock(m)}</option>`; $('snDep').innerHTML = o; }
+  if (driving) { const [a0, b] = DEP_RANGE[snDay], a = Math.min(b, Math.max(a0, depMin(snDay))); let o = ''; for (let m = a; m <= b; m += 30) o += `<option value="${m}"${m === snDep[snDay] ? ' selected' : ''}>Leave ${back ? 'Sun Peaks' : 'Vancouver'} ${clock(m)}</option>`; $('snDep').innerHTML = o; }
   const R = SN_R[plan], PTS = R.pts, TOT = R.tot, d = live[R.data];
   if (!d) { $('snSum').textContent = 'Waiting for the forecast'; $('snOut').innerHTML = '<p class="note">Waiting for the first live forecast. It needs signal once; after that it works offline.</p>'; return; }
   const rows = (back ? PTS.slice().reverse() : PTS).map(p => ({...p, k: PTS.indexOf(p), at: back ? TOT - p.off : p.off}));
@@ -1286,7 +1301,7 @@ const drawSnow = () => {
   const exposure = m => rows.reduce((a, r) => { const c = cell(r.k, Math.floor((m + r.at) / 60)); return a + (c ? c.s : 0); }, 0);
   let head = '', cmp = '';
   if (driving) {
-    const opts = [...new Set(CMP_DEPS[snDay].concat(dep))].sort((x, y) => x - y);
+    const mn = depMin(snDay), left = CMP_DEPS[snDay].filter(m => m >= mn), opts = [...new Set((left.length ? left : []).concat(dep))].sort((x, y) => x - y);
     const lo = Math.min(...opts.map(exposure));
     const best = exposure(dep) - lo < 0.2 ? dep : opts.find(m => exposure(m) - lo < 0.2);
     cmp = `<div class="sncmp"><table><thead><tr><th>Leave ${back ? 'Sun Peaks' : 'Vancouver'}</th>${rows.map(r => `<th>${esc(r.s)}</th>`).join('')}<th>Arrive</th></tr></thead><tbody>${opts.map(m => {
@@ -1672,6 +1687,7 @@ const setupByDate = () => {
 setupByDate();
 
 const drawLive = msg => {
+  fixDep();
   if (live.wx) wxData = live.wx;
   drawRoute(); drawPlan(); drawCams(); drawSnow(); drawEC(); drawPlanB(); drawWx();
   if (!live.t) { $('liveStatus').textContent = msg || 'Waiting for the first live update…'; return; }
