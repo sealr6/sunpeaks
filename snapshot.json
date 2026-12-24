@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 16:40 -07:00",
-    "fetched_at_utc":  "2026-12-24T23:40:07Z",
+    "fetched_at_local":  "2026-12-24 16:50 -07:00",
+    "fetched_at_utc":  "2026-12-24T23:50:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -2008,8 +2008,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 99 BOTH",
-                               "description":  "Compact snow and Winter driving conditions between Kwetsa Road (Pemberton) and Seton Lake Road (38 miles south of Lillooet). Last update: December 24th, 2026 at 6:09am PCT. Next update: December 24th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-24T06:09:03-07:00",
+                               "description":  "Compact snow and Winter driving conditions between Kwetsa Road (Pemberton) and Seton Lake Road (38 miles south of Lillooet). Last update: December 24th, 2026 at 4:39pm PCT. Next update: December 25th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-24T16:39:52-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-23T17:52/"
