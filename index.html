@@ -1278,11 +1278,11 @@ const SN_LBL = {h:'Heavy snow', m:'Moderate snow', l:'Light snow', f:'Flurries',
 const snLvl = (s, p, tc) => s >= 2.5 ? 'h' : s >= 1 ? 'm' : s >= 0.3 ? 'l' : s >= 0.05 ? 'f' : (p >= 0.1 && tc > -1 ? 'r' : '');
 let snDay = (() => { const t = ymd(new Date()); return SN_DAYS.includes(t) ? t : t > '2026-12-27' ? '2026-12-27' : '2026-12-24'; })();
 const snDep = {'2026-12-24': 420, '2026-12-27': 630};   /* default departures: 7:00 AM, and 10:30 AM after check-out */
-const DEP_RANGE = {'2026-12-24': [300, 720], '2026-12-27': [360, 840]};
+const DEP_RANGE = {'2026-12-24': [300, 1020], '2026-12-27': [360, 840]};
 /* on a driving day, departures earlier than now are gone: the earliest one left is the next half hour */
 const depMin = day => { const n = new Date(); if (ymd(n) !== day) return 0; return Math.ceil((n.getHours() * 60 + n.getMinutes()) / 30) * 30; };
 const fixDep = () => Object.keys(snDep).forEach(day => { const m = depMin(day); if (m > snDep[day] && m <= DEP_RANGE[day][1]) snDep[day] = m; });
-const CMP_DEPS = {'2026-12-24': [360, 420, 480, 540, 600, 660], '2026-12-27': [420, 480, 540, 600, 660, 720]};
+const CMP_DEPS = {'2026-12-24': [360, 420, 480, 540, 600, 660, 720, 780, 840, 900, 960], '2026-12-27': [420, 480, 540, 600, 660, 720]};
 const SN_SHORT = {h:'Heavy snow', m:'Snow', l:'Light snow', f:'Flurries', r:'Rain', '':'Dry'};
 const clock = m => { m = ((Math.round(m) % 1440) + 1440) % 1440; const h = Math.floor(m / 60), mm = m % 60; return `${h % 12 || 12}${mm ? ':' + String(mm).padStart(2, '0') : ''} ${h < 12 ? 'AM' : 'PM'}`; };
 const drawSnow = () => {
@@ -1310,7 +1310,7 @@ const drawSnow = () => {
     }).join('')}</tbody></table></div>`;
     head = `<div class="snhead"><b>${PLANS[plan].n}: ${esc(PLANS[plan].t)}</b>, about ${hm(TOT)} of driving. ${best === dep ? `<b>Leaving ${clock(dep)}</b> already has the least snow on the way of these times.` : `<b>Least snow on the way: leave around ${clock(best)}</b>${back ? '' : best + kamAt > 900 ? ' (late for Christmas Eve grocery shopping in Kamloops)' : ''}. Your pick is ${clock(dep)}.`} Each row shows what you'd meet at each place, at the time you'd pass it. Tap a row to pick it.</div>`;
   }
-  const hrs = []; for (let h = 5; h <= 20; h++) hrs.push(h);
+  const hrs = []; for (let h = 5; h <= 23; h++) hrs.push(h);
   const grid = `<div class="sngrid"><table><thead><tr><th class="pl"></th>${hrs.map(h => `<th>${h % 3 === 0 ? clock(h * 60).replace(':00', '').replace(' AM', 'a').replace(' PM', 'p') : ''}</th>`).join('')}</tr></thead><tbody>${rows.map(r => {
     const pass = driving ? dep + r.at : null;
     return `<tr><th class="pl">${esc(r.n)}${driving ? `<small>you ~${clock(pass)}</small>` : ''}</th>${hrs.map(h => { const c = cell(r.k, h); if (!c) return '<td></td>'; const you = driving && Math.floor(pass / 60) === h; return `<td class="${c.lv}${you ? ' you' : ''}" title="${clock(h * 60)}: ${SN_LBL[c.lv]}${c.s ? `, ${c.s.toFixed(1)} cm` : ''}, ${Math.round(c.tc)}°C"></td>`; }).join('')}</tr>`;
