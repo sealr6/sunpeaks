@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 15:50 -07:00",
-    "fetched_at_utc":  "2026-12-24T22:50:07Z",
+    "fetched_at_local":  "2026-12-24 16:00 -07:00",
+    "fetched_at_utc":  "2026-12-24T23:00:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -433,8 +433,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 5A BOTH",
-                               "description":  "Slippery sections between Planet Mine Road and Hillside Way (Kamloops). Last update: December 24th, 2026 at 7:19am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T07:19:46-07:00",
+                               "description":  "Slippery sections between Planet Mine Road and Hillside Way (Kamloops). Last update: December 24th, 2026 at 3:52pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T15:52:40-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-24T01:22/"
@@ -1058,6 +1058,21 @@
                                "lonlat":  "-121.4526,49.799959999999999"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-112199",
+                               "event_type":  "INCIDENT",
+                               "severity":  "MAJOR",
+                               "headline":  "INCIDENT",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Vehicle incident at Highway 1, 36m Southeast of Taft Overhead. Road closure. No detour available. Expect delays. Watch for traffic control. Last update: December 24th, 2026 at 3:51pm PCT. Next update: December 24th, 2026 at 6:00pm PCT.",
+                               "updated":  "2026-12-24T15:51:09-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-24T22:47/"
+                                                              ]
+                                            },
+                               "lonlat":  "-118.63755,50.990839999999999"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-110417",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -1108,8 +1123,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 97C BOTH",
-                               "description":  "Slippery sections and Compact snow between Highland Valley Copper Mine and the end of Highway 97C (Ashcroft). Last update: December 24th, 2026 at 8:45am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T08:45:17-07:00",
+                               "description":  "Slippery sections and Compact snow between Highland Valley Copper Mine and the end of Highway 97C (Ashcroft). Last update: December 24th, 2026 at 3:52pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T15:52:56-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-22T13:58/"
@@ -1138,8 +1153,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Slippery sections and Compact snow between Nicoamen River Road (near Spences Bridge) and Juniper Beach Prov Park Access Road (8 miles east of Cache Creek). Last update: December 24th, 2026 at 8:45am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T08:45:17-07:00",
+                               "description":  "Slippery sections and Compact snow between Nicoamen River Road (near Spences Bridge) and Juniper Beach Prov Park Access Road (8 miles east of Cache Creek). Last update: December 24th, 2026 at 3:53pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T15:53:02-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-24T14:26/"
@@ -1378,8 +1393,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 23 BOTH",
-                               "description":  "Compact snow, Slippery sections and Blowing snow between Junction Highway 31 and Junction Highway 1 (Revelstoke). Last update: December 24th, 2026 at 7:01am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T07:01:23-07:00",
+                               "description":  "Compact snow, Slippery sections and Blowing snow between Junction Highway 31 and Junction Highway 1 (Revelstoke). Last update: December 24th, 2026 at 3:52pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T15:52:29-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-20T10:31/"
@@ -1663,8 +1678,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 33 BOTH",
-                               "description":  "Compact snow and Slippery sections between Rupert Mainline and Three Forks Road (Kelowna). Last update: December 24th, 2026 at 6:35am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T06:35:53-07:00",
+                               "description":  "Compact snow and Slippery sections between Rupert Mainline and Three Forks Road (Kelowna). Last update: December 24th, 2026 at 3:52pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T15:52:16-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T23:38/"
@@ -1948,8 +1963,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 5 BOTH",
-                               "description":  "Slippery sections between Exit 336: Walloper Interchange (14 miles north of Surrey Lake Summit) and Exit 362: Afton Interchange (Kamloops). Last update: December 24th, 2026 at 7:19am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T07:19:07-07:00",
+                               "description":  "Slippery sections between Exit 336: Walloper Interchange (14 miles north of Surrey Lake Summit) and Exit 362: Afton Interchange (Kamloops). Last update: December 24th, 2026 at 3:52pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T15:52:34-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-24T01:22/"
@@ -2373,20 +2388,20 @@
                   ],
     "snow_next_12h_cm":  {
                              "Coquihalla Summit":  {
-                                                       "total_cm":  1,
+                                                       "total_cm":  1.5,
                                                        "min_temp_c":  -9
                                                    },
                              "Merritt":  {
                                              "total_cm":  0,
-                                             "min_temp_c":  -1.9
+                                             "min_temp_c":  -2.4
                                          },
                              "Kamloops":  {
                                               "total_cm":  0,
                                               "min_temp_c":  -4
                                           },
                              "Sun Peaks":  {
-                                               "total_cm":  1.7,
-                                               "min_temp_c":  -2.7
+                                               "total_cm":  1.1,
+                                               "min_temp_c":  -3.4
                                            },
                              "Boston Bar":  {
                                                 "total_cm":  0,
@@ -2394,7 +2409,7 @@
                                             },
                              "Lytton":  {
                                             "total_cm":  0,
-                                            "min_temp_c":  -1.9
+                                            "min_temp_c":  -2.4
                                         },
                              "Cache Creek":  {
                                                  "total_cm":  0,
@@ -2405,12 +2420,12 @@
                                               "min_temp_c":  -3
                                           },
                              "Duffey Lake summit":  {
-                                                        "total_cm":  0.1,
+                                                        "total_cm":  0.3,
                                                         "min_temp_c":  -8.7
                                                     },
                              "Lillooet":  {
                                               "total_cm":  0,
-                                              "min_temp_c":  -1
+                                              "min_temp_c":  -1.8
                                           }
                          }
 }
