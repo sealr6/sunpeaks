@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 11:40 -07:00",
-    "fetched_at_utc":  "2026-12-24T18:40:07Z",
+    "fetched_at_local":  "2026-12-24 11:50 -07:00",
+    "fetched_at_utc":  "2026-12-24T18:50:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -2317,14 +2317,6 @@
                       {
                           "name":  "snowfall warning",
                           "type":  "warning",
-                          "region":  "Sea to Sky - Squamish to Whistler",
-                          "status":  "continued",
-                          "expires":  "2026-12-24T21:31:21.773Z",
-                          "text":  "Snowfall, with total amounts of 30 to 40 cm continues.\n\nWhere: \n- Sea to Sky Highway - Squamish to Whistler\n- Whistler\n\nWhen: This morning.\n\nAdditional Information: \nA Pacific frontal system combining with cooler air is producing heavy snow along the Sea to Sky highway and Whistler. The heavy snow will continue this morning and ease late this morning.\n\nTravel will likely be challenging. Visibility will likely be reduced at times. Road closures are possible.\n\nWeather in the mountains can change suddenly resulting in hazardous driving conditions.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel. Prepare for possible disruptions to transportation, services, and utilities. The site https://shiftintowinter.ca/ reminds drivers to know before you go. Adjust to winter driving behaviour and use winter tires and chains.\n\nRoad conditions are available at https://www.drivebc.ca/.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
-                      },
-                      {
-                          "name":  "snowfall warning",
-                          "type":  "warning",
                           "region":  "Trans-Canada Highway - Eagle Pass to Rogers Pass",
                           "status":  "continued",
                           "expires":  "2026-12-25T04:08:14.053Z",
@@ -2345,14 +2337,6 @@
                           "status":  "continued",
                           "expires":  "2026-12-25T08:05:03.831Z",
                           "text":  "Snowfall, with total amounts of 10 to 20 cm is expected.\n\nWhen:\nNow through this evening.\n\nWhere:\n- North Columbia\n- West Columbia\n- East Columbia\n- Arrow Lakes - Slocan Lake\n- West Kootenay\n- Kootenay Lake\n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures will bring snow to the Monashee and Selkirk mountains today. Snowfall accumulation will range from 10 to 20 cm, with some communities at higher elevation possibly seeing higher amounts. Snowfall intensity should decrease by the evening as the snow tapers to scattered flurries.\n\nTravel will likely be challenging. Visibility will likely be reduced at times.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
-                      },
-                      {
-                          "name":  "snowfall warning",
-                          "type":  "warning",
-                          "region":  "Whistler",
-                          "status":  "continued",
-                          "expires":  "2026-12-24T21:31:21.773Z",
-                          "text":  "Snowfall, with total amounts of 30 to 40 cm continues.\n\nWhere: \n- Sea to Sky Highway - Squamish to Whistler\n- Whistler\n\nWhen: This morning.\n\nAdditional Information: \nA Pacific frontal system combining with cooler air is producing heavy snow along the Sea to Sky highway and Whistler. The heavy snow will continue this morning and ease late this morning.\n\nTravel will likely be challenging. Visibility will likely be reduced at times. Road closures are possible.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel. Prepare for possible disruptions to transportation, services, and utilities.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
                       },
                       {
                           "name":  "special weather statement",
