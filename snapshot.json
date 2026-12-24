@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 11:50 -07:00",
-    "fetched_at_utc":  "2026-12-24T18:50:07Z",
+    "fetched_at_local":  "2026-12-24 12:00 -07:00",
+    "fetched_at_utc":  "2026-12-24T19:00:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -2353,12 +2353,28 @@
                           "status":  "continued",
                           "expires":  "2026-12-25T06:01:43.906Z",
                           "text":  "Winter weather conditions on the highways for holiday travel.\n\nWhat:\nSnowfall for the high elevation highway passes leading to potentially difficult driving conditions.\n\nWhen:\nNow till this afternoon.\n\nWhere:\n- Coquihalla Highway - Merritt to Kamloops\n- Okanagan Connector - Merritt to Kelowna\n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures is bringing snow to the interior high elevation highways which will last through this afternoon. Total snow accumulations of 10 to 15 cm can be expected. Additionally, there exists a risk of freezing rain early this morning.\n\nDrivers are urged to prepare for winter weather conditions along the highways. Road conditions and visibility may deteriorate rapidly. Road closures are possible. Check the weather forecast and road conditions in advance of travel.\n\nWeather in the mountains can change suddenly resulting in hazardous driving conditions.\n\nRoad conditions are available at https://www.drivebc.ca/.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
+                      },
+                      {
+                          "name":  "special weather statement",
+                          "type":  "statement",
+                          "region":  "Sea to Sky - Squamish to Whistler",
+                          "status":  "issued",
+                          "expires":  "2026-12-25T10:50:04.320Z",
+                          "text":  "What:\nPockets of heavy snow could lead to potentially difficult driving conditions.\n\nWhen:\nThis evening through Friday morning.\n\nWhere:\n- Sea to Sky Highway - Squamish to Whistler.\n- Whistler region.\n\nAdditional Information:\nA weak frontal wave and an unstable airmass could lead to pockets of heavy snow tonight and Friday morning along the Sea to Sky Highway and Whistler region. Snowfall rates, at times, could be high, leading to reduced visibility and difficult driving conditions. Conditions are expected to improve by midday Friday.\n\nWeather in the mountains can change suddenly resulting in hazardous driving conditions.\n\nRoad conditions are available at https://www.drivebc.ca/.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
+                      },
+                      {
+                          "name":  "special weather statement",
+                          "type":  "statement",
+                          "region":  "Whistler",
+                          "status":  "issued",
+                          "expires":  "2026-12-25T10:50:04.320Z",
+                          "text":  "What:\nPockets of heavy snow could lead to potentially difficult driving conditions.\n\nWhen:\nThis evening through Friday morning.\n\nWhere:\n- Sea to Sky Highway - Squamish to Whistler.\n- Whistler region.\n\nAdditional Information:\nA weak frontal wave and an unstable airmass could lead to pockets of heavy snow tonight and Friday morning along the Sea to Sky Highway and Whistler region. Snowfall rates, at times, could be high, leading to reduced visibility and difficult driving conditions. Conditions are expected to improve by midday Friday.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
                       }
                   ],
     "snow_next_12h_cm":  {
                              "Coquihalla Summit":  {
-                                                       "total_cm":  4,
-                                                       "min_temp_c":  -6.2
+                                                       "total_cm":  3.2,
+                                                       "min_temp_c":  -8.2
                                                    },
                              "Merritt":  {
                                              "total_cm":  0,
@@ -2370,26 +2386,26 @@
                                           },
                              "Sun Peaks":  {
                                                "total_cm":  1.2,
-                                               "min_temp_c":  -3.3
+                                               "min_temp_c":  -2.9
                                            },
                              "Boston Bar":  {
-                                                "total_cm":  0.7,
-                                                "min_temp_c":  -0.1
+                                                "total_cm":  0,
+                                                "min_temp_c":  0.4
                                             },
                              "Lytton":  {
                                             "total_cm":  0,
-                                            "min_temp_c":  -0.7
+                                            "min_temp_c":  -0.9
                                         },
                              "Cache Creek":  {
                                                  "total_cm":  0,
                                                  "min_temp_c":  -1.7
                                              },
                              "Whistler":  {
-                                              "total_cm":  0,
+                                              "total_cm":  0.1,
                                               "min_temp_c":  -3
                                           },
                              "Duffey Lake summit":  {
-                                                        "total_cm":  0.8,
+                                                        "total_cm":  0.4,
                                                         "min_temp_c":  -8.4
                                                     },
                              "Lillooet":  {
