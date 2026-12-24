@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 10:40 -07:00",
-    "fetched_at_utc":  "2026-12-24T17:40:07Z",
+    "fetched_at_local":  "2026-12-24 10:50 -07:00",
+    "fetched_at_utc":  "2026-12-24T17:50:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1498,8 +1498,8 @@
                                "severity":  "MAJOR",
                                "headline":  "INCIDENT",
                                "roads":  "Highway 5 BOTH",
-                               "description":  "Adverse weather from Highway 5, Hope to Merritt. Last update: December 23rd, 2026 at 8:30am PCT. Next update: December 24th, 2026 at 9:00am PCT. Heavy snowfall expected between Hope and Merritt Wednesday Dec 23rd afternoon through Thursday Dec 24th morning. Expect delays. Be prepared and plan accordingly. Commercial vehicles must carry chains and comply with mandatory chain-up requirements when activated or directed by CVSE.  Watch for crews and equipment working.",
-                               "updated":  "2026-12-23T08:30:05-07:00",
+                               "description":  "Adverse weather from Highway 5, Hope to Merritt. Expect delays. Last update: December 24th, 2026 at 10:42am PCT. Next update: December 24th, 2026 at 3:00pm PCT. Heavy snowfall and limited visibility expected between Hope and Merritt. Be prepared and plan accordingly. Commercial vehicles must carry chains and comply with mandatory chain-up requirements when activated or directed by CVSE. Watch for crews and equipment working.",
+                               "updated":  "2026-12-24T10:42:53-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-23T15:30/"
