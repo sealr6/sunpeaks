@@ -1,5 +1,5 @@
 /* Sun Peaks trip: offline cache + background road checks */
-const VER = 'sp-v20';
+const VER = 'sp-v21';
 const HOME = self.registration.scope;
 const INDEX = new URL('index.html', HOME).href;
 const ASSETS = ['manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'].map(path => new URL(path, HOME).href);
