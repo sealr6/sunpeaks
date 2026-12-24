@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 14:30 -07:00",
-    "fetched_at_utc":  "2026-12-24T21:30:07Z",
+    "fetched_at_local":  "2026-12-24 14:40 -07:00",
+    "fetched_at_utc":  "2026-12-24T21:40:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1148,6 +1148,21 @@
                                "lonlat":  "-121.35836,50.414270000000002"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-112197",
+                               "event_type":  "INCIDENT",
+                               "severity":  "MINOR",
+                               "headline":  "INCIDENT",
+                               "roads":  "Highway 23 BOTH",
+                               "description":  "Behind schedule 30 minutes at Highway 23. Last update: December 24th, 2026 at 2:30pm PCT. Next update: December 24th, 2026 at 5:00pm PCT. Expect delays due to heavy snowfall and snow removal.",
+                               "updated":  "2026-12-24T14:30:16-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-24T21:30/"
+                                                              ]
+                                            },
+                               "lonlat":  "-117.89972,50.629010000000001"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-111719",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -1746,21 +1761,6 @@
                                                               ]
                                             },
                                "lonlat":  "-119.00870999999999,50.764989999999997"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-112184",
-                               "event_type":  "CONSTRUCTION",
-                               "severity":  "MINOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Highway 11 S",
-                               "description":  "Road maintenance from Highway 11, In Abbotsford and Bateman Rd to In Abbotsford and South Fraser Way. Starting 8:30 AM PCT on Thursday December 24, 2026 until 2:30 PM PCT on Thursday December 24, 2026. Left lane closed. Last update: December 24th, 2026 at 9:34am PCT.",
-                               "updated":  "2026-12-24T09:34:23-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-24T15:30/2026-12-24T21:30"
-                                                              ]
-                                            },
-                               "lonlat":  "-122.28565,49.0747"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-105243",
