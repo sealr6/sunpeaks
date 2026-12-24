@@ -192,6 +192,7 @@ details.fold2>summary{font-weight:600;font-size:15px;color:var(--teal)}
 .plans button{all:unset;box-sizing:border-box;cursor:pointer;display:block;padding:8px 10px;border-radius:10px;border:2px solid var(--line);background:var(--card);border-left-width:7px;font-size:13px;line-height:1.3}
 .plans button b{display:block;font-size:15px}
 .plans button i{display:block;font-style:normal;font-weight:600;margin-top:2px}
+.plans button small{display:block;font-size:12px;color:var(--mute);margin-top:1px}
 .plans button.g{border-left-color:#1f9d55}.plans button.g i{color:light-dark(#145c2e,#8fe0aa)}
 .plans button.y{border-left-color:#f2b705}.plans button.y i{color:light-dark(#7a5c00,#ffd95a)}
 .plans button.r{border-left-color:#d11a2a}.plans button.r i{color:#d11a2a}
@@ -1519,7 +1520,13 @@ const planScore = k => {
   const label = shut.length ? 'Closed or avalanche control' : adv ? 'Major DriveBC advisory' : wSnow.length || heavy.length ? 'Snowfall warning' : lvl === 'r' ? 'Heavy fresh snow' : lvl === 'y' ? 'Some issues' : 'Good to go';
   return {k, score, lvl, label, closed: sev.length > 0, shut: shut.length > 0, why, checked, sev, cau};
 };
-const planColors = S => { const col = {}; S.forEach(s => col[s.k] = s.lvl); return col; };
+/* colours rank the three plans against each other: green = most workable, yellow = in between, red = least workable (near-ties share a colour) */
+const planColors = S => {
+  const o = S.slice().sort((a, b) => a.score - b.score), lo = o[0].score, hi = o[o.length - 1].score, col = {};
+  o.forEach(s => { col[s.k] = hi - lo < 1 ? 'g' : s.score - lo < 1 ? 'g' : hi - s.score < 1 ? 'r' : 'y'; });
+  return col;
+};
+const RANK_LBL = {g: 'Most workable', y: 'Second choice', r: 'Least workable'};
 const bestPlan = S => S.slice().sort((a, b) => a.score - b.score)[0].k;
 const DOT = {g: '🟢', y: '🟡', r: '🔴', '': '⚪'};
 /* route map: Leaflet + OpenStreetMap tiles, road geometry from the public OSRM router (town coordinates only), kept on the phone after the first load */
@@ -1567,10 +1574,10 @@ const drawPlan = () => {
   const P = PLANS[plan], day = driveDay(), back = day === '2026-12-27', dep = snDep[day];
   const S = live.t ? PLAN_KEYS.map(planScore) : null, col = S ? planColors(S) : {}, me = S && S.find(s => s.k === plan);
   const best = S ? bestPlan(S) : null;
-  const lab = (k, s) => !s ? 'No live check yet' : s.label + (k === best ? ' · ★ least disrupted' : '') + (s.checked ? '' : ' · roads not checked');
+  const lab = (k, s) => !s ? 'No live check yet' : RANK_LBL[col[k]] + ' · ' + s.label + (s.checked ? '' : ' · roads not checked');
   $('planSel').innerHTML = PLAN_KEYS.map(k => { const Q = PLANS[k], s = S && S.find(x => x.k === k); return `<option value="${k}"${k === plan ? ' selected' : ''}>${DOT[col[k] || '']} ${Q.n} · ${esc(Q.t.replace(/ \(.*\)$/, ''))} · ${esc(lab(k, s))}</option>`; }).join('');
-  $('planPick').innerHTML = PLAN_KEYS.map(k => { const s = S && S.find(x => x.k === k); return `<button type="button" data-plan="${k}" class="${col[k] || ''}" aria-pressed="${k === plan}"><b>${PLANS[k].n}${k === best ? ' ★' : ''}</b><i>${esc(s ? s.label : 'No live check yet')}</i></button>`; }).join('');
-  $('planWhy').innerHTML = S ? `<b>${P.n}:</b> ${esc(me.why.join(' · ') || 'nothing reported')}.${me.checked ? '' : ' <b>DriveBC wasn\'t reached in the last update, so road closures aren\'t counted.</b>'}<br>Each plan is coloured by its own conditions for ${dayLbl(day)}, leaving ${back ? 'Sun Peaks' : 'Vancouver'} at ${clock(dep)} (change the time in the snow table below). Red: closure, avalanche control, major DriveBC advisory, snowfall warning or heavy snow on the route. Yellow: cautions, other warnings or some snow. Green: nothing significant. ★ is the least disrupted of the three.` : '';
+  $('planPick').innerHTML = PLAN_KEYS.map(k => { const s = S && S.find(x => x.k === k); return `<button type="button" data-plan="${k}" class="${col[k] || ''}" aria-pressed="${k === plan}"><b>${PLANS[k].n}</b><i>${s ? RANK_LBL[col[k]] : 'No live check yet'}</i>${s ? `<small>${esc(s.label)}</small>` : ''}</button>`; }).join('');
+  $('planWhy').innerHTML = S ? `<b>${P.n}:</b> ${esc(me.why.join(' · ') || 'nothing reported')}.${me.checked ? '' : ' <b>DriveBC wasn\'t reached in the last update, so road closures aren\'t counted.</b>'}<br>The colours rank the three routes for ${dayLbl(day)}, leaving ${back ? 'Sun Peaks' : 'Vancouver'} at ${clock(dep)} (change the time in the snow table below): green is the most workable, red the least. The line under each plan says what's actually on it, so a green plan can still have a snowfall warning. The ranking counts closures and major DriveBC advisories, snowfall warnings and heavy snow, fresh snow on the road, other warnings, road cautions and extra driving time.` : '';
   const stops = P.stops, last = stops[stops.length - 1];
   $('planHead').innerHTML = `<div class="phead"><h3>${P.n}: ${esc(P.t)}</h3><span class="note">${back ? 'Dec 27 · home' : 'Dec 24 · to Sun Peaks'} · ${last.km} km · about ${hm(last.min)} without stops</span></div><p>${esc(P.x)}</p><div class="links"><a href="${pbMap(['Vancouver, BC', 'Sun Peaks, BC', P.via], back)}">Open ${P.n} in Google Maps ›</a></div>`;
   const mk = plan + JSON.stringify(col);
