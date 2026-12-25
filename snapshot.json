@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 19:50 -07:00",
-    "fetched_at_utc":  "2026-12-25T02:50:06Z",
+    "fetched_at_local":  "2026-12-24 20:00 -07:00",
+    "fetched_at_utc":  "2026-12-25T03:00:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -773,19 +773,19 @@
                                "lonlat":  "-119.30206,49.012009999999997"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111761",
+                               "id":  "drivebc.ca/RIDE-112039",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 395 BOTH",
-                               "description":  "Compact snow between US Border (British Columbia and USA Border) and Highway 3 (Christina Lake). Last update: December 24th, 2026 at 6:01pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T18:01:00-07:00",
+                               "roads":  "Highway 5A BOTH",
+                               "description":  "Slippery sections and Compact snow between Gulliford Lake Rest Area (2 miles south of Gulliford Lake Rest Area) and Junction Highway 97C (1 mile north of Aspen Grove). Last update: December 24th, 2026 at 3:44pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T15:44:25-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-21T04:01/"
+                                                                  "2026-12-23T16:50/"
                                                               ]
                                             },
-                               "lonlat":  "-118.22393,49.000250000000001"
+                               "lonlat":  "-120.6345,49.750610000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-101663",
@@ -1553,6 +1553,21 @@
                                "lonlat":  "-120.56189000000001,49.238869999999999"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-111665",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 23 BOTH",
+                               "description":  "Compact snow, Slippery sections and Limited visibility with snow between Junction Highway 1 and Downie Ck. Bridge (Revelstoke). Last update: December 24th, 2026 at 4:04pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T16:04:37-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-20T10:31/"
+                                                              ]
+                                            },
+                               "lonlat":  "-118.21051,51.010469999999998"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-111879",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -1583,21 +1598,6 @@
                                "lonlat":  "-119.22969999999999,50.241520000000001"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111665",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 23 BOTH",
-                               "description":  "Compact snow, Slippery sections and Limited visibility with snow between Junction Highway 1 and Downie Ck. Bridge (Revelstoke). Last update: December 24th, 2026 at 4:04pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T16:04:37-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-20T10:31/"
-                                                              ]
-                                            },
-                               "lonlat":  "-118.21051,51.010469999999998"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-105243",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -1611,6 +1611,21 @@
                                                               ]
                                             },
                                "lonlat":  "-123.19484052999999,49.347385150000001"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-111761",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 395 BOTH",
+                               "description":  "Compact snow between US Border (British Columbia and USA Border) and Highway 3 (Christina Lake). Last update: December 24th, 2026 at 6:01pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T18:01:00-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-21T04:01/"
+                                                              ]
+                                            },
+                               "lonlat":  "-118.22393,49.000250000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112128",
@@ -1898,21 +1913,6 @@
                                "lonlat":  "-122.75771,49.007489999999997"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112039",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 5A BOTH",
-                               "description":  "Slippery sections and Compact snow between Gulliford Lake Rest Area (2 miles south of Gulliford Lake Rest Area) and Junction Highway 97C (1 mile north of Aspen Grove). Last update: December 24th, 2026 at 3:44pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T15:44:25-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-23T16:50/"
-                                                              ]
-                                            },
-                               "lonlat":  "-120.6345,49.750610000000002"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-107630",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -2038,8 +2038,8 @@
                                "severity":  "MINOR",
                                "headline":  "INCIDENT",
                                "roads":  "Highway 23 BOTH",
-                               "description":  "Behind schedule 30 minutes at Highway 23. Last update: December 24th, 2026 at 5:02pm PCT. Next update: December 24th, 2026 at 7:00pm PCT. Expect delays due to heavy snowfall and snow removal.",
-                               "updated":  "2026-12-24T17:02:08-07:00",
+                               "description":  "Behind schedule 30 minutes at Highway 23. Last update: December 24th, 2026 at 7:53pm PCT. Next update: December 24th, 2026 at 10:00pm PCT. Expect delays due to heavy snowfall and snow removal.",
+                               "updated":  "2026-12-24T19:53:40-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-24T21:30/"
@@ -2138,7 +2138,7 @@
                   ],
     "snow_next_12h_cm":  {
                              "Coquihalla Summit":  {
-                                                       "total_cm":  2.5,
+                                                       "total_cm":  2.4,
                                                        "min_temp_c":  -9
                                                    },
                              "Merritt":  {
@@ -2163,14 +2163,14 @@
                                         },
                              "Cache Creek":  {
                                                  "total_cm":  0,
-                                                 "min_temp_c":  -2.7
+                                                 "min_temp_c":  -2.9
                                              },
                              "Whistler":  {
-                                              "total_cm":  0.2,
+                                              "total_cm":  0.4,
                                               "min_temp_c":  -3.4
                                           },
                              "Duffey Lake summit":  {
-                                                        "total_cm":  0.3,
+                                                        "total_cm":  0.6,
                                                         "min_temp_c":  -8.7
                                                     },
                              "Lillooet":  {
