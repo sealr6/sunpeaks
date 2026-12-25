@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 17:20 -07:00",
-    "fetched_at_utc":  "2026-12-25T00:20:07Z",
+    "fetched_at_local":  "2026-12-24 17:30 -07:00",
+    "fetched_at_utc":  "2026-12-25T00:30:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -133,8 +133,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Slippery sections between Highway 5A (near Princeton) and Daly Avenue (Hedley). Last update: December 24th, 2026 at 6:51am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T06:51:06-07:00",
+                               "description":  "Slippery sections between Highway 5A (near Princeton) and Daly Avenue (Hedley). Last update: December 24th, 2026 at 5:26pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T17:26:21-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-23T00:38/"
@@ -208,8 +208,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 97 BOTH",
-                               "description":  "Slippery sections between Airport Way (Kelowna) and Crystal Waters Road (13 miles south of Coldstream). Last update: December 24th, 2026 at 7:45am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T07:45:59-07:00",
+                               "description":  "Slippery sections between Airport Way (Kelowna) and Crystal Waters Road (13 miles south of Coldstream). Last update: December 24th, 2026 at 5:27pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T17:27:06-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-24T12:30/"
@@ -238,8 +238,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 97C BOTH",
-                               "description":  "Compact snow, Slippery sections, Limited visibility with fog and Dense fog between Trepanier Road and Pennask Summit (Pennask Summit). Last update: December 24th, 2026 at 6:35am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T06:35:02-07:00",
+                               "description":  "Slippery sections between Trepanier Road and Pennask Summit (Pennask Summit). Last update: December 24th, 2026 at 5:21pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T17:21:52-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-23T00:32/"
@@ -883,8 +883,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 97C BOTH",
-                               "description":  "Compact snow, Slippery sections, Limited visibility with fog and Dense fog between Junction Highway 97 (West Kelowna) and Brenda Mine Road (10 miles east of Pennask Summit). Last update: December 24th, 2026 at 6:35am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T06:35:02-07:00",
+                               "description":  "Slippery sections between Junction Highway 97 (West Kelowna) and Brenda Mine Road (10 miles east of Pennask Summit). Last update: December 24th, 2026 at 5:21pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T17:21:52-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-23T00:32/"
@@ -958,8 +958,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 33 BOTH",
-                               "description":  "Compact snow and Slippery sections between Mission Creek Bridge and Highway 97 (Kelowna). Last update: December 24th, 2026 at 6:35am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T06:35:54-07:00",
+                               "description":  "Slippery sections between Mission Creek Bridge and Highway 97 (Kelowna). Last update: December 24th, 2026 at 5:27pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T17:27:40-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-23T11:52/"
@@ -1228,8 +1228,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Slippery sections between Kennedy Lake Road and Copper Mountain Road (Princeton). Last update: December 24th, 2026 at 6:51am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T06:51:05-07:00",
+                               "description":  "Slippery sections between Kennedy Lake Road and Copper Mountain Road (Princeton). Last update: December 24th, 2026 at 5:26pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T17:26:13-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T23:39/"
@@ -1453,8 +1453,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Slippery sections between Garret Road and Kennedy Lake Road (Princeton). Last update: December 24th, 2026 at 6:51am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T06:51:04-07:00",
+                               "description":  "Slippery sections between Garret Road and Kennedy Lake Road (Princeton). Last update: December 24th, 2026 at 5:26pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T17:26:07-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T23:39/"
@@ -1468,8 +1468,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 97 BOTH",
-                               "description":  "Slippery sections between William R Bennett Bridge and Airport Way (Kelowna). Last update: December 24th, 2026 at 7:46am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T07:46:25-07:00",
+                               "description":  "Slippery sections between William R Bennett Bridge and Airport Way (Kelowna). Last update: December 24th, 2026 at 5:27pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T17:27:04-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-24T12:30/"
@@ -1588,8 +1588,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 33 BOTH",
-                               "description":  "Compact snow and Slippery sections between Rupert Mainline and Three Forks Road (Kelowna). Last update: December 24th, 2026 at 3:52pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T15:52:16-07:00",
+                               "description":  "Slippery sections between Rupert Mainline and Three Forks Road (Kelowna). Last update: December 24th, 2026 at 5:27pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T17:27:53-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T23:38/"
@@ -1798,8 +1798,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Slippery sections between Saturday Creek and Whipsaw Creek Road (Princeton). Last update: December 24th, 2026 at 6:51am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T06:51:04-07:00",
+                               "description":  "Slippery sections between Saturday Creek and Whipsaw Creek Road (Princeton). Last update: December 24th, 2026 at 5:26pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T17:26:10-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T23:39/"
@@ -1843,8 +1843,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 5A BOTH",
-                               "description":  "Slippery sections between the start of Highway 5A (Princeton) and Gulliford Lake Rest Area (2 miles south of Gulliford Lake Rest Area). Last update: December 24th, 2026 at 6:50am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T06:50:43-07:00",
+                               "description":  "Slippery sections between the start of Highway 5A (Princeton) and Gulliford Lake Rest Area (2 miles south of Gulliford Lake Rest Area). Last update: December 24th, 2026 at 5:26pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T17:26:34-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-23T00:38/"
