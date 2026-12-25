@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 23:10 -07:00",
-    "fetched_at_utc":  "2026-12-25T06:10:06Z",
+    "fetched_at_local":  "2026-12-24 23:20 -07:00",
+    "fetched_at_utc":  "2026-12-25T06:20:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -98,21 +98,6 @@
                                "lonlat":  "-118.43512,49.034509999999997"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112045",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 99 BOTH",
-                               "description":  "Compact snow and Winter driving conditions between Kwetsa Road (Pemberton) and Seton Lake Road (38 miles south of Lillooet). Last update: December 24th, 2026 at 4:39pm PCT. Next update: December 25th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-24T16:39:52-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-23T17:52/"
-                                                              ]
-                                            },
-                               "lonlat":  "-122.74567999999999,50.31082"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-112123",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -208,8 +193,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Compact snow between Junction Highway 33 (near Rock Creek) and Boundary Creek Road (1 mile east of Greenwood). Last update: December 24th, 2026 at 8:59pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T20:59:44-07:00",
+                               "description":  "Compact snow and Slushy sections between Junction Highway 33 (near Rock Creek) and Boundary Creek Road (1 mile east of Greenwood). Last update: December 24th, 2026 at 11:08pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T23:08:29-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-24T13:49/"
@@ -308,19 +293,19 @@
                                "lonlat":  "-117.90093,50.523150000000001"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-104935",
-                               "event_type":  "CONSTRUCTION",
-                               "severity":  "MAJOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Highway 1 E",
-                               "description":  "Road construction from Highway 1, In Langley - District and 256th Street to In Abbotsford and Lefeuvre Road. Starting 12:00 AM PDT on Friday October 30, 2026 until 12:00 AM PCT on Thursday December 31, 2026. All day, every day. Closed. Detour in effect. Watch for traffic control. Expect delays. Last update: October 31st, 2026 at 2:02pm PDT. Eastbound traffic will be shifted to south of the median.",
-                               "updated":  "2026-10-31T14:02:24-07:00",
+                               "id":  "drivebc.ca/RIDE-112045",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 99 BOTH",
+                               "description":  "Compact snow and Winter driving conditions between Kwetsa Road (Pemberton) and Seton Lake Road (38 miles south of Lillooet). Last update: December 24th, 2026 at 4:39pm PCT. Next update: December 25th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-24T16:39:52-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-10-30T07:00/2026-12-31T07:00"
+                                                                  "2026-12-23T17:52/"
                                                               ]
                                             },
-                               "lonlat":  "-122.51437,49.109780000000001"
+                               "lonlat":  "-122.74567999999999,50.31082"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111087",
@@ -703,8 +688,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Compact snow between Nine Mile Place Road (20 miles east of Osoyoos) and Beadman Road (near Rock Creek). Last update: December 24th, 2026 at 8:59pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T20:59:08-07:00",
+                               "description":  "Compact snow and Slushy sections between Nine Mile Place Road (20 miles east of Osoyoos) and Beadman Road (near Rock Creek). Last update: December 24th, 2026 at 11:08pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T23:08:29-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-20T22:51/"
@@ -968,6 +953,21 @@
                                "lonlat":  "-118.11335,49.189410000000002"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-112162",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 33 BOTH",
+                               "description":  "Compact snow and Slushy sections between Junction Highway 3 (Rock Creek) and Wild Horse Creek Road (near Westbridge). Last update: December 24th, 2026 at 11:08pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T23:08:31-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-24T13:49/"
+                                                              ]
+                                            },
+                               "lonlat":  "-119.00003,49.057299999999998"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-112017",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -1003,8 +1003,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Compact snow between Gowrie Street (1 mile east of Greenwood) and Wilgress South Road (2 miles west of Eholt Summit). Last update: December 24th, 2026 at 8:59pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T20:59:09-07:00",
+                               "description":  "Compact snow and Slushy sections between Gowrie Street (1 mile east of Greenwood) and Wilgress South Road (2 miles west of Eholt Summit). Last update: December 24th, 2026 at 11:08pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T23:08:30-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-20T22:51/"
@@ -1363,8 +1363,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 33 BOTH",
-                               "description":  "Slushy with slippery sections and Compact snow between Christian Valley Road (near Westbridge) and Carmi Station (near Beaverdell). Last update: December 24th, 2026 at 8:59pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T20:59:24-07:00",
+                               "description":  "Compact snow between Christian Valley Road (near Westbridge) and Carmi Station (near Beaverdell). Last update: December 24th, 2026 at 11:09pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T23:09:47-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-23T12:08/"
@@ -1438,8 +1438,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 33 BOTH",
-                               "description":  "Slushy with slippery sections and Compact snow between Beaverdell Station Road (near Beaverdell) and McCulloch Road (30 miles south of Kelowna). Last update: December 24th, 2026 at 8:59pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T20:59:25-07:00",
+                               "description":  "Compact snow between Beaverdell Station Road (near Beaverdell) and McCulloch Road (30 miles south of Kelowna). Last update: December 24th, 2026 at 11:09pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T23:09:47-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-20T13:55/"
@@ -1733,19 +1733,19 @@
                                "lonlat":  "-123.12815000000001,49.191070000000003"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112162",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 33 BOTH",
-                               "description":  "Compact snow between Junction Highway 3 (Rock Creek) and Wild Horse Creek Road (near Westbridge). Last update: December 24th, 2026 at 8:59pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T20:59:59-07:00",
+                               "id":  "drivebc.ca/RIDE-104935",
+                               "event_type":  "CONSTRUCTION",
+                               "severity":  "MAJOR",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Highway 1 E",
+                               "description":  "Road construction from Highway 1, In Langley - District and 256th Street to In Abbotsford and Lefeuvre Road. Starting 12:00 AM PDT on Friday October 30, 2026 until 12:00 AM PCT on Thursday December 31, 2026. All day, every day. Closed. Detour in effect. Watch for traffic control. Expect delays. Last update: October 31st, 2026 at 2:02pm PDT. Eastbound traffic will be shifted to south of the median.",
+                               "updated":  "2026-10-31T14:02:24-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-24T13:49/"
+                                                                  "2026-10-30T07:00/2026-12-31T07:00"
                                                               ]
                                             },
-                               "lonlat":  "-119.00003,49.057299999999998"
+                               "lonlat":  "-122.51437,49.109780000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111967",
