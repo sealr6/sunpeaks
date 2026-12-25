@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-25 00:20 -07:00",
-    "fetched_at_utc":  "2026-12-25T07:20:06Z",
+    "fetched_at_local":  "2026-12-25 00:30 -07:00",
+    "fetched_at_utc":  "2026-12-25T07:30:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -36,6 +36,21 @@
                                                               ]
                                             },
                                "lonlat":  "-118.87271,50.251739999999998"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-112123",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Slushy with slippery sections and Winter driving conditions between Highway 7 (1 mile east of Hope) and Regent Street (near Yale). Last update: December 24th, 2026 at 2:42am PCT. Next update: December 25th, 2026 at 2:41am PCT.",
+                               "updated":  "2026-12-24T02:42:00-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-24T09:42/"
+                                                              ]
+                                            },
+                               "lonlat":  "-121.45715,49.396160000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111770",
@@ -98,19 +113,19 @@
                                "lonlat":  "-118.43512,49.034509999999997"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112123",
-                               "event_type":  "ROAD_CONDITION",
+                               "id":  "drivebc.ca/RIDE-102782",
+                               "event_type":  "INCIDENT",
                                "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Slushy with slippery sections and Winter driving conditions between Highway 7 (1 mile east of Hope) and Regent Street (near Yale). Last update: December 24th, 2026 at 2:42am PCT. Next update: December 25th, 2026 at 2:41am PCT.",
-                               "updated":  "2026-12-24T02:42:00-07:00",
+                               "headline":  "INCIDENT",
+                               "roads":  "Other Roads BOTH",
+                               "description":  "Debris on road from Pavilion Road, At Pavilion Road and Pear Lake Road to Pavilion-Clinton Road, At Mowich Road and Pavilion-Clinton Road. Closed to all traffic except emergency vehicles. Last update: November 27th, 2026 at 12:29pm PCT. Next update: January 5th, 2027 at 12:00pm PCT.",
+                               "updated":  "2026-11-27T12:29:15-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-24T09:42/"
+                                                                  "2026-09-24T22:51/"
                                                               ]
                                             },
-                               "lonlat":  "-121.45715,49.396160000000002"
+                               "lonlat":  "-121.79105,50.993600000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-102273",
@@ -698,19 +713,19 @@
                                "lonlat":  "-119.30206,49.012009999999997"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-102782",
-                               "event_type":  "INCIDENT",
+                               "id":  "drivebc.ca/RIDE-111761",
+                               "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
-                               "headline":  "INCIDENT",
-                               "roads":  "Other Roads BOTH",
-                               "description":  "Debris on road from Pavilion Road, At Pavilion Road and Pear Lake Road to Pavilion-Clinton Road, At Mowich Road and Pavilion-Clinton Road. Closed to all traffic except emergency vehicles. Last update: November 27th, 2026 at 12:29pm PCT. Next update: January 5th, 2027 at 12:00pm PCT.",
-                               "updated":  "2026-11-27T12:29:15-07:00",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 395 BOTH",
+                               "description":  "Compact snow between US Border (British Columbia and USA Border) and Highway 3 (Christina Lake). Last update: December 24th, 2026 at 6:01pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T18:01:00-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-09-24T22:51/"
+                                                                  "2026-12-21T04:01/"
                                                               ]
                                             },
-                               "lonlat":  "-121.79105,50.993600000000001"
+                               "lonlat":  "-118.22393,49.000250000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111778",
@@ -1253,21 +1268,6 @@
                                "lonlat":  "-117.65603,49.298690000000001"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111665",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 23 BOTH",
-                               "description":  "Compact snow and Slippery sections between Junction Highway 1 and Downie Ck. Bridge (Revelstoke). Last update: December 24th, 2026 at 10:57pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T22:57:34-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-20T10:31/"
-                                                              ]
-                                            },
-                               "lonlat":  "-118.21051,51.010469999999998"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-111856",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -1468,8 +1468,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 23 BOTH",
-                               "description":  "Compact snow, Slippery sections and Limited visibility with snow between Junction Highway 31 and Junction Highway 1 (Revelstoke). Last update: December 24th, 2026 at 6:52pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T18:52:33-07:00",
+                               "description":  "Compact snow and Slippery sections between Junction Highway 31 and Junction Highway 1 (Revelstoke). Last update: December 25th, 2026 at 12:20am PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T00:20:05-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-20T10:31/"
@@ -1538,6 +1538,21 @@
                                "lonlat":  "-119.22969999999999,50.241520000000001"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-111665",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 23 BOTH",
+                               "description":  "Compact snow and Slippery sections between Junction Highway 1 and Downie Ck. Bridge (Revelstoke). Last update: December 25th, 2026 at 12:19am PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T00:19:56-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-20T10:31/"
+                                                              ]
+                                            },
+                               "lonlat":  "-118.21051,51.010469999999998"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-105243",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -1551,21 +1566,6 @@
                                                               ]
                                             },
                                "lonlat":  "-123.19484052999999,49.347385150000001"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-111761",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 395 BOTH",
-                               "description":  "Compact snow between US Border (British Columbia and USA Border) and Highway 3 (Christina Lake). Last update: December 24th, 2026 at 6:01pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T18:01:00-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-21T04:01/"
-                                                              ]
-                                            },
-                               "lonlat":  "-118.22393,49.000250000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112128",
