@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 23:50 -07:00",
-    "fetched_at_utc":  "2026-12-25T06:50:06Z",
+    "fetched_at_local":  "2026-12-25 00:00 -07:00",
+    "fetched_at_utc":  "2026-12-25T07:00:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -773,19 +773,19 @@
                                "lonlat":  "-119.51108000000001,49.8795"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112213",
-                               "event_type":  "INCIDENT",
+                               "id":  "drivebc.ca/RIDE-111957",
+                               "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
-                               "headline":  "INCIDENT",
-                               "roads":  "Highway 91 W",
-                               "description":  "Vehicle incident at Highway 91, In Delta. Reduced to one lane. Expect delays due to congestion. Last update: December 24th, 2026 at 11:33pm PCT. Next update: December 25th, 2026 at 12:15am PCT. Left lane open.",
-                               "updated":  "2026-12-24T23:33:10-07:00",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Compact snow and Slippery sections between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 24th, 2026 at 9:44pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T21:44:41-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-25T06:33/"
+                                                                  "2026-12-22T17:58/"
                                                               ]
                                             },
-                               "lonlat":  "-122.94543,49.165939999999999"
+                               "lonlat":  "-118.47317,50.927680000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-109701",
@@ -1703,21 +1703,6 @@
                                "lonlat":  "-121.19942,49.50564"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111957",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Compact snow and Slippery sections between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 24th, 2026 at 9:44pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T21:44:41-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-22T17:58/"
-                                                              ]
-                                            },
-                               "lonlat":  "-118.47317,50.927680000000002"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-105348",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -2005,22 +1990,6 @@
                        ],
     "ec_alerts":  [
                       {
-                          "name":  "snowfall warning",
-                          "type":  "warning",
-                          "region":  "Highway 3 - Paulson Summit to Kootenay Pass",
-                          "status":  "continued",
-                          "expires":  "2026-12-25T11:02:30.995Z",
-                          "text":  "Snowfall, with total amounts of 15 to 25 cm continues.\n\nWhere: \n- Highway 3 from Paulson Summit to Kootenay Pass.\n\nWhen: Tonight.\n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures is bringing snow to Highway 3. Snow will taper to a few flurries late this evening with total snowfall accumulation of 15 to 25 cm.\n\nTravel will likely be challenging.\n\nWeather in the mountains can change suddenly resulting in hazardous driving conditions.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel. The site https://shiftintowinter.ca/ reminds drivers to know before you go. Adjust to winter driving behaviour and use winter tires and chains.\n\nRoad conditions are available at https://www.drivebc.ca/.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
-                      },
-                      {
-                          "name":  "snowfall warning",
-                          "type":  "warning",
-                          "region":  "West Kootenay",
-                          "status":  "continued",
-                          "expires":  "2026-12-25T09:31:52.952Z",
-                          "text":  "Snowfall, with total amounts of 10 to 20 cm continues.\n\nWhen: This evening.\n\nWhere:\n- Yoho Park - Kootenay Park\n- West Kootenay\n- Kootenay Lake\n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures will bring snow to the Monashee and Selkirk mountains today. Snowfall accumulation will range from 10 to 20 cm, with some communities at higher elevation possibly seeing higher amounts. Snowfall intensity should decrease this evening as the snow tapers to scattered flurries.\n\nTravel will likely be challenging. Visibility will likely be reduced at times.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
-                      },
-                      {
                           "name":  "special weather statement",
                           "type":  "statement",
                           "region":  "Sea to Sky - Squamish to Whistler",
@@ -2039,8 +2008,8 @@
                   ],
     "snow_next_12h_cm":  {
                              "Coquihalla Summit":  {
-                                                       "total_cm":  4.1,
-                                                       "min_temp_c":  -8.3
+                                                       "total_cm":  4.8,
+                                                       "min_temp_c":  -8.1
                                                    },
                              "Merritt":  {
                                              "total_cm":  0,
@@ -2048,7 +2017,7 @@
                                          },
                              "Kamloops":  {
                                               "total_cm":  0,
-                                              "min_temp_c":  -3.8
+                                              "min_temp_c":  -3.7
                                           },
                              "Sun Peaks":  {
                                                "total_cm":  0,
@@ -2068,10 +2037,10 @@
                                              },
                              "Whistler":  {
                                               "total_cm":  3,
-                                              "min_temp_c":  -2.6
+                                              "min_temp_c":  -2
                                           },
                              "Duffey Lake summit":  {
-                                                        "total_cm":  3.3,
+                                                        "total_cm":  3.5,
                                                         "min_temp_c":  -8.6
                                                     },
                              "Lillooet":  {
