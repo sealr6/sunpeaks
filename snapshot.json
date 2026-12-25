@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-25 12:40 -07:00",
-    "fetched_at_utc":  "2026-12-25T19:40:06Z",
+    "fetched_at_local":  "2026-12-25 12:50 -07:00",
+    "fetched_at_utc":  "2026-12-25T19:50:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -403,8 +403,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Compact snow and Heavy snowfall between Highway 1 and Sunshine Valley (17 miles east of Hope). Last update: December 25th, 2026 at 3:59am PCT. Next update: December 26th, 2026 at 3:59am PCT.",
-                               "updated":  "2026-12-25T03:59:34-07:00",
+                               "description":  "Winter driving conditions between Highway 1 and Sunshine Valley (17 miles east of Hope). Last update: December 25th, 2026 at 12:44pm PCT. Next update: December 26th, 2026 at 12:44pm PCT.",
+                               "updated":  "2026-12-25T12:44:51-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T00:10/"
@@ -703,8 +703,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 5 BOTH",
-                               "description":  "Compact snow and Heavy snowfall between the start of Highway 5 (Coquihalla South) (Hope) and Exit 202: Portia (11 miles south of Great Bear Snowshed). Last update: December 25th, 2026 at 3:59am PCT. Next update: December 26th, 2026 at 3:59am PCT.",
-                               "updated":  "2026-12-25T03:59:35-07:00",
+                               "description":  "Winter driving conditions between the start of Highway 5 (Coquihalla South) (Hope) and Exit 202: Portia (11 miles south of Great Bear Snowshed). Last update: December 25th, 2026 at 12:44pm PCT. Next update: December 26th, 2026 at 12:44pm PCT.",
+                               "updated":  "2026-12-25T12:44:49-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T00:10/"
