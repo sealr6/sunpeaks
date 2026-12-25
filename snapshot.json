@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 17:00 -07:00",
-    "fetched_at_utc":  "2026-12-25T00:00:07Z",
+    "fetched_at_local":  "2026-12-24 17:10 -07:00",
+    "fetched_at_utc":  "2026-12-25T00:10:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1043,21 +1043,6 @@
                                "lonlat":  "-121.4526,49.799959999999999"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112199",
-                               "event_type":  "INCIDENT",
-                               "severity":  "MAJOR",
-                               "headline":  "INCIDENT",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Vehicle incident at Highway 1, 36m Southeast of Taft Overhead. Road closure. No detour available. Expect delays. Watch for traffic control. Last update: December 24th, 2026 at 3:51pm PCT. Next update: December 24th, 2026 at 6:00pm PCT.",
-                               "updated":  "2026-12-24T15:51:09-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-24T22:47/"
-                                                              ]
-                                            },
-                               "lonlat":  "-118.63755,50.990839999999999"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-110417",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -1153,8 +1138,8 @@
                                "severity":  "MINOR",
                                "headline":  "INCIDENT",
                                "roads":  "Highway 23 BOTH",
-                               "description":  "Behind schedule 30 minutes at Highway 23. Last update: December 24th, 2026 at 2:30pm PCT. Next update: December 24th, 2026 at 5:00pm PCT. Expect delays due to heavy snowfall and snow removal.",
-                               "updated":  "2026-12-24T14:30:16-07:00",
+                               "description":  "Behind schedule 30 minutes at Highway 23. Last update: December 24th, 2026 at 5:02pm PCT. Next update: December 24th, 2026 at 7:00pm PCT. Expect delays due to heavy snowfall and snow removal.",
+                               "updated":  "2026-12-24T17:02:08-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-24T21:30/"
@@ -1238,19 +1223,19 @@
                                "lonlat":  "-122.36631,50.385170000000002"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111715",
+                               "id":  "drivebc.ca/RIDE-112039",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 3 BOTH",
-                               "description":  "Compact snow, Snowing and Slushy with slippery sections between Highway 3B and Columbia Avenue (Castlegar). Last update: December 24th, 2026 at 3:43pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T15:43:00-07:00",
+                               "roads":  "Highway 5A BOTH",
+                               "description":  "Slippery sections and Compact snow between Gulliford Lake Rest Area (2 miles south of Gulliford Lake Rest Area) and Junction Highway 97C (1 mile north of Aspen Grove). Last update: December 24th, 2026 at 3:44pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T15:44:25-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-20T22:52/"
+                                                                  "2026-12-23T16:50/"
                                                               ]
                                             },
-                               "lonlat":  "-117.94139,49.261400000000002"
+                               "lonlat":  "-120.6345,49.750610000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111879",
@@ -1401,21 +1386,6 @@
                                                               ]
                                             },
                                "lonlat":  "-121.45913,50.967570000000002"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-112039",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 5A BOTH",
-                               "description":  "Slippery sections and Compact snow between Gulliford Lake Rest Area (2 miles south of Gulliford Lake Rest Area) and Junction Highway 97C (1 mile north of Aspen Grove). Last update: December 24th, 2026 at 3:44pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T15:44:25-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-23T16:50/"
-                                                              ]
-                                            },
-                               "lonlat":  "-120.6345,49.750610000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-101663",
@@ -2076,6 +2046,21 @@
                                                               ]
                                             },
                                "lonlat":  "-118.11335,49.189410000000002"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-111715",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 3 BOTH",
+                               "description":  "Compact snow, Snowing and Slushy with slippery sections between Highway 3B and Columbia Avenue (Castlegar). Last update: December 24th, 2026 at 3:43pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T15:43:00-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-20T22:52/"
+                                                              ]
+                                            },
+                               "lonlat":  "-117.94139,49.261400000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-105348",
