@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 18:10 -07:00",
-    "fetched_at_utc":  "2026-12-25T01:10:07Z",
+    "fetched_at_local":  "2026-12-24 18:20 -07:00",
+    "fetched_at_utc":  "2026-12-25T01:20:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1243,8 +1243,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Other Roads BOTH",
-                               "description":  "Compact snow, Slippery sections, Limited visibility with snow and Blowing snow from Mission Mountain Road, Mission Dam to Shalath Cuff Off. Last update: December 24th, 2026 at 7:41am PCT. Next update: December 24th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-24T07:41:08-07:00",
+                               "description":  "Compact snow, Slippery sections, Limited visibility with snow and Blowing snow from Mission Mountain Road, Mission Dam to Shalath Cuff Off. Last update: December 24th, 2026 at 6:13pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T18:13:51-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-19T00:52/"
