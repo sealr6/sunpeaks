@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-25 02:30 -07:00",
-    "fetched_at_utc":  "2026-12-25T09:30:06Z",
+    "fetched_at_local":  "2026-12-25 02:40 -07:00",
+    "fetched_at_utc":  "2026-12-25T09:40:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1993,17 +1993,17 @@
                           "name":  "special weather statement",
                           "type":  "statement",
                           "region":  "Sea to Sky - Squamish to Whistler",
-                          "status":  "issued",
-                          "expires":  "2026-12-25T10:50:04.320Z",
-                          "text":  "What:\nPockets of heavy snow could lead to potentially difficult driving conditions.\n\nWhen:\nThis evening through Friday morning.\n\nWhere:\n- Sea to Sky Highway - Squamish to Whistler.\n- Whistler region.\n\nAdditional Information:\nA weak frontal wave and an unstable airmass could lead to pockets of heavy snow tonight and Friday morning along the Sea to Sky Highway and Whistler region. Snowfall rates, at times, could be high, leading to reduced visibility and difficult driving conditions. Conditions are expected to improve by midday Friday.\n\nWeather in the mountains can change suddenly resulting in hazardous driving conditions.\n\nRoad conditions are available at https://www.drivebc.ca/.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
+                          "status":  "continued",
+                          "expires":  "2026-12-25T23:02:29.985Z",
+                          "text":  "What:\nPockets of heavy snow could lead to potentially difficult driving conditions.\n\nWhen:\nNow through this morning.\n\nWhere:\n- Sea to Sky Highway - Squamish to Whistler.\n- Whistler region.\n\nAdditional Information:\nA weak frontal wave and an unstable airmass could lead to pockets of heavy snow tonight along the Sea to Sky Highway and Whistler region. Snowfall rates, at times, could be high, leading to reduced visibility and difficult driving conditions. Conditions are expected to improve by midday today.\n\nWeather in the mountains can change suddenly resulting in hazardous driving conditions.\n\nRoad conditions are available at https://www.drivebc.ca/.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
                       },
                       {
                           "name":  "special weather statement",
                           "type":  "statement",
                           "region":  "Whistler",
-                          "status":  "issued",
-                          "expires":  "2026-12-25T10:50:04.320Z",
-                          "text":  "What:\nPockets of heavy snow could lead to potentially difficult driving conditions.\n\nWhen:\nThis evening through Friday morning.\n\nWhere:\n- Sea to Sky Highway - Squamish to Whistler.\n- Whistler region.\n\nAdditional Information:\nA weak frontal wave and an unstable airmass could lead to pockets of heavy snow tonight and Friday morning along the Sea to Sky Highway and Whistler region. Snowfall rates, at times, could be high, leading to reduced visibility and difficult driving conditions. Conditions are expected to improve by midday Friday.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
+                          "status":  "continued",
+                          "expires":  "2026-12-25T23:02:29.985Z",
+                          "text":  "What:\nPockets of heavy snow could lead to potentially difficult driving conditions.\n\nWhen:\nNow through this morning.\n\nWhere:\n- Sea to Sky Highway - Squamish to Whistler.\n- Whistler region.\n\nAdditional Information:\nA weak frontal wave and an unstable airmass could lead to pockets of heavy snow tonight along the Sea to Sky Highway and Whistler region. Snowfall rates, at times, could be high, leading to reduced visibility and difficult driving conditions. Conditions are expected to improve by midday today.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
                       }
                   ],
     "snow_next_12h_cm":  {
