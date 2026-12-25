@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-25 05:50 -07:00",
-    "fetched_at_utc":  "2026-12-25T12:50:07Z",
+    "fetched_at_local":  "2026-12-25 06:00 -07:00",
+    "fetched_at_utc":  "2026-12-25T13:00:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -388,8 +388,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Compact snow and Slushy with slippery sections between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 25th, 2026 at 4:51am PCT. Next update: December 25th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-25T04:51:47-07:00",
+                               "description":  "Compact snow, Slushy with slippery sections and Limited visibility with snow between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 25th, 2026 at 5:55am PCT. Next update: December 25th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-25T05:55:12-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-22T17:58/"
@@ -1273,8 +1273,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Compact snow and Slushy with slippery sections between Perry River Bridge (25 miles east of Sicamous) and Three Valley Avalanche Gate (18 miles west of Revelstoke). Last update: December 25th, 2026 at 4:51am PCT. Next update: December 25th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-25T04:51:45-07:00",
+                               "description":  "Compact snow, Slushy with slippery sections and Limited visibility with snow between Perry River Bridge (25 miles east of Sicamous) and Three Valley Avalanche Gate (18 miles west of Revelstoke). Last update: December 25th, 2026 at 5:55am PCT. Next update: December 25th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-25T05:55:11-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T09:54/"
@@ -1993,12 +1993,12 @@
                   ],
     "snow_next_12h_cm":  {
                              "Coquihalla Summit":  {
-                                                       "total_cm":  3,
-                                                       "min_temp_c":  -6.2
+                                                       "total_cm":  2.2,
+                                                       "min_temp_c":  -6.1
                                                    },
                              "Merritt":  {
                                              "total_cm":  0,
-                                             "min_temp_c":  -3.3
+                                             "min_temp_c":  -3
                                          },
                              "Kamloops":  {
                                               "total_cm":  0,
@@ -2006,14 +2006,14 @@
                                           },
                              "Sun Peaks":  {
                                                "total_cm":  0,
-                                               "min_temp_c":  -4.4
+                                               "min_temp_c":  -3.9
                                            },
                              "Boston Bar":  {
                                                 "total_cm":  0,
                                                 "min_temp_c":  0.3
                                             },
                              "Lytton":  {
-                                            "total_cm":  0.4,
+                                            "total_cm":  0.1,
                                             "min_temp_c":  -1.1
                                         },
                              "Cache Creek":  {
@@ -2025,8 +2025,8 @@
                                               "min_temp_c":  0.1
                                           },
                              "Duffey Lake summit":  {
-                                                        "total_cm":  4.3,
-                                                        "min_temp_c":  -5.4
+                                                        "total_cm":  4.4,
+                                                        "min_temp_c":  -5.1
                                                     },
                              "Lillooet":  {
                                               "total_cm":  0.1,
