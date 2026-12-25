@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 16:50 -07:00",
-    "fetched_at_utc":  "2026-12-24T23:50:07Z",
+    "fetched_at_local":  "2026-12-24 17:00 -07:00",
+    "fetched_at_utc":  "2026-12-25T00:00:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -417,12 +417,12 @@
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MAJOR",
                                "headline":  "CONSTRUCTION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Avalanche control activities from Highway 1, 14km West of Revelstoke and At Clanwilliam Overhead to 1km Southeast of Griffin Lake Avalanche Gate. Starting 3:00 PM PCT on Thursday December 24, 2026 until 5:00 PM PCT on Thursday December 24, 2026. Road closure. No detour available. Watch for traffic control. Last update: December 23rd, 2026 at 4:24pm PCT. Estimated time of re-opening is 5:00 pm PCT.",
-                               "updated":  "2026-12-23T16:24:36-07:00",
+                               "roads":  "Highway 1 W",
+                               "description":  "Avalanche control activities from Highway 1, 14km West of Revelstoke and At Clanwilliam Overhead to 1km Southeast of Griffin Lake Avalanche Gate. Starting 3:00 PM PCT on Thursday December 24, 2026 until 5:30 PM PCT on Thursday December 24, 2026. Road closure. No detour available. Watch for traffic control. Last update: December 24th, 2026 at 4:51pm PCT. Eastbound has been released. Westbound traffic at Clanwilliam held until incident at Taft is clear.",
+                               "updated":  "2026-12-24T16:51:35-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-24T22:00/2026-12-25T00:00"
+                                                                  "2026-12-24T22:00/2026-12-25T00:30"
                                                               ]
                                             },
                                "lonlat":  "-118.35897,50.96855"
@@ -2328,27 +2328,27 @@
                   ],
     "snow_next_12h_cm":  {
                              "Coquihalla Summit":  {
-                                                       "total_cm":  1.5,
+                                                       "total_cm":  2.3,
                                                        "min_temp_c":  -9
                                                    },
                              "Merritt":  {
                                              "total_cm":  0,
-                                             "min_temp_c":  -2.4
+                                             "min_temp_c":  -2.8
                                          },
                              "Kamloops":  {
                                               "total_cm":  0,
                                               "min_temp_c":  -4
                                           },
                              "Sun Peaks":  {
-                                               "total_cm":  1.1,
-                                               "min_temp_c":  -3.4
+                                               "total_cm":  0.5,
+                                               "min_temp_c":  -3.7
                                            },
                              "Boston Bar":  {
                                                 "total_cm":  0,
-                                                "min_temp_c":  1.5
+                                                "min_temp_c":  1.4
                                             },
                              "Lytton":  {
-                                            "total_cm":  0,
+                                            "total_cm":  0.1,
                                             "min_temp_c":  -2.4
                                         },
                              "Cache Creek":  {
@@ -2365,7 +2365,7 @@
                                                     },
                              "Lillooet":  {
                                               "total_cm":  0,
-                                              "min_temp_c":  -1.8
+                                              "min_temp_c":  -2.2
                                           }
                          }
 }
