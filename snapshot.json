@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-25 16:00 -07:00",
-    "fetched_at_utc":  "2026-12-25T23:00:06Z",
+    "fetched_at_local":  "2026-12-25 16:10 -07:00",
+    "fetched_at_utc":  "2026-12-25T23:10:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -28,8 +28,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Road 40 BOTH",
-                               "description":  "Compact snow, Slushy with slippery sections and Limited visibility with snow between Haylmore Avenue and Michelmoon Forest Service Road (42 to 99 miles west of Lillooet). Last update: December 25th, 2026 at 7:03am PCT. Next update: December 25th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-25T07:03:44-07:00",
+                               "description":  "Compact snow and Slippery sections between Haylmore Avenue and Michelmoon Forest Service Road (42 to 99 miles west of Lillooet). Last update: December 25th, 2026 at 4:06pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T16:06:52-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-22T14:01/"
@@ -58,8 +58,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 6 NS BOTH",
-                               "description":  "Slippery sections and Compact snow between Summit Lake Road (Summit Lake) and Junction Highway 31A (near New Denver). Last update: December 25th, 2026 at 11:16am PCT. Next update: December 25th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-25T11:16:55-07:00",
+                               "description":  "Slippery sections and Compact snow between Summit Lake Road (Summit Lake) and Junction Highway 31A (near New Denver). Last update: December 25th, 2026 at 4:03pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T16:03:47-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-18T11:48/"
@@ -98,19 +98,19 @@
                                "lonlat":  "-118.43512,49.034509999999997"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112023",
+                               "id":  "drivebc.ca/RIDE-112045",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Slippery sections and Compact snow between Canoe Beach Drive NE and Perry River Bridge (Sicamous). Last update: December 25th, 2026 at 6:52am PCT. Next update: December 25th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-25T06:52:24-07:00",
+                               "roads":  "Highway 99 BOTH",
+                               "description":  "Compact snow and Winter driving conditions between Kwetsa Road (Pemberton) and Seton Lake Road (38 miles south of Lillooet). Last update: December 24th, 2026 at 4:39pm PCT. Next update: December 25th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-24T16:39:52-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-23T12:05/"
+                                                                  "2026-12-23T17:52/"
                                                               ]
                                             },
-                               "lonlat":  "-119.08807,50.788980000000002"
+                               "lonlat":  "-122.74567999999999,50.31082"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112236",
@@ -238,8 +238,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 97 BOTH",
-                               "description":  "Slippery sections and Fog patches between Loon Lake Road (17 miles south of Clinton) and Cariboo Highway (Clinton). Last update: December 25th, 2026 at 6:59am PCT. Next update: December 25th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-25T06:59:53-07:00",
+                               "description":  "Slippery sections and Fog patches between Loon Lake Road (17 miles south of Clinton) and Cariboo Highway (Clinton). Last update: December 25th, 2026 at 4:04pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T16:04:37-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-24T14:26/"
@@ -478,8 +478,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 97C BOTH",
-                               "description":  "Slippery sections and Fog patches between Highland Valley Copper Mine and the end of Highway 97C (Ashcroft). Last update: December 25th, 2026 at 7:01am PCT. Next update: December 25th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-25T07:01:08-07:00",
+                               "description":  "Slippery sections and Fog patches between Highland Valley Copper Mine and the end of Highway 97C (Ashcroft). Last update: December 25th, 2026 at 4:04pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T16:04:03-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-22T13:58/"
@@ -523,8 +523,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 99 BOTH",
-                               "description":  "Slippery sections and Compact snow between Seton Lake Road and Hat Creek Road (50 miles north of Lillooet). Last update: December 25th, 2026 at 7:01am PCT. Next update: December 25th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-25T07:01:55-07:00",
+                               "description":  "Slippery sections and Compact snow between Seton Lake Road and Hat Creek Road (50 miles north of Lillooet). Last update: December 25th, 2026 at 4:07pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T16:07:12-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-25T01:00/"
@@ -636,6 +636,21 @@
                                                               ]
                                             },
                                "lonlat":  "-117.37214,49.99147"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-112138",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 97 BOTH",
+                               "description":  "Slippery sections between Airport Way (Kelowna) and Crystal Waters Road (13 miles south of Coldstream). Last update: December 25th, 2026 at 6:54am PCT. Next update: December 25th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-25T06:54:14-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-24T12:30/"
+                                                              ]
+                                            },
+                               "lonlat":  "-119.38630999999999,49.952030000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111713",
@@ -863,19 +878,19 @@
                                "lonlat":  "-121.7666,49.240569999999998"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112138",
-                               "event_type":  "ROAD_CONDITION",
+                               "id":  "drivebc.ca/RIDE-101659",
+                               "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 97 BOTH",
-                               "description":  "Slippery sections between Airport Way (Kelowna) and Crystal Waters Road (13 miles south of Coldstream). Last update: December 25th, 2026 at 6:54am PCT. Next update: December 25th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-25T06:54:14-07:00",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Construction work at Highway 1, 8km East of Lytton and At Gladwin Road. Starting 12:00 PM PST on Saturday November 15, 2025 until 11:45 PM PCT on Sunday January 31, 2027. Watch for traffic control. Last update: December 11th, 2026 at 9:21am PCT. Gladwin Creek Culvert Replacement project. Construction speed zone in effect. Expect minor delays.",
+                               "updated":  "2026-12-11T09:21:47-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-24T12:30/"
+                                                                  "2025-11-15T20:00/2027-02-01T06:45"
                                                               ]
                                             },
-                               "lonlat":  "-119.38630999999999,49.952030000000001"
+                               "lonlat":  "-121.50308697,50.250226920000003"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111056",
@@ -988,8 +1003,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 99 BOTH",
-                               "description":  "Slippery sections and Compact snow between Lil\u0027wat Place (38 miles south of Lillooet) and Seton Lake Road (Lillooet). Last update: December 25th, 2026 at 7:02am PCT. Next update: December 25th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-25T07:02:09-07:00",
+                               "description":  "Compact snow and Slippery sections between Lil\u0027wat Place (38 miles south of Lillooet) and Seton Lake Road (Lillooet). Last update: December 25th, 2026 at 4:06pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T16:06:53-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-24T00:22/"
@@ -1183,8 +1198,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Road 40 BOTH",
-                               "description":  "Slippery sections and Compact snow between Mission Mountain Road (42 miles west of Lillooet) and Moha Road (Lillooet). Last update: December 25th, 2026 at 7:03am PCT. Next update: December 25th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-25T07:03:27-07:00",
+                               "description":  "Compact snow and Slippery sections between Mission Mountain Road (42 miles west of Lillooet) and Moha Road (Lillooet). Last update: December 25th, 2026 at 4:06pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T16:06:51-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-25T01:02/"
@@ -1468,8 +1483,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 23 BOTH",
-                               "description":  "Compact snow, Slippery sections and Limited visibility with snow between Junction Highway 31 and Junction Highway 1 (Revelstoke). Last update: December 25th, 2026 at 7:15am PCT. Next update: December 25th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-25T07:15:15-07:00",
+                               "description":  "Compact snow, Slippery sections and Limited visibility with snow between Junction Highway 31 and Junction Highway 1 (Revelstoke). Last update: December 25th, 2026 at 4:03pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T16:03:52-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-20T10:31/"
@@ -1588,8 +1603,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 12 BOTH",
-                               "description":  "Slippery sections and Compact snow between Six Mile Road (27 miles north of Lytton) and the end of Highway 12 (Lillooet). Last update: December 25th, 2026 at 7:03am PCT. Next update: December 25th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-25T07:03:06-07:00",
+                               "description":  "Compact snow and Slippery sections between Six Mile Road (27 miles north of Lytton) and the end of Highway 12 (Lillooet). Last update: December 25th, 2026 at 4:06pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T16:06:52-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-24T14:26/"
@@ -1603,8 +1618,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 97 BOTH",
-                               "description":  "Fog patches and Slippery sections between Monte Creek (Cache Creek) and Loon Lake Road (17 miles south of Clinton). Last update: December 25th, 2026 at 7:00am PCT. Next update: December 25th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-25T07:00:25-07:00",
+                               "description":  "Fog patches and Slippery sections between Monte Creek (Cache Creek) and Loon Lake Road (17 miles south of Clinton). Last update: December 25th, 2026 at 4:05pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T16:05:27-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-25T14:00/"
@@ -1868,21 +1883,6 @@
                                "lonlat":  "-122.49274,49.107509999999998"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112045",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 99 BOTH",
-                               "description":  "Compact snow and Winter driving conditions between Kwetsa Road (Pemberton) and Seton Lake Road (38 miles south of Lillooet). Last update: December 24th, 2026 at 4:39pm PCT. Next update: December 25th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-24T16:39:52-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-23T17:52/"
-                                                              ]
-                                            },
-                               "lonlat":  "-122.74567999999999,50.31082"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-110257",
                                "event_type":  "INCIDENT",
                                "severity":  "MINOR",
@@ -1898,19 +1898,19 @@
                                "lonlat":  "-120.63346,49.749079999999999"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-101659",
-                               "event_type":  "CONSTRUCTION",
+                               "id":  "drivebc.ca/RIDE-112023",
+                               "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
-                               "headline":  "CONSTRUCTION",
+                               "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Construction work at Highway 1, 8km East of Lytton and At Gladwin Road. Starting 12:00 PM PST on Saturday November 15, 2025 until 11:45 PM PCT on Sunday January 31, 2027. Watch for traffic control. Last update: December 11th, 2026 at 9:21am PCT. Gladwin Creek Culvert Replacement project. Construction speed zone in effect. Expect minor delays.",
-                               "updated":  "2026-12-11T09:21:47-07:00",
+                               "description":  "Slippery sections and Compact snow between Canoe Beach Drive NE and Perry River Bridge (Sicamous). Last update: December 25th, 2026 at 6:52am PCT. Next update: December 25th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-25T06:52:24-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2025-11-15T20:00/2027-02-01T06:45"
+                                                                  "2026-12-23T12:05/"
                                                               ]
                                             },
-                               "lonlat":  "-121.50308697,50.250226920000003"
+                               "lonlat":  "-119.08807,50.788980000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111762",
