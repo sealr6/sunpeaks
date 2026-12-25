@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 23:30 -07:00",
-    "fetched_at_utc":  "2026-12-25T06:30:06Z",
+    "fetched_at_local":  "2026-12-24 23:40 -07:00",
+    "fetched_at_utc":  "2026-12-25T06:40:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -773,19 +773,19 @@
                                "lonlat":  "-119.51108000000001,49.8795"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111957",
-                               "event_type":  "ROAD_CONDITION",
+                               "id":  "drivebc.ca/RIDE-112213",
+                               "event_type":  "INCIDENT",
                                "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Compact snow and Slippery sections between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 24th, 2026 at 9:44pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T21:44:41-07:00",
+                               "headline":  "INCIDENT",
+                               "roads":  "Highway 91 W",
+                               "description":  "Vehicle incident at Highway 91, In Delta. Reduced to one lane. Expect delays due to congestion. Last update: December 24th, 2026 at 11:33pm PCT. Next update: December 25th, 2026 at 12:15am PCT. Left lane open.",
+                               "updated":  "2026-12-24T23:33:10-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-22T17:58/"
+                                                                  "2026-12-25T06:33/"
                                                               ]
                                             },
-                               "lonlat":  "-118.47317,50.927680000000002"
+                               "lonlat":  "-122.94543,49.165939999999999"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-109701",
@@ -1701,6 +1701,21 @@
                                                               ]
                                             },
                                "lonlat":  "-121.19942,49.50564"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-111957",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Compact snow and Slippery sections between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 24th, 2026 at 9:44pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T21:44:41-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-22T17:58/"
+                                                              ]
+                                            },
+                               "lonlat":  "-118.47317,50.927680000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-105348",
