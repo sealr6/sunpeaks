@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 20:40 -07:00",
-    "fetched_at_utc":  "2026-12-25T03:40:06Z",
+    "fetched_at_local":  "2026-12-24 20:50 -07:00",
+    "fetched_at_utc":  "2026-12-25T03:50:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1678,8 +1678,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 12 BOTH",
-                               "description":  "Slippery sections, Compact snow and Limited visibility with snow between Six Mile Road (27 miles north of Lytton) and the end of Highway 12 (Lillooet). Last update: December 24th, 2026 at 6:01pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T18:01:51-07:00",
+                               "description":  "Compact snow, Limited visibility with fog and Slushy with slippery sections between Six Mile Road (27 miles north of Lytton) and the end of Highway 12 (Lillooet). Last update: December 24th, 2026 at 8:41pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T20:41:57-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-24T14:26/"
