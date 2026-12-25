@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-25 05:10 -07:00",
-    "fetched_at_utc":  "2026-12-25T12:10:07Z",
+    "fetched_at_local":  "2026-12-25 05:20 -07:00",
+    "fetched_at_utc":  "2026-12-25T12:20:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -43,8 +43,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 6 EW BOTH",
-                               "description":  "Slippery sections and Compact snow between Gibson Road (6 miles east of Lumby) and North Fork Road (Cherryville). Last update: December 24th, 2026 at 6:20pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T18:20:58-07:00",
+                               "description":  "Slippery sections between Gibson Road (6 miles east of Lumby) and North Fork Road (Cherryville). Last update: December 25th, 2026 at 5:15am PCT. Next update: December 25th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-25T05:15:37-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-24T12:39/"
@@ -388,8 +388,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 6 EW BOTH",
-                               "description":  "Slippery sections and Compact snow between North Fork Road (Cherryville) and Monashee Summit (Monashee Summit). Last update: December 24th, 2026 at 6:20pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T18:20:59-07:00",
+                               "description":  "Slippery sections and Compact snow between North Fork Road (Cherryville) and Monashee Summit (Monashee Summit). Last update: December 25th, 2026 at 5:15am PCT. Next update: December 25th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-25T05:15:50-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T23:42/"
@@ -1243,8 +1243,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Slippery sections and Compact snow between Canoe Beach Drive NE and Perry River Bridge (Sicamous). Last update: December 24th, 2026 at 6:02pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T18:02:51-07:00",
+                               "description":  "Slippery sections and Compact snow between Canoe Beach Drive NE and Perry River Bridge (Sicamous). Last update: December 25th, 2026 at 5:16am PCT. Next update: December 25th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-25T05:16:31-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-23T12:05/"
@@ -1303,8 +1303,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 97B BOTH",
-                               "description":  "Slippery sections and Compact snow between Black Road and the end of Highway 97B (Salmon Arm). Last update: December 24th, 2026 at 6:20pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T18:20:25-07:00",
+                               "description":  "Slippery sections and Fog patches between Black Road and the end of Highway 97B (Salmon Arm). Last update: December 25th, 2026 at 5:17am PCT. Next update: December 25th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-25T05:17:46-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-23T12:05/"
@@ -1333,8 +1333,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 97A BOTH",
-                               "description":  "Slippery sections and Compact snow between Davidson Drive (5 miles south of Sicamous) and the end of Highway 97A (Sicamous). Last update: December 24th, 2026 at 6:02pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T18:02:32-07:00",
+                               "description":  "Slippery sections and Compact snow between Davidson Drive (5 miles south of Sicamous) and the end of Highway 97A (Sicamous). Last update: December 25th, 2026 at 5:15am PCT. Next update: December 25th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-25T05:15:58-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-23T12:05/"
@@ -1388,19 +1388,19 @@
                                "lonlat":  "-121.61995,49.345390000000002"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112025",
-                               "event_type":  "ROAD_CONDITION",
+                               "id":  "drivebc.ca/RIDE-109125",
+                               "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Slippery sections and Compact snow between Waverly Park Frtg (15 miles east of Chase) and Bernie Road (8 miles west of Sicamous). Last update: December 24th, 2026 at 6:02pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T18:02:31-07:00",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Other Roads BOTH",
+                               "description":  "Utility work from 264 Street, In Langley - District and At 264 Street and 58 Avenue to Highway 13, At 48 Avenue. Starting 7:00 AM PCT on Tuesday December 1, 2026 until 7:00 AM PCT on Sunday January 31, 2027. All day, every day. Lane closures in both directions. Speed Limit restriction: 40 km/hr. Last update: December 16th, 2026 at 4:17pm PCT. Road widening to allow Hydro and Telus to perform relocation work. Lane shifts in place 24/7.",
+                               "updated":  "2026-12-16T16:17:18-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-23T12:05/"
+                                                                  "2026-12-01T14:00/2027-01-31T14:00"
                                                               ]
                                             },
-                               "lonlat":  "-119.51033,50.889000000000003"
+                               "lonlat":  "-122.49274,49.107509999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-102538",
@@ -1528,8 +1528,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 6 EW BOTH",
-                               "description":  "Slippery sections and Compact snow between Aberdeen Road (Coldstream) and Gibson Road (6 miles east of Lumby). Last update: December 24th, 2026 at 6:20pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T18:20:58-07:00",
+                               "description":  "Slippery sections between Aberdeen Road (Coldstream) and Gibson Road (6 miles east of Lumby). Last update: December 25th, 2026 at 5:15am PCT. Next update: December 25th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-25T05:15:36-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-24T12:39/"
@@ -1673,6 +1673,21 @@
                                "lonlat":  "-121.19942,49.50564"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-112232",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Slippery sections and Fog patches between Waverly Park Frtg (15 miles east of Chase) and Bernie Road (8 miles west of Sicamous). Last update: December 25th, 2026 at 5:14am PCT. Next update: December 25th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-25T05:14:56-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-25T12:14/"
+                                                              ]
+                                            },
+                               "lonlat":  "-119.51033,50.889000000000003"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-105348",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -1806,21 +1821,6 @@
                                                               ]
                                             },
                                "lonlat":  "-117.29519000000001,49.486960000000003"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-109125",
-                               "event_type":  "CONSTRUCTION",
-                               "severity":  "MINOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Other Roads BOTH",
-                               "description":  "Utility work from 264 Street, In Langley - District and At 264 Street and 58 Avenue to Highway 13, At 48 Avenue. Starting 7:00 AM PCT on Tuesday December 1, 2026 until 7:00 AM PCT on Sunday January 31, 2027. All day, every day. Lane closures in both directions. Speed Limit restriction: 40 km/hr. Last update: December 16th, 2026 at 4:17pm PCT. Road widening to allow Hydro and Telus to perform relocation work. Lane shifts in place 24/7.",
-                               "updated":  "2026-12-16T16:17:18-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-01T14:00/2027-01-31T14:00"
-                                                              ]
-                                            },
-                               "lonlat":  "-122.49274,49.107509999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-110257",
