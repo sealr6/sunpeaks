@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 17:50 -07:00",
-    "fetched_at_utc":  "2026-12-25T00:50:07Z",
+    "fetched_at_local":  "2026-12-24 18:00 -07:00",
+    "fetched_at_utc":  "2026-12-25T01:00:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -261,6 +261,21 @@
                                                               ]
                                             },
                                "lonlat":  "-118.97507,49.170119999999997"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-112208",
+                               "event_type":  "INCIDENT",
+                               "severity":  "MINOR",
+                               "headline":  "INCIDENT",
+                               "roads":  "Highway 1 W",
+                               "description":  "Vehicle stall at Highway 1. Westbound lane closure. Expect minor delays. Single lane alternating traffic. Watch for traffic control. Last update: December 24th, 2026 at 5:53pm PCT. Next update: December 24th, 2026 at 8:49pm PCT.",
+                               "updated":  "2026-12-24T17:53:04-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-25T00:53/"
+                                                              ]
+                                            },
+                               "lonlat":  "-118.29859,50.98263"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112162",
@@ -2204,40 +2219,40 @@
                           "type":  "warning",
                           "region":  "Arrow Lakes - Slocan Lake",
                           "status":  "continued",
-                          "expires":  "2026-12-25T07:32:57.429Z",
-                          "text":  "Snowfall, with total amounts of 10 to 20 cm is expected.\n\nWhen:\nNow through this evening.\n\nWhere:\n- North Columbia\n- West Columbia\n- East Columbia\n- Yoho Park - Kootenay Park\n- Arrow Lakes - Slocan Lake\n- West Kootenay\n- Kootenay Lake\n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures will bring snow to the Monashee and Selkirk mountains today. Snowfall accumulation will range from 10 to 20 cm, with some communities at higher elevation possibly seeing higher amounts. Snowfall intensity should decrease by the evening as the snow tapers to scattered flurries.\n\nTravel will likely be challenging. Visibility will likely be reduced at times.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
+                          "expires":  "2026-12-25T07:33:29.363Z",
+                          "text":  "Snowfall, with total amounts of 10 to 20 cm is expected.\n\nWhen: This evening.\n\nWhere:\n- West Columbia\n- East Columbia\n- Yoho Park - Kootenay Park\n- Arrow Lakes - Slocan Lake\n- West Kootenay\n- Kootenay Lake\n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures will bring snow to the Monashee and Selkirk mountains today. Snowfall accumulation will range from 10 to 20 cm, with some communities at higher elevation possibly seeing higher amounts. Snowfall intensity should decrease this evening as the snow tapers to scattered flurries.\n\nTravel will likely be challenging. Visibility will likely be reduced at times.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
                       },
                       {
                           "name":  "snowfall warning",
                           "type":  "warning",
                           "region":  "Highway 3 - Paulson Summit to Kootenay Pass",
                           "status":  "continued",
-                          "expires":  "2026-12-25T04:08:14.053Z",
-                          "text":  "Snowfall, with total amounts of 15 to 25 cm continues.\n\nWhere: \n- Highway 3 from Paulson Summit to Kootenay Pass.\n- Highway 1 from Eagle Pass to Rogers Pass.\n\nWhen: Now through tonight.\n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures is bringing snow to Highway 1 and Highway 3 today through tonight. Total snowfall accumulation of 15 to 25 cm is expected.\n\nTravel will likely be challenging.\n\nWeather in the mountains can change suddenly resulting in hazardous driving conditions.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel. The site https://shiftintowinter.ca/ reminds drivers to know before you go. Adjust to winter driving behaviour and use winter tires and chains.\n\nRoad conditions are available at https://www.drivebc.ca/.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
+                          "expires":  "2026-12-25T08:04:45.410Z",
+                          "text":  "Snowfall, with total amounts of 15 to 25 cm continues.\n\nWhere: \n- Highway 3 from Paulson Summit to Kootenay Pass.\n- Highway 1 from Eagle Pass to Rogers Pass.\n\nWhen: Tonight.\n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures is bringing snow to Highway 1 and Highway 3. Snow will taper to a few flurries late this evening with total snowfall accumulation of 15 to 25 cm.\n\nTravel will likely be challenging.\n\nWeather in the mountains can change suddenly resulting in hazardous driving conditions.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel. The site https://shiftintowinter.ca/ reminds drivers to know before you go. Adjust to winter driving behaviour and use winter tires and chains.\n\nRoad conditions are available at https://www.drivebc.ca/.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
                       },
                       {
                           "name":  "snowfall warning",
                           "type":  "warning",
                           "region":  "Trans-Canada Highway - Eagle Pass to Rogers Pass",
                           "status":  "continued",
-                          "expires":  "2026-12-25T04:08:14.053Z",
-                          "text":  "Snowfall, with total amounts of 15 to 25 cm continues.\n\nWhere: \n- Highway 3 from Paulson Summit to Kootenay Pass.\n- Highway 1 from Eagle Pass to Rogers Pass.\n\nWhen: Now through tonight.\n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures is bringing snow to Highway 1 and Highway 3 today through tonight. Total snowfall accumulation of 15 to 25 cm is expected.\n\nTravel will likely be challenging.\n\nWeather in the mountains can change suddenly resulting in hazardous driving conditions.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel. The site https://shiftintowinter.ca/ reminds drivers to know before you go. Adjust to winter driving behaviour and use winter tires and chains.\n\nRoad conditions are available at https://www.drivebc.ca/.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
+                          "expires":  "2026-12-25T08:04:45.410Z",
+                          "text":  "Snowfall, with total amounts of 15 to 25 cm continues.\n\nWhere: \n- Highway 3 from Paulson Summit to Kootenay Pass.\n- Highway 1 from Eagle Pass to Rogers Pass.\n\nWhen: Tonight.\n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures is bringing snow to Highway 1 and Highway 3. Snow will taper to a few flurries late this evening with total snowfall accumulation of 15 to 25 cm.\n\nTravel will likely be challenging.\n\nWeather in the mountains can change suddenly resulting in hazardous driving conditions.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel. The site https://shiftintowinter.ca/ reminds drivers to know before you go. Adjust to winter driving behaviour and use winter tires and chains.\n\nRoad conditions are available at https://www.drivebc.ca/.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
                       },
                       {
                           "name":  "snowfall warning",
                           "type":  "warning",
                           "region":  "West Columbia",
                           "status":  "continued",
-                          "expires":  "2026-12-25T07:32:57.429Z",
-                          "text":  "Snowfall, with total amounts of 10 to 20 cm is expected.\n\nWhen:\nNow through this evening.\n\nWhere:\n- North Columbia\n- West Columbia\n- East Columbia\n- Yoho Park - Kootenay Park\n- Arrow Lakes - Slocan Lake\n- West Kootenay\n- Kootenay Lake\n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures will bring snow to the Monashee and Selkirk mountains today. Snowfall accumulation will range from 10 to 20 cm, with some communities at higher elevation possibly seeing higher amounts. Snowfall intensity should decrease by the evening as the snow tapers to scattered flurries.\n\nTravel will likely be challenging. Visibility will likely be reduced at times.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
+                          "expires":  "2026-12-25T07:33:29.363Z",
+                          "text":  "Snowfall, with total amounts of 10 to 20 cm is expected.\n\nWhen: This evening.\n\nWhere:\n- West Columbia\n- East Columbia\n- Yoho Park - Kootenay Park\n- Arrow Lakes - Slocan Lake\n- West Kootenay\n- Kootenay Lake\n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures will bring snow to the Monashee and Selkirk mountains today. Snowfall accumulation will range from 10 to 20 cm, with some communities at higher elevation possibly seeing higher amounts. Snowfall intensity should decrease this evening as the snow tapers to scattered flurries.\n\nTravel will likely be challenging. Visibility will likely be reduced at times.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
                       },
                       {
                           "name":  "snowfall warning",
                           "type":  "warning",
                           "region":  "West Kootenay",
                           "status":  "continued",
-                          "expires":  "2026-12-25T07:32:57.429Z",
-                          "text":  "Snowfall, with total amounts of 10 to 20 cm is expected.\n\nWhen:\nNow through this evening.\n\nWhere:\n- North Columbia\n- West Columbia\n- East Columbia\n- Yoho Park - Kootenay Park\n- Arrow Lakes - Slocan Lake\n- West Kootenay\n- Kootenay Lake\n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures will bring snow to the Monashee and Selkirk mountains today. Snowfall accumulation will range from 10 to 20 cm, with some communities at higher elevation possibly seeing higher amounts. Snowfall intensity should decrease by the evening as the snow tapers to scattered flurries.\n\nTravel will likely be challenging. Visibility will likely be reduced at times.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
+                          "expires":  "2026-12-25T07:33:29.363Z",
+                          "text":  "Snowfall, with total amounts of 10 to 20 cm is expected.\n\nWhen: This evening.\n\nWhere:\n- West Columbia\n- East Columbia\n- Yoho Park - Kootenay Park\n- Arrow Lakes - Slocan Lake\n- West Kootenay\n- Kootenay Lake\n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures will bring snow to the Monashee and Selkirk mountains today. Snowfall accumulation will range from 10 to 20 cm, with some communities at higher elevation possibly seeing higher amounts. Snowfall intensity should decrease this evening as the snow tapers to scattered flurries.\n\nTravel will likely be challenging. Visibility will likely be reduced at times.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
                       },
                       {
                           "name":  "special weather statement",
@@ -2258,20 +2273,20 @@
                   ],
     "snow_next_12h_cm":  {
                              "Coquihalla Summit":  {
-                                                       "total_cm":  2.3,
+                                                       "total_cm":  2.4,
                                                        "min_temp_c":  -9
                                                    },
                              "Merritt":  {
                                              "total_cm":  0,
-                                             "min_temp_c":  -2.8
+                                             "min_temp_c":  -2.9
                                          },
                              "Kamloops":  {
                                               "total_cm":  0,
                                               "min_temp_c":  -4
                                           },
                              "Sun Peaks":  {
-                                               "total_cm":  0.5,
-                                               "min_temp_c":  -3.7
+                                               "total_cm":  0,
+                                               "min_temp_c":  -4.9
                                            },
                              "Boston Bar":  {
                                                 "total_cm":  0,
@@ -2287,7 +2302,7 @@
                                              },
                              "Whistler":  {
                                               "total_cm":  0.1,
-                                              "min_temp_c":  -3
+                                              "min_temp_c":  -3.4
                                           },
                              "Duffey Lake summit":  {
                                                         "total_cm":  0.3,
@@ -2295,7 +2310,7 @@
                                                     },
                              "Lillooet":  {
                                               "total_cm":  0,
-                                              "min_temp_c":  -2.2
+                                              "min_temp_c":  -2.3
                                           }
                          }
 }
