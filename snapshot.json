@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 21:40 -07:00",
-    "fetched_at_utc":  "2026-12-25T04:40:06Z",
+    "fetched_at_local":  "2026-12-24 21:50 -07:00",
+    "fetched_at_utc":  "2026-12-25T04:50:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -216,21 +216,6 @@
                                                               ]
                                             },
                                "lonlat":  "-118.99981,49.057189999999999"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-110948",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 97C BOTH",
-                               "description":  "Slippery sections between Pennask Summit and Loon Lake Road (Pennask Summit). Last update: December 24th, 2026 at 9:01pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T21:01:18-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-15T12:04/"
-                                                              ]
-                                            },
-                               "lonlat":  "-120.02808,49.910020000000003"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111995",
@@ -743,6 +728,21 @@
                                "lonlat":  "-121.79105,50.993600000000001"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-111778",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Compact snow and Slippery sections between Perry River Bridge (25 miles east of Sicamous) and Three Valley Avalanche Gate (18 miles west of Revelstoke). Last update: December 24th, 2026 at 9:44pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T21:44:40-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-21T09:54/"
+                                                              ]
+                                            },
+                               "lonlat":  "-118.69207,50.996569999999998"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-101663",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -788,19 +788,19 @@
                                "lonlat":  "-119.51108000000001,49.8795"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111957",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Compact snow, Slippery sections and Limited visibility with snow between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 24th, 2026 at 4:04pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T16:04:42-07:00",
+                               "id":  "drivebc.ca/RIDE-100086",
+                               "event_type":  "CONSTRUCTION",
+                               "severity":  "MAJOR",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Highway 7B BOTH",
+                               "description":  "Bridge construction at Highway 7B, In Port Coquitlam and Between United Blvd and Shaughnessy St. Starting 7:00 AM PST on Monday December 1, 2025. From 7:00 AM to 5:00 PM PST, weekdays. Expect delays due to congestion. Watch for traffic control. Last update: November 22nd, 2026 at 12:10pm PCT. Be advised: There are two lanes in each direction, width restrictions are in effect. Commercial vehicles must use both lanes. Oversized loads require permit. Work began on December 1st, 2025.",
+                               "updated":  "2026-11-22T12:10:04-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-22T17:58/"
+                                                                  "2025-12-01T15:00/"
                                                               ]
                                             },
-                               "lonlat":  "-118.47317,50.927680000000002"
+                               "lonlat":  "-122.80629401,49.226968380000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-109701",
@@ -1223,19 +1223,19 @@
                                "lonlat":  "-122.26814,50.765349999999998"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111778",
+                               "id":  "drivebc.ca/RIDE-110948",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Compact snow, Slippery sections and Limited visibility with snow between Perry River Bridge (25 miles east of Sicamous) and Three Valley Avalanche Gate (18 miles west of Revelstoke). Last update: December 24th, 2026 at 4:04pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T16:04:40-07:00",
+                               "roads":  "Highway 97C BOTH",
+                               "description":  "Slippery sections between Pennask Summit and Loon Lake Road (Pennask Summit). Last update: December 24th, 2026 at 9:01pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T21:01:18-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-21T09:54/"
+                                                                  "2026-12-15T12:04/"
                                                               ]
                                             },
-                               "lonlat":  "-118.69207,50.996569999999998"
+                               "lonlat":  "-120.02808,49.910020000000003"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112028",
@@ -1613,21 +1613,6 @@
                                "lonlat":  "-121.68210999999999,50.445459999999997"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-100086",
-                               "event_type":  "CONSTRUCTION",
-                               "severity":  "MAJOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Highway 7B BOTH",
-                               "description":  "Bridge construction at Highway 7B, In Port Coquitlam and Between United Blvd and Shaughnessy St. Starting 7:00 AM PST on Monday December 1, 2025. From 7:00 AM to 5:00 PM PST, weekdays. Expect delays due to congestion. Watch for traffic control. Last update: November 22nd, 2026 at 12:10pm PCT. Be advised: There are two lanes in each direction, width restrictions are in effect. Commercial vehicles must use both lanes. Oversized loads require permit. Work began on December 1st, 2025.",
-                               "updated":  "2026-11-22T12:10:04-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2025-12-01T15:00/"
-                                                              ]
-                                            },
-                               "lonlat":  "-122.80629401,49.226968380000002"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-112129",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -1701,6 +1686,21 @@
                                                               ]
                                             },
                                "lonlat":  "-121.19942,49.50564"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-111957",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Compact snow and Slippery sections between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 24th, 2026 at 9:44pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T21:44:41-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-22T17:58/"
+                                                              ]
+                                            },
+                               "lonlat":  "-118.47317,50.927680000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-105348",
@@ -1958,21 +1958,6 @@
                                "lonlat":  "-118.50308,48.999870000000001"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112197",
-                               "event_type":  "INCIDENT",
-                               "severity":  "MINOR",
-                               "headline":  "INCIDENT",
-                               "roads":  "Highway 23 BOTH",
-                               "description":  "Behind schedule 30 minutes at Highway 23. Last update: December 24th, 2026 at 7:53pm PCT. Next update: December 24th, 2026 at 10:00pm PCT. Expect delays due to heavy snowfall and snow removal.",
-                               "updated":  "2026-12-24T19:53:40-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-24T21:30/"
-                                                              ]
-                                            },
-                               "lonlat":  "-117.89972,50.629010000000001"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-111091",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -2063,44 +2048,44 @@
                   ],
     "snow_next_12h_cm":  {
                              "Coquihalla Summit":  {
-                                                       "total_cm":  2.3,
-                                                       "min_temp_c":  -9
+                                                       "total_cm":  3.2,
+                                                       "min_temp_c":  -8.3
                                                    },
                              "Merritt":  {
                                              "total_cm":  0,
-                                             "min_temp_c":  -2.9
+                                             "min_temp_c":  -3.2
                                          },
                              "Kamloops":  {
                                               "total_cm":  0,
-                                              "min_temp_c":  -4
+                                              "min_temp_c":  -3.8
                                           },
                              "Sun Peaks":  {
                                                "total_cm":  0,
-                                               "min_temp_c":  -5.7
+                                               "min_temp_c":  -3.5
                                            },
                              "Boston Bar":  {
                                                 "total_cm":  0,
-                                                "min_temp_c":  1.4
+                                                "min_temp_c":  0.8
                                             },
                              "Lytton":  {
-                                            "total_cm":  0.1,
-                                            "min_temp_c":  -2.4
+                                            "total_cm":  0.4,
+                                            "min_temp_c":  -2.7
                                         },
                              "Cache Creek":  {
                                                  "total_cm":  0,
-                                                 "min_temp_c":  -3.4
+                                                 "min_temp_c":  -2
                                              },
                              "Whistler":  {
-                                              "total_cm":  2,
-                                              "min_temp_c":  -3.4
+                                              "total_cm":  1.3,
+                                              "min_temp_c":  -2.6
                                           },
                              "Duffey Lake summit":  {
-                                                        "total_cm":  0.8,
-                                                        "min_temp_c":  -8.7
+                                                        "total_cm":  1.4,
+                                                        "min_temp_c":  -8.8
                                                     },
                              "Lillooet":  {
                                               "total_cm":  0,
-                                              "min_temp_c":  -2.5
+                                              "min_temp_c":  -2.6
                                           }
                          }
 }
