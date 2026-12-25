@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-25 04:00 -07:00",
-    "fetched_at_utc":  "2026-12-25T11:00:07Z",
+    "fetched_at_local":  "2026-12-25 04:10 -07:00",
+    "fetched_at_utc":  "2026-12-25T11:10:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -403,8 +403,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Slushy sections and Winter driving conditions between Highway 1 and Sunshine Valley (17 miles east of Hope). Last update: December 24th, 2026 at 2:42am PCT. Next update: December 25th, 2026 at 2:42am PCT.",
-                               "updated":  "2026-12-24T02:42:02-07:00",
+                               "description":  "Compact snow and Heavy snowfall between Highway 1 and Sunshine Valley (17 miles east of Hope). Last update: December 25th, 2026 at 3:59am PCT. Next update: December 26th, 2026 at 3:59am PCT.",
+                               "updated":  "2026-12-25T03:59:34-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T00:10/"
@@ -763,8 +763,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 5 BOTH",
-                               "description":  "Slushy with slippery sections and Winter driving conditions between the start of Highway 5 (Coquihalla South) (Hope) and Exit 202: Portia (11 miles south of Great Bear Snowshed). Last update: December 24th, 2026 at 2:42am PCT. Next update: December 25th, 2026 at 2:42am PCT.",
-                               "updated":  "2026-12-24T02:42:04-07:00",
+                               "description":  "Compact snow and Heavy snowfall between the start of Highway 5 (Coquihalla South) (Hope) and Exit 202: Portia (11 miles south of Great Bear Snowshed). Last update: December 25th, 2026 at 3:59am PCT. Next update: December 26th, 2026 at 3:59am PCT.",
+                               "updated":  "2026-12-25T03:59:35-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T00:10/"
