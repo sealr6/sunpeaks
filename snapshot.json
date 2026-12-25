@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 22:50 -07:00",
-    "fetched_at_utc":  "2026-12-25T05:50:06Z",
+    "fetched_at_local":  "2026-12-24 23:00 -07:00",
+    "fetched_at_utc":  "2026-12-25T06:00:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -788,19 +788,19 @@
                                "lonlat":  "-119.51108000000001,49.8795"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-100086",
-                               "event_type":  "CONSTRUCTION",
-                               "severity":  "MAJOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Highway 7B BOTH",
-                               "description":  "Bridge construction at Highway 7B, In Port Coquitlam and Between United Blvd and Shaughnessy St. Starting 7:00 AM PST on Monday December 1, 2025. From 7:00 AM to 5:00 PM PST, weekdays. Expect delays due to congestion. Watch for traffic control. Last update: November 22nd, 2026 at 12:10pm PCT. Be advised: There are two lanes in each direction, width restrictions are in effect. Commercial vehicles must use both lanes. Oversized loads require permit. Work began on December 1st, 2025.",
-                               "updated":  "2026-11-22T12:10:04-07:00",
+                               "id":  "drivebc.ca/RIDE-111957",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Compact snow and Slippery sections between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 24th, 2026 at 9:44pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T21:44:41-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2025-12-01T15:00/"
+                                                                  "2026-12-22T17:58/"
                                                               ]
                                             },
-                               "lonlat":  "-122.80629401,49.226968380000002"
+                               "lonlat":  "-118.47317,50.927680000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-109701",
@@ -1253,6 +1253,21 @@
                                "lonlat":  "-117.65603,49.298690000000001"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-111665",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 23 BOTH",
+                               "description":  "Compact snow and Slippery sections between Junction Highway 1 and Downie Ck. Bridge (Revelstoke). Last update: December 24th, 2026 at 10:57pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T22:57:34-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-20T10:31/"
+                                                              ]
+                                            },
+                               "lonlat":  "-118.21051,51.010469999999998"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-111856",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -1433,19 +1448,19 @@
                                "lonlat":  "-119.08843,49.434399999999997"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111665",
+                               "id":  "drivebc.ca/RIDE-112076",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 23 BOTH",
-                               "description":  "Compact snow, Slippery sections and Limited visibility with snow between Junction Highway 1 and Downie Ck. Bridge (Revelstoke). Last update: December 24th, 2026 at 4:04pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T16:04:37-07:00",
+                               "roads":  "Highway 99 BOTH",
+                               "description":  "Slippery sections, Compact snow and Limited visibility with snow between Lil\u0027wat Place (38 miles south of Lillooet) and Seton Lake Road (Lillooet). Last update: December 24th, 2026 at 6:01pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T18:01:03-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-20T10:31/"
+                                                                  "2026-12-24T00:22/"
                                                               ]
                                             },
-                               "lonlat":  "-118.21051,51.010469999999998"
+                               "lonlat":  "-122.25445000000001,50.440669999999997"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111664",
@@ -1688,21 +1703,6 @@
                                "lonlat":  "-121.19942,49.50564"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111957",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Compact snow and Slippery sections between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 24th, 2026 at 9:44pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T21:44:41-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-22T17:58/"
-                                                              ]
-                                            },
-                               "lonlat":  "-118.47317,50.927680000000002"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-105348",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -1928,19 +1928,19 @@
                                "lonlat":  "-121.50308697,50.250226920000003"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112076",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 99 BOTH",
-                               "description":  "Slippery sections, Compact snow and Limited visibility with snow between Lil\u0027wat Place (38 miles south of Lillooet) and Seton Lake Road (Lillooet). Last update: December 24th, 2026 at 6:01pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T18:01:03-07:00",
+                               "id":  "drivebc.ca/RIDE-100086",
+                               "event_type":  "CONSTRUCTION",
+                               "severity":  "MAJOR",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Highway 7B BOTH",
+                               "description":  "Bridge construction at Highway 7B, In Port Coquitlam and Between United Blvd and Shaughnessy St. Starting 7:00 AM PST on Monday December 1, 2025. From 7:00 AM to 5:00 PM PST, weekdays. Expect delays due to congestion. Watch for traffic control. Last update: November 22nd, 2026 at 12:10pm PCT. Be advised: There are two lanes in each direction, width restrictions are in effect. Commercial vehicles must use both lanes. Oversized loads require permit. Work began on December 1st, 2025.",
+                               "updated":  "2026-11-22T12:10:04-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-24T00:22/"
+                                                                  "2025-12-01T15:00/"
                                                               ]
                                             },
-                               "lonlat":  "-122.25445000000001,50.440669999999997"
+                               "lonlat":  "-122.80629401,49.226968380000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111762",
@@ -2024,7 +2024,7 @@
                   ],
     "snow_next_12h_cm":  {
                              "Coquihalla Summit":  {
-                                                       "total_cm":  3.3,
+                                                       "total_cm":  4.1,
                                                        "min_temp_c":  -8.3
                                                    },
                              "Merritt":  {
@@ -2056,8 +2056,8 @@
                                               "min_temp_c":  -2.6
                                           },
                              "Duffey Lake summit":  {
-                                                        "total_cm":  2.2,
-                                                        "min_temp_c":  -8.8
+                                                        "total_cm":  3.3,
+                                                        "min_temp_c":  -8.6
                                                     },
                              "Lillooet":  {
                                               "total_cm":  0,
