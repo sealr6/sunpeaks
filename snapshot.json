@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 19:20 -07:00",
-    "fetched_at_utc":  "2026-12-25T02:20:06Z",
+    "fetched_at_local":  "2026-12-24 19:30 -07:00",
+    "fetched_at_utc":  "2026-12-25T02:30:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -218,19 +218,19 @@
                                "lonlat":  "-122.94833151,49.189938980000001"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112161",
+                               "id":  "drivebc.ca/RIDE-110616",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Compact snow between Junction Highway 33 (near Rock Creek) and Boundary Creek Road (1 mile east of Greenwood). Last update: December 24th, 2026 at 6:00pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T18:00:49-07:00",
+                               "description":  "Compact snow between East Lake Drive (15 miles east of Christina Lake) and Mannix Road (24 miles west of Castlegar). Last update: December 24th, 2026 at 6:00pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T18:00:52-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-24T13:49/"
+                                                                  "2026-12-13T11:52/"
                                                               ]
                                             },
-                               "lonlat":  "-118.99981,49.057189999999999"
+                               "lonlat":  "-118.11335,49.189410000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-110948",
@@ -428,19 +428,19 @@
                                "lonlat":  "-121.47184325000001,49.362420909999997"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112160",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 12 BOTH",
-                               "description":  "Compact snow, Slippery sections and Snowing between the start of Highway 12 and Kirbys Flat Road (Lytton). Last update: December 24th, 2026 at 3:44pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T15:44:42-07:00",
+                               "id":  "drivebc.ca/RIDE-112212",
+                               "event_type":  "INCIDENT",
+                               "severity":  "MAJOR",
+                               "headline":  "INCIDENT",
+                               "roads":  "Highway 5 N",
+                               "description":  "Vehicle incident at Highway 5, At Box Canyon Chain-up Area. Expect major delays. Watch for traffic control. Last update: December 24th, 2026 at 7:25pm PCT. Next update: December 24th, 2026 at 8:30pm PCT. Please allow extra travel time. Prepare to stop.",
+                               "updated":  "2026-12-24T19:25:36-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-24T13:48/"
+                                                                  "2026-12-25T02:25/"
                                                               ]
                                             },
-                               "lonlat":  "-121.57671999999999,50.223680000000002"
+                               "lonlat":  "-121.17807999999999,49.576920000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111678",
@@ -608,21 +608,6 @@
                                "lonlat":  "-120.30797,50.668289999999999"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-102454",
-                               "event_type":  "CONSTRUCTION",
-                               "severity":  "MINOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Utility work from Highway 1, 10km South of Boston Bar and 449m Southeast of China Bar Tunnel to 273m Northeast of China Bar Tunnel. Starting 8:00 AM PDT on Thursday September 17, 2026 until 7:00 PM PCT on Sunday January 31, 2027. From 8:00 AM to 6:00 PM PDT, every day. Single lane alternating traffic. Watch for traffic control. Last update: December 7th, 2026 at 8:33am PCT. Vegetation removal.",
-                               "updated":  "2026-12-07T08:33:44-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-09-17T15:00/2027-02-01T02:00"
-                                                              ]
-                                            },
-                               "lonlat":  "-121.4526,49.799959999999999"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-111939",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -728,19 +713,19 @@
                                "lonlat":  "-118.98435000000001,50.83972"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-110416",
+                               "id":  "drivebc.ca/RIDE-102454",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
                                "headline":  "CONSTRUCTION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Road maintenance at Highway 1, Myers Frtg Rd. Starting 8:30 AM PCT on Wednesday December 16, 2026. From 8:30 AM to 5:30 PM PCT, Wednesday. Expect minor delays. Last update: December 16th, 2026 at 4:51pm PCT.",
-                               "updated":  "2026-12-16T16:51:17-07:00",
+                               "description":  "Utility work from Highway 1, 10km South of Boston Bar and 449m Southeast of China Bar Tunnel to 273m Northeast of China Bar Tunnel. Starting 8:00 AM PDT on Thursday September 17, 2026 until 7:00 PM PCT on Sunday January 31, 2027. From 8:00 AM to 6:00 PM PDT, every day. Single lane alternating traffic. Watch for traffic control. Last update: December 7th, 2026 at 8:33am PCT. Vegetation removal.",
+                               "updated":  "2026-12-07T08:33:44-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-16T15:30/"
+                                                                  "2026-09-17T15:00/2027-02-01T02:00"
                                                               ]
                                             },
-                               "lonlat":  "-119.31984,50.826549999999997"
+                               "lonlat":  "-121.4526,49.799959999999999"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111941",
@@ -846,6 +831,21 @@
                                                               ]
                                             },
                                "lonlat":  "-119.51108000000001,49.8795"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-111967",
+                               "event_type":  "CONSTRUCTION",
+                               "severity":  "MINOR",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Highway 7 BOTH",
+                               "description":  "Utility work from Highway 7, In Kent and At Ruby-Lougheed Creek Forest Service Road to 245m Northeast of Garnet Creek Forest Service Road (Access to Ruby Creek Pit Road). Starting 9:00 AM PCT on Tuesday January 5, 2027 until 3:00 PM PCT on Saturday January 9, 2027. From 9:00 AM to 3:00 PM PCT, Monday to Saturday. Single lane alternating traffic. Watch for traffic control. Last update: December 22nd, 2026 at 3:23pm PCT.",
+                               "updated":  "2026-12-22T15:23:56-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2027-01-05T16:00/2027-01-09T22:00"
+                                                              ]
+                                            },
+                               "lonlat":  "-121.61995,49.345390000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-109701",
@@ -998,19 +998,19 @@
                                "lonlat":  "-118.40009000000001,50.05462"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-110616",
-                               "event_type":  "ROAD_CONDITION",
+                               "id":  "drivebc.ca/RIDE-110416",
+                               "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 3 BOTH",
-                               "description":  "Compact snow between East Lake Drive (15 miles east of Christina Lake) and Mannix Road (24 miles west of Castlegar). Last update: December 24th, 2026 at 6:00pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T18:00:52-07:00",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Road maintenance at Highway 1, Myers Frtg Rd. Starting 8:30 AM PCT on Wednesday December 16, 2026. From 8:30 AM to 5:30 PM PCT, Wednesday. Expect minor delays. Last update: December 16th, 2026 at 4:51pm PCT.",
+                               "updated":  "2026-12-16T16:51:17-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-13T11:52/"
+                                                                  "2026-12-16T15:30/"
                                                               ]
                                             },
-                               "lonlat":  "-118.11335,49.189410000000002"
+                               "lonlat":  "-119.31984,50.826549999999997"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112017",
@@ -1808,19 +1808,19 @@
                                "lonlat":  "-119.00003,49.057299999999998"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111967",
-                               "event_type":  "CONSTRUCTION",
+                               "id":  "drivebc.ca/RIDE-112160",
+                               "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Highway 7 BOTH",
-                               "description":  "Utility work from Highway 7, In Kent and At Ruby-Lougheed Creek Forest Service Road to 245m Northeast of Garnet Creek Forest Service Road (Access to Ruby Creek Pit Road). Starting 9:00 AM PCT on Tuesday January 5, 2027 until 3:00 PM PCT on Saturday January 9, 2027. From 9:00 AM to 3:00 PM PCT, Monday to Saturday. Single lane alternating traffic. Watch for traffic control. Last update: December 22nd, 2026 at 3:23pm PCT.",
-                               "updated":  "2026-12-22T15:23:56-07:00",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 12 BOTH",
+                               "description":  "Compact snow, Slippery sections and Snowing between the start of Highway 12 and Kirbys Flat Road (Lytton). Last update: December 24th, 2026 at 3:44pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T15:44:42-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2027-01-05T16:00/2027-01-09T22:00"
+                                                                  "2026-12-24T13:48/"
                                                               ]
                                             },
-                               "lonlat":  "-121.61995,49.345390000000002"
+                               "lonlat":  "-121.57671999999999,50.223680000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112210",
@@ -1926,6 +1926,21 @@
                                                               ]
                                             },
                                "lonlat":  "-122.73484000000001,49.138100000000001"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-112161",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 3 BOTH",
+                               "description":  "Compact snow between Junction Highway 33 (near Rock Creek) and Boundary Creek Road (1 mile east of Greenwood). Last update: December 24th, 2026 at 6:00pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T18:00:49-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-24T13:49/"
+                                                              ]
+                                            },
+                               "lonlat":  "-118.99981,49.057189999999999"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112130",
