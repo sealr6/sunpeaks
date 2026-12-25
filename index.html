@@ -321,7 +321,7 @@ nav .n{display:none}
 nav .s{display:none}
 @media(prefers-reduced-motion:no-preference){.flake{animation:fall 9s linear infinite}}
 @keyframes fall{from{transform:translateY(-20px)}to{transform:translateY(260px)}}
-.sncmp td.pass{opacity:.45;background:transparent}#snLive{margin-left:6px}#snLiveMsg{margin:4px 0 8px}.aurspot{margin:6px 0 10px;line-height:1.45}.aurspot span{color:var(--mute)}.aurt td small{display:block;font-weight:400;color:var(--mute)}.aurt td.a0 b{color:var(--mute)}.aurt td.a1 b{color:#b07a00}.aurt td.a2 b{color:#2b7a3d}.aurt td.a3 b,.aurt td.a4 b{color:#1f9d55}.aurt tr.past{opacity:.45}</style>
+.sncmp td.pass{opacity:.45;background:transparent}#snLive{margin-left:6px}#snLiveMsg{margin:4px 0 8px}.aurspot{margin:6px 0 10px;line-height:1.45}.aurspot span{color:var(--mute)}.aurt td small{display:block;font-weight:400;color:var(--mute)}.aurt td.a0 b{color:var(--mute)}.aurt td.a1 b{color:#b07a00}.aurt td.a2 b{color:#2b7a3d}.aurt td.a3 b,.aurt td.a4 b{color:#1f9d55}.aurt tr.past{opacity:.45}.aurbet{margin:6px 0 8px;line-height:1.45}.aurnow{border:1px solid #c9d6dc;border-radius:10px;padding:8px 10px;margin:0 0 10px;line-height:1.45}.aurnow.a2,.aurnow.a3{border-color:#1f9d55;background:#eaf7ef}.aurnow.a1{border-color:#d99a00;background:#fff7e3}.aurnow button{margin-left:4px}.aurh{margin:12px 0 4px;font-size:1rem}.aurg td{text-align:center;font-size:.85rem;white-space:nowrap}.aurg tr{cursor:pointer}.aurg tr.sel th{outline:2px solid #1b6f7a;outline-offset:-2px}.aurg td.a0{color:var(--mute)}.aurg td.a1{background:#fff3cf}.aurg td.a2{background:#d9f0df}.aurg td.a3,.aurg td.a4{background:#b9e6c6;font-weight:700}.aurg .past{opacity:.4}.aurstrip{display:flex;gap:4px;overflow-x:auto;padding-bottom:4px}.aurstrip div{flex:0 0 auto;min-width:62px;border-radius:8px;padding:5px 4px;text-align:center;background:#eef2f4;font-size:.8rem;line-height:1.25}.aurstrip b{display:block}.aurstrip small{color:var(--mute)}.aurstrip .a1{background:#fff3cf}.aurstrip .a2{background:#d9f0df}.aurstrip .a3,.aurstrip .a4{background:#b9e6c6}.aurtips summary{cursor:pointer;font-weight:600;margin:10px 0 4px}</style>
 </head>
 <body>
 <a id="alertBar" class="alertbar" href="#weather" hidden></a>
@@ -1383,57 +1383,98 @@ $('snowtime').addEventListener('click', e => { const b = e.target.closest('[data
 $('snDep').addEventListener('change', e => { snDep[snDay] = +e.target.value; drawSnow(); drawPlan(); });
 $('snLive').addEventListener('click', () => getFix(false));
 
-/* ---- Northern lights: NOAA SWPC Kp forecast + GEM cloud cover at each viewing spot ---- */
+/* ---- Northern lights: NOAA SWPC Kp forecast + live readings, GEM cloud cover at each viewing spot ---- */
 const AUR_SPOTS = [
-  {k:'stay', n:'Woodhaven / Sun Peaks village', lat:50.884, lon:-119.886, dark:-1, drive:'At our stay', note:'Village lights and the mountains hide most of the low northern sky, so only a strong display shows from here. Fine for a quick look from the balcony.'},
-  {k:'sprd', n:'Sun Peaks Road pull-offs (Whitecroft area)', lat:50.83, lon:-119.98, dark:0, drive:'About 15 min from our stay', note:'Dark, but hills and trees limit the view. Pull fully off the road, keep hazards on, and watch for ice and trucks.'},
-  {k:'heff', n:'Heffley Lake', lat:50.83, lon:-120.05, dark:1, drive:'About 25 min from our stay (Sun Peaks Rd, then Heffley-Louis Creek Rd)', note:'Open lake with a wide view north and almost no lights. Stay on the shore: don\'t walk out on the ice.'},
-  {k:'paul', n:'Paul Lake Provincial Park', lat:50.745, lon:-120.12, dark:1, drive:'About 45 min from our stay, 25 min from Kamloops', note:'Dark lake basin. Paul Lake Rd is plowed but can be icy; the park itself may not be plowed, so view from a safe pull-out.'},
-  {k:'klake', n:'Kamloops Lake viewpoint (Hwy 1 west of Kamloops)', lat:50.73, lon:-120.73, dark:0, drive:'About 25 min west of Kamloops, 1 h 15 from our stay', note:'Big open view across the lake. Some highway lights. Use signed pull-outs only.'},
-  {k:'kenna', n:'Kenna Cartwright Park, Kamloops', lat:50.69, lon:-120.41, dark:-1, drive:'In Kamloops, about 55 min from our stay', note:'Easy to reach and above the city, but with city glow. Parking may be gated after dark.'}
+  {k:'stay', n:'Woodhaven / Sun Peaks village', s:'Village', lat:50.884, lon:-119.886, dark:-1, drive:'At our stay', note:'Village lights and the mountains hide most of the low northern sky, so only a strong display shows from here. Fine for a quick look from the balcony.'},
+  {k:'sprd', n:'Sun Peaks Road pull-offs (Whitecroft area)', s:'Sun Peaks Rd', lat:50.83, lon:-119.98, dark:0, drive:'About 15 min from our stay', note:'Dark, but hills and trees limit the view. Pull fully off the road, keep hazards on, and watch for ice and trucks.'},
+  {k:'heff', n:'Heffley Lake', s:'Heffley Lake', lat:50.83, lon:-120.05, dark:1, drive:'About 25 min from our stay (Sun Peaks Rd, then Heffley-Louis Creek Rd)', note:'Open lake with a wide view north and almost no lights. Stay on the shore: don\'t walk out on the ice.'},
+  {k:'paul', n:'Paul Lake Provincial Park', s:'Paul Lake', lat:50.745, lon:-120.12, dark:1, drive:'About 45 min from our stay, 25 min from Kamloops', note:'Dark lake basin. Paul Lake Rd is plowed but can be icy; the park itself may not be plowed, so view from a safe pull-out.'},
+  {k:'klake', n:'Kamloops Lake viewpoint (Hwy 1 west of Kamloops)', s:'Kamloops Lake', lat:50.73, lon:-120.73, dark:0, drive:'About 25 min west of Kamloops, 1 h 15 from our stay', note:'Big open view across the lake. Some highway lights. Use signed pull-outs only.'},
+  {k:'kenna', n:'Kenna Cartwright Park, Kamloops', s:'Kenna Cartwright', lat:50.69, lon:-120.41, dark:-1, drive:'In Kamloops, about 55 min from our stay', note:'Easy to reach and above the city, but with city glow. Parking may be gated after dark.'}
 ];
 const AUR_NIGHTS = ['2026-12-24', '2026-12-25', '2026-12-26', '2026-12-27'];
 const AUR_LBL = ['Very unlikely', 'Small chance', 'Possible', 'Good', 'Very good'];
+const AUR_SHORT = ['Unlikely', 'Small', 'Possible', 'Good', 'Very good'];
 const moonIllum = ms => { const P = 29.530588853, age = (((ms - Date.UTC(2000, 0, 6, 18, 14)) / 864e5) % P + P) % P; return (1 - Math.cos(2 * Math.PI * age / P)) / 2; };
 let aur = (() => { try { return JSON.parse(localStorage.getItem('spAur') || 'null'); } catch (e) { return null; } })();
 let aSpot = (() => { try { return localStorage.getItem('spAurSpot') || ''; } catch (e) { return ''; } })();
-/* rate one spot for one night: best hour from 7 PM to 3 AM */
-const aurNight = (si, night) => {
-  if (!aur) return null;
-  const w = aur.wx[si], off = w.utc_offset_seconds || 0, S = AUR_SPOTS[si], kp = aur.kp; let best = null, kpMax = 0, any = false;
-  w.hourly.time.forEach((t, i) => {
-    const h = +t.slice(11, 13), d = t.slice(0, 10), next = new Date(Date.parse(night + 'T12:00Z') + 864e5).toISOString().slice(0, 10);
-    if (!((d === night && h >= 19) || (d === next && h <= 2))) return;
-    const utc = Date.parse(t + ':00Z') - off * 1000, e = kp.find(x => { const a = Date.parse(x.time_tag + 'Z'); return utc >= a && utc < a + 108e5; });
-    if (!e) return; any = true;
-    const k = +e.kp, cl = w.hourly.cloud_cover[i]; kpMax = Math.max(kpMax, k);
-    const kl = k >= 6 ? 4 : k >= 5 ? 3 : k >= 4 ? 2 : k >= 3.33 ? 1 : 0;
-    const sky = cl <= 25 ? 0 : cl <= 55 ? -1 : cl <= 80 ? -2 : -9, moon = moonIllum(utc) > 0.6 ? -1 : 0;
-    const sc = kl ? Math.max(0, Math.min(4, kl + sky + S.dark + moon)) : 0;
-    const why = !kl ? 'quiet aurora activity' : sky <= -9 ? 'cloudy' : (sc === 0 ? 'too faint here (lights, moonlight or cloud)' : '');
-    if (!best || sc > best.sc || (sc === best.sc && cl < best.cl)) best = {sc, h: t, cl, k, why};
-  });
-  return any ? {...best, kpMax, moon: moonIllum(Date.parse(night + 'T06:00Z') + 864e5 / 4)} : null;
+let aurNow = null, aurNowBusy = false;
+const nextDay = d => new Date(Date.parse(d + 'T12:00Z') + 864e5).toISOString().slice(0, 10);
+/* chance from activity (Kp), cloud, spot darkness and moonlight: 0..4 */
+const aurScore = (k, cl, dark, moon) => {
+  const kl = k >= 6 ? 4 : k >= 5 ? 3 : k >= 4 ? 2 : k >= 3.33 ? 1 : 0;
+  if (!kl) return {sc: 0, why: 'quiet aurora activity'};
+  const sky = cl <= 25 ? 0 : cl <= 55 ? -1 : cl <= 80 ? -2 : -9, sc = Math.max(0, Math.min(4, kl + sky + dark + (moon > 0.6 ? -1 : 0)));
+  return {sc, why: sky <= -9 ? 'cloudy' : sc ? '' : 'too faint here (lights, moonlight or cloud)'};
 };
+/* one spot, one night: every hour 7 PM to 2 AM, plus the best hour */
+const aurNight = (si, night) => {
+  if (!aur || !aur.wx[si]) return null;
+  const w = aur.wx[si], off = w.utc_offset_seconds || 0, S = AUR_SPOTS[si], nx = nextDay(night), hrs = [];
+  w.hourly.time.forEach((t, i) => {
+    const h = +t.slice(11, 13), d = t.slice(0, 10);
+    if (!((d === night && h >= 19) || (d === nx && h <= 2))) return;
+    const utc = Date.parse(t + ':00Z') - off * 1000, e = aur.kp.find(x => { const a = Date.parse(x.time_tag + 'Z'); return utc >= a && utc < a + 108e5; });
+    if (!e) return;
+    const k = +e.kp, cl = w.hourly.cloud_cover[i], r = aurScore(k, cl, S.dark, moonIllum(utc));
+    hrs.push({h, t, k, cl, ...r});
+  });
+  if (!hrs.length) return null;
+  const best = hrs.reduce((b, x) => (x.sc > b.sc || (x.sc === b.sc && x.cl < b.cl)) ? x : b, hrs[0]);
+  return {...best, hrs, kpMax: Math.max(...hrs.map(x => x.k)), moon: moonIllum(Date.parse(nx + 'T07:00Z'))};
+};
+const hr12 = h => `${h % 12 || 12}${h < 12 ? 'a' : 'p'}`;
 const drawAur = () => {
   const sel = $('aSpot'); if (!sel) return;
   if (!aur) { $('aurSum').textContent = 'Needs signal once'; return; }
-  const today = ymd(new Date()), nights = AUR_NIGHTS.filter(n => n >= today), first = nights[0] || AUR_NIGHTS[3];
-  const tonight = AUR_SPOTS.map((s, i) => ({i, r: aurNight(i, first)}));
-  if (!aSpot || !AUR_SPOTS.some(s => s.k === aSpot)) { const b = tonight.slice().sort((a, b) => ((b.r && b.r.sc) || 0) - ((a.r && a.r.sc) || 0))[0]; aSpot = AUR_SPOTS[b.i].k; }
-  sel.innerHTML = AUR_SPOTS.map((s, i) => { const r = tonight[i].r; return `<option value="${s.k}"${s.k === aSpot ? ' selected' : ''}>${esc(s.n)}${r ? ` · ${first === today ? 'tonight' : dayLbl(first)}: ${AUR_LBL[r.sc]}` : ''}</option>`; }).join('');
+  const today = ymd(new Date()), nights = AUR_NIGHTS.filter(n => n >= today), first = nights[0] || AUR_NIGHTS[3], tn = first === today ? 'tonight' : dayLbl(first) + ' night';
+  const M = AUR_SPOTS.map((s, i) => AUR_NIGHTS.map(n => aurNight(i, n)));
+  const fi = AUR_NIGHTS.indexOf(first);
+  if (!aSpot || !AUR_SPOTS.some(s => s.k === aSpot)) { let b = 0; M.forEach((r, i) => { if (((r[fi] && r[fi].sc) || 0) > ((M[b][fi] && M[b][fi].sc) || 0)) b = i; }); aSpot = AUR_SPOTS[b].k; }
+  sel.innerHTML = AUR_SPOTS.map((s, i) => { const r = M[i][fi]; return `<option value="${s.k}"${s.k === aSpot ? ' selected' : ''}>${esc(s.n)}${r ? ` · ${tn}: ${AUR_LBL[r.sc]}` : ''}</option>`; }).join('');
   const si = AUR_SPOTS.findIndex(s => s.k === aSpot), S = AUR_SPOTS[si];
-  const top = tonight.reduce((m, x) => Math.max(m, (x.r && x.r.sc) || 0), 0);
-  $('aurSum').textContent = `${first === today ? 'Tonight' : dayLbl(first)}: ${AUR_LBL[top]} at the best spot`;
+  /* best bet across the rest of the trip */
+  let bb = null; AUR_SPOTS.forEach((s, i) => AUR_NIGHTS.forEach((n, j) => { const r = M[i][j]; if (n >= today && r && r.sc && (!bb || r.sc > bb.r.sc)) bb = {i, n, r}; }));
+  const top = Math.max(0, ...M.map(r => (r[fi] && r[fi].sc) || 0));
+  $('aurSum').textContent = `${tn[0].toUpperCase() + tn.slice(1)}: ${AUR_LBL[top]} at the best spot`;
+  const bet = bb ? `<b>Best bet:</b> ${esc(AUR_SPOTS[bb.i].n)}, ${bb.n === today ? 'tonight' : dayLbl(bb.n) + ' night'} around ${clock(bb.r.h * 60)}: ${AUR_LBL[bb.r.sc].toLowerCase()} (Kp ${bb.r.k.toFixed(1)}, ${bb.r.cl}% cloud).` : '<b>Best bet:</b> none this trip so far. Aurora activity is forecast to stay quiet; check again each evening, forecasts change quickly.';
+  /* right now */
+  const nowBox = aurNow ? (() => {
+    const hz = aurNow.hz, lvl = hz >= 30 ? 3 : hz >= 15 ? 2 : hz >= 8 ? 1 : 0, kNow = aurNow.kp;
+    const nowH = new Date().getHours(), dark = nowH >= 18 || nowH < 6;
+    const w = aur.wx[si], idx = w.hourly.time.indexOf(`${today}T${String(nowH).padStart(2, '0')}:00`), cl = idx >= 0 ? w.hourly.cloud_cover[idx] : null;
+    const msg = !dark ? 'It\'s daylight, so nothing to see yet.' : lvl === 0 ? 'Quiet. Not worth heading out.' : cl != null && cl > 80 ? `Some activity, but ${esc(S.s)} is clouded over (${cl}%).` : lvl >= 2 ? `<b>Active: worth a look now</b> from a dark spot facing north${cl != null ? ` (${esc(S.s)}: ${cl}% cloud)` : ''}.` : `A little activity: a faint glow is possible on the northern horizon from a dark spot${cl != null ? ` (${esc(S.s)}: ${cl}% cloud)` : ''}.`;
+    return `<div class="aurnow a${lvl}"><b>Right now</b> (NOAA, ${clock(aurNow.at.getHours() * 60 + aurNow.at.getMinutes())}): Kp ${kNow.toFixed(1)}, aurora chance to the north ${hz}%. ${msg} <button type="button" id="aNowBtn">Check again</button></div>`;
+  })() : `<div class="aurnow"><b>Right now:</b> <button type="button" id="aNowBtn">${aurNowBusy ? 'Checking…' : 'Check NOAA\'s live aurora reading'}</button> <small>(about 1 MB, needs signal)</small></div>`;
+  /* compare all spots */
+  const grid = `<div class="sncmp"><table class="aurg"><thead><tr><th>Spot</th>${AUR_NIGHTS.map(n => `<th class="${n < today ? 'past' : ''}">${dayLbl(n)}</th>`).join('')}</tr></thead><tbody>${AUR_SPOTS.map((s, i) => `<tr data-aspot="${s.k}" class="${s.k === aSpot ? 'sel' : ''}"><th>${esc(s.s)}</th>${AUR_NIGHTS.map((n, j) => { const r = M[i][j]; return `<td class="a${r ? r.sc : 'x'}${n < today ? ' past' : ''}" title="${r ? `${AUR_LBL[r.sc]}${r.sc ? ' around ' + clock(r.h * 60) : ''}, Kp ${r.kpMax.toFixed(1)}` : 'No forecast yet'}">${r ? AUR_SHORT[r.sc] : '–'}</td>`; }).join('')}</tr>`).join('')}</tbody></table></div><p class="note">Tap a spot to see its details below.</p>`;
+  /* selected spot: nights + hour by hour */
   const rows = AUR_NIGHTS.map(n => { const r = aurNight(si, n), past = n < today;
-    if (!r) return `<tr class="${past ? 'past' : ''}"><th>${dayLbl(n)} night</th><td colspan="4">${past ? 'Past' : 'No NOAA forecast this far ahead yet'}</td></tr>`;
-    return `<tr class="${past ? 'past' : ''}"><th>${dayLbl(n)} night</th><td class="a${r.sc}"><b>${AUR_LBL[r.sc]}</b>${r.why ? `<small>${r.why}</small>` : ''}</td><td>${r.sc ? clock(+r.h.slice(11, 13) * 60) : '–'}</td><td>Kp ${r.kpMax.toFixed(1)}</td><td>${r.cl}% cloud</td></tr>`; }).join('');
-  $('aurOut').innerHTML = `<div class="aurspot"><b>${esc(S.n)}</b> · ${esc(S.drive)} · <a href="https://www.google.com/maps/search/?api=1&query=${S.lat},${S.lon}">Map</a><br><span>${esc(S.note)}</span></div>
-    <div class="sncmp"><table class="aurt"><thead><tr><th>Night</th><th>Chance</th><th>Best time</th><th>Activity</th><th>Sky then</th></tr></thead><tbody>${rows}</tbody></table></div>
-    <ul class="snsum"><li>Face <b>north</b>. Around here it usually shows as a low grey-green glow on the northern horizon, clearer in a phone photo (Night mode, phone propped still, 3–10 s) than to the eye.</li>
-    <li>Kp is NOAA's 0–9 activity scale. At Sun Peaks' latitude you need about <b>Kp 4+</b> for a glow and <b>Kp 5–6</b> for a proper show. ${moonIllum(Date.now()) > 0.6 ? 'The moon is near full this week, which washes out faint aurora.' : ''}</li>
-    <li>Forecasts this far out are rough: activity can jump within an hour. If it says Possible or better, check again just before heading out. Dress for −5 to −10 °C and keep the car warm.</li></ul>
-    <p class="note">NOAA Space Weather Prediction Center Kp forecast, plus cloud cover from Canada's GEM model via Open-Meteo, updated ${ago(aur.t)}.</p>`;
+    if (!r) return `<tr class="${past ? 'past' : ''}"><th>${dayLbl(n)}</th><td colspan="4">${past ? 'Past' : 'No NOAA forecast this far ahead yet'}</td></tr>`;
+    return `<tr class="${past ? 'past' : ''}"><th>${dayLbl(n)}</th><td class="a${r.sc}"><b>${AUR_LBL[r.sc]}</b>${r.why ? `<small>${r.why}</small>` : ''}</td><td>${r.sc ? clock(r.h * 60) : '–'}</td><td>Kp ${r.kpMax.toFixed(1)}</td><td>${Math.round(r.moon * 100)}%</td></tr>`; }).join('');
+  const tr = aurNight(si, first), strip = tr ? `<h4 class="aurh">${tn[0].toUpperCase() + tn.slice(1)} at ${esc(S.s)}, hour by hour</h4><div class="aurstrip">${tr.hrs.map(x => `<div class="a${x.sc}" title="${clock(x.h * 60)}: ${AUR_LBL[x.sc]}, Kp ${x.k.toFixed(1)}, ${x.cl}% cloud"><b>${hr12(x.h)}</b><span>${AUR_SHORT[x.sc]}</span><small>Kp ${x.k.toFixed(1)}<br>${x.cl}% ☁</small></div>`).join('')}</div>` : '';
+  $('aurOut').innerHTML = `<p class="aurbet">${bet}</p>${nowBox}
+    <h4 class="aurh">All spots, each night</h4>${grid}
+    <div class="aurspot"><b>${esc(S.n)}</b> · ${esc(S.drive)} · <a href="https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=${S.lat},${S.lon}">Directions</a><br><span>${esc(S.note)}</span></div>
+    <div class="sncmp"><table class="aurt"><thead><tr><th>Night</th><th>Chance</th><th>Best time</th><th>Activity</th><th>Moon</th></tr></thead><tbody>${rows}</tbody></table></div>
+    ${strip}
+    <details class="aurtips"><summary>How to see it</summary><ul class="snsum"><li>Face <b>north</b>. Here it usually shows as a low grey-green glow on the northern horizon, clearer in a phone photo (Night mode, phone propped still, 3–10 s) than to the eye.</li>
+    <li>Kp is NOAA's 0–9 activity scale. At this latitude you need about <b>Kp 4+</b> for a glow and <b>Kp 5–6</b> for a proper show.</li>
+    <li>Moonlight washes out faint aurora: the Moon column shows how full it is (around 100% this week). Give your eyes 15 minutes away from screens and headlights.</li>
+    <li>Activity can jump within an hour. If anything says Possible or better, tap <b>Right now</b> before you head out. Dress for −5 to −10 °C and keep the car warm.</li></ul></details>
+    <p class="note">NOAA Space Weather Prediction Center (Kp forecast and live OVATION aurora reading), plus cloud cover from Canada's GEM model via Open-Meteo, updated ${ago(aur.t)}.</p>`;
+  const nb = $('aNowBtn'); if (nb) nb.onclick = checkAurNow;
+};
+/* live reading: NOAA 1-minute Kp, plus the OVATION 30-minute aurora forecast just north of us (that's what you'd see on the horizon) */
+const checkAurNow = async () => {
+  if (aurNowBusy) return; aurNowBusy = true; drawAur();
+  try {
+    const [k1, ov] = await Promise.all([getJSON('https://services.swpc.noaa.gov/json/planetary_k_index_1m.json'), getJSON('https://services.swpc.noaa.gov/json/ovation_aurora_latest.json')]);
+    const last = k1[k1.length - 1], lon = 360 - 120;
+    let hz = 0; (ov.coordinates || []).forEach(([x, y, v]) => { if (x >= lon - 4 && x <= lon + 4 && y >= 51 && y <= 58 && v > hz) hz = v; });
+    aurNow = {kp: +last.estimated_kp || +last.kp_index || 0, hz, at: new Date()};
+  } catch (e) { aurNow = null; const nb = $('aNowBtn'); aurNowBusy = false; drawAur(); const b = $('aNowBtn'); if (b) b.textContent = 'Couldn\'t reach NOAA (needs signal). Try again'; return; }
+  aurNowBusy = false; drawAur();
 };
 const loadAur = async () => {
   try {
@@ -1445,6 +1486,7 @@ const loadAur = async () => {
   drawAur();
 };
 $('aSpot').addEventListener('change', e => { aSpot = e.target.value; try { localStorage.setItem('spAurSpot', aSpot); } catch (er) {} drawAur(); });
+$('aurOut').addEventListener('click', e => { const r = e.target.closest('tr[data-aspot]'); if (r) { aSpot = r.dataset.aspot; try { localStorage.setItem('spAurSpot', aSpot); } catch (er) {} drawAur(); } });
 drawAur(); setTimeout(loadAur, 1500); setInterval(loadAur, 1800000);
 
 /* ---- Environment Canada city forecasts (Roads tab), checked against the hourly chart ---- */
