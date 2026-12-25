@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-24 17:40 -07:00",
-    "fetched_at_utc":  "2026-12-25T00:40:07Z",
+    "fetched_at_local":  "2026-12-24 17:50 -07:00",
+    "fetched_at_utc":  "2026-12-25T00:50:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -2210,34 +2210,10 @@
                       {
                           "name":  "snowfall warning",
                           "type":  "warning",
-                          "region":  "Coquihalla Highway - Hope to Merritt",
-                          "status":  "continued",
-                          "expires":  "2026-12-25T05:34:31.384Z",
-                          "text":  "What:\n- Moderate to heavy snowfall affecting holiday travel\n\nWhen:\nNow to early this evening.\n\nWhere:\n- Coquihalla - from Hope to Merritt: Total snowfall accumulations of 20 - 30 cm \n- Highway 3 - from Hope to Princeton via Allison Pass: Total snowfall accumulations of 10 - 15 cm \n- Manning - Skagit Valley: Total snowfall accumulations of 10 cm \n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures is bringing snow to the higher elevation interior highways today. Snow will ease early this evening. \n\nAdditionally, the Coquihalla could see another 5-10 cm on Christmas day.\n\nTravel will likely be challenging.\n\nWeather in the mountains can change suddenly resulting in hazardous driving conditions.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel. The site https://shiftintowinter.ca/ reminds drivers to know before you go. Adjust to winter driving behaviour and use winter tires and chains.\n\nRoad conditions are available at https://www.drivebc.ca/.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
-                      },
-                      {
-                          "name":  "snowfall warning",
-                          "type":  "warning",
-                          "region":  "Highway 3 - Hope to Princeton via Allison Pass",
-                          "status":  "continued",
-                          "expires":  "2026-12-25T05:34:31.384Z",
-                          "text":  "What:\n- Moderate to heavy snowfall affecting holiday travel\n\nWhen:\nNow to early this evening.\n\nWhere:\n- Coquihalla - from Hope to Merritt: Total snowfall accumulations of 20 - 30 cm \n- Highway 3 - from Hope to Princeton via Allison Pass: Total snowfall accumulations of 10 - 15 cm \n- Manning - Skagit Valley: Total snowfall accumulations of 10 cm \n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures is bringing snow to the higher elevation interior highways today. Snow will ease early this evening. \n\nAdditionally, the Coquihalla could see another 5-10 cm on Christmas day.\n\nTravel will likely be challenging.\n\nWeather in the mountains can change suddenly resulting in hazardous driving conditions.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel. The site https://shiftintowinter.ca/ reminds drivers to know before you go. Adjust to winter driving behaviour and use winter tires and chains.\n\nRoad conditions are available at https://www.drivebc.ca/.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
-                      },
-                      {
-                          "name":  "snowfall warning",
-                          "type":  "warning",
                           "region":  "Highway 3 - Paulson Summit to Kootenay Pass",
                           "status":  "continued",
                           "expires":  "2026-12-25T04:08:14.053Z",
                           "text":  "Snowfall, with total amounts of 15 to 25 cm continues.\n\nWhere: \n- Highway 3 from Paulson Summit to Kootenay Pass.\n- Highway 1 from Eagle Pass to Rogers Pass.\n\nWhen: Now through tonight.\n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures is bringing snow to Highway 1 and Highway 3 today through tonight. Total snowfall accumulation of 15 to 25 cm is expected.\n\nTravel will likely be challenging.\n\nWeather in the mountains can change suddenly resulting in hazardous driving conditions.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel. The site https://shiftintowinter.ca/ reminds drivers to know before you go. Adjust to winter driving behaviour and use winter tires and chains.\n\nRoad conditions are available at https://www.drivebc.ca/.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
-                      },
-                      {
-                          "name":  "snowfall warning",
-                          "type":  "warning",
-                          "region":  "Manning - Skagit Valley",
-                          "status":  "continued",
-                          "expires":  "2026-12-25T05:34:31.384Z",
-                          "text":  "What:\n- Moderate to heavy snowfall affecting holiday travel\n\nWhen:\nNow to early this evening.\n\nWhere:\n- Coquihalla - from Hope to Merritt: Total snowfall accumulations of 20 - 30 cm \n- Highway 3 - from Hope to Princeton via Allison Pass: Total snowfall accumulations of 10 - 15 cm \n- Manning - Skagit Valley: Total snowfall accumulations of 10 cm \n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures is bringing snow to the higher elevation interior highways today. Snow will ease early this evening. \n\nAdditionally, the Coquihalla could see another 5-10 cm on Christmas day.\n\nTravel will likely be challenging.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
                       },
                       {
                           "name":  "snowfall warning",
@@ -2262,22 +2238,6 @@
                           "status":  "continued",
                           "expires":  "2026-12-25T07:32:57.429Z",
                           "text":  "Snowfall, with total amounts of 10 to 20 cm is expected.\n\nWhen:\nNow through this evening.\n\nWhere:\n- North Columbia\n- West Columbia\n- East Columbia\n- Yoho Park - Kootenay Park\n- Arrow Lakes - Slocan Lake\n- West Kootenay\n- Kootenay Lake\n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures will bring snow to the Monashee and Selkirk mountains today. Snowfall accumulation will range from 10 to 20 cm, with some communities at higher elevation possibly seeing higher amounts. Snowfall intensity should decrease by the evening as the snow tapers to scattered flurries.\n\nTravel will likely be challenging. Visibility will likely be reduced at times.\n\nPrepare for quickly changing and deteriorating travel conditions. Allow extra time for travel.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
-                      },
-                      {
-                          "name":  "special weather statement",
-                          "type":  "statement",
-                          "region":  "Coquihalla Highway - Merritt to Kamloops",
-                          "status":  "continued",
-                          "expires":  "2026-12-25T06:01:43.906Z",
-                          "text":  "Winter weather conditions on the highways for holiday travel.\n\nWhat:\nSnowfall for the high elevation highway passes leading to potentially difficult driving conditions.\n\nWhen:\nNow till this afternoon.\n\nWhere:\n- Coquihalla Highway - Merritt to Kamloops\n- Okanagan Connector - Merritt to Kelowna\n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures is bringing snow to the interior high elevation highways which will last through this afternoon. Total snow accumulations of 10 to 15 cm can be expected. Additionally, there exists a risk of freezing rain early this morning.\n\nDrivers are urged to prepare for winter weather conditions along the highways. Road conditions and visibility may deteriorate rapidly. Road closures are possible. Check the weather forecast and road conditions in advance of travel.\n\nWeather in the mountains can change suddenly resulting in hazardous driving conditions.\n\nRoad conditions are available at https://www.drivebc.ca/.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
-                      },
-                      {
-                          "name":  "special weather statement",
-                          "type":  "statement",
-                          "region":  "Okanagan Connector - Merritt to Kelowna",
-                          "status":  "continued",
-                          "expires":  "2026-12-25T06:01:43.906Z",
-                          "text":  "Winter weather conditions on the highways for holiday travel.\n\nWhat:\nSnowfall for the high elevation highway passes leading to potentially difficult driving conditions.\n\nWhen:\nNow till this afternoon.\n\nWhere:\n- Coquihalla Highway - Merritt to Kamloops\n- Okanagan Connector - Merritt to Kelowna\n\nAdditional information:\nA Pacific frontal system combined with cooler temperatures is bringing snow to the interior high elevation highways which will last through this afternoon. Total snow accumulations of 10 to 15 cm can be expected. Additionally, there exists a risk of freezing rain early this morning.\n\nDrivers are urged to prepare for winter weather conditions along the highways. Road conditions and visibility may deteriorate rapidly. Road closures are possible. Check the weather forecast and road conditions in advance of travel.\n\nWeather in the mountains can change suddenly resulting in hazardous driving conditions.\n\nRoad conditions are available at https://www.drivebc.ca/.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
                       },
                       {
                           "name":  "special weather statement",
