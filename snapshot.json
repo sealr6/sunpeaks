@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-25 04:40 -07:00",
-    "fetched_at_utc":  "2026-12-25T11:40:07Z",
+    "fetched_at_local":  "2026-12-25 04:50 -07:00",
+    "fetched_at_utc":  "2026-12-25T11:50:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -216,6 +216,21 @@
                                                               ]
                                             },
                                "lonlat":  "-118.99981,49.057189999999999"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-110948",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 97C BOTH",
+                               "description":  "Slippery sections between Pennask Summit and Loon Lake Road (Pennask Summit). Last update: December 24th, 2026 at 9:01pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T21:01:18-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-15T12:04/"
+                                                              ]
+                                            },
+                               "lonlat":  "-120.02808,49.910020000000003"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111995",
@@ -458,19 +473,19 @@
                                "lonlat":  "-122.22484,50.736229999999999"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111347",
-                               "event_type":  "CONSTRUCTION",
+                               "id":  "drivebc.ca/RIDE-111957",
+                               "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Highway 1 S",
-                               "description":  "Road maintenance from Highway 1, In Revelstoke and Victoria Rd to In Revelstoke and At Alpine Lane W. Starting 8:00 AM PCT on Wednesday January 13, 2027 until 5:00 PM PCT on Thursday January 14, 2027. From 8:00 AM to 5:00 PM PCT, Wednesday and Thursday. Right lane closed. Last update: December 17th, 2026 at 2:10pm PCT.",
-                               "updated":  "2026-12-17T14:10:31-07:00",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Compact snow and Slushy with slippery sections between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 25th, 2026 at 4:45am PCT. Next update: December 25th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-25T04:45:56-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2027-01-13T15:00/2027-01-15T00:00"
+                                                                  "2026-12-22T17:58/"
                                                               ]
                                             },
-                               "lonlat":  "-118.21581999999999,51.009439999999998"
+                               "lonlat":  "-118.47317,50.927680000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112093",
@@ -728,21 +743,6 @@
                                "lonlat":  "-118.22393,49.000250000000001"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111778",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Compact snow and Slippery sections between Perry River Bridge (25 miles east of Sicamous) and Three Valley Avalanche Gate (18 miles west of Revelstoke). Last update: December 24th, 2026 at 9:44pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T21:44:40-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-21T09:54/"
-                                                              ]
-                                            },
-                               "lonlat":  "-118.69207,50.996569999999998"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-101663",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -786,21 +786,6 @@
                                                               ]
                                             },
                                "lonlat":  "-119.51108000000001,49.8795"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-111957",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Compact snow and Slippery sections between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 24th, 2026 at 9:44pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T21:44:41-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-22T17:58/"
-                                                              ]
-                                            },
-                               "lonlat":  "-118.47317,50.927680000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-109701",
@@ -1011,6 +996,21 @@
                                                               ]
                                             },
                                "lonlat":  "-120.6345,49.750610000000002"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-111460",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 6 NS BOTH",
+                               "description":  "Slippery sections and Compact snow between 7th Avenue (near New Denver) and Gravel Pit Road (2 miles south of Slocan). Last update: December 24th, 2026 at 8:57pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T20:57:15-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-18T13:42/"
+                                                              ]
+                                            },
+                               "lonlat":  "-117.37214,49.99147"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111714",
@@ -1238,19 +1238,19 @@
                                "lonlat":  "-122.26814,50.765349999999998"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-110948",
+                               "id":  "drivebc.ca/RIDE-111778",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 97C BOTH",
-                               "description":  "Slippery sections between Pennask Summit and Loon Lake Road (Pennask Summit). Last update: December 24th, 2026 at 9:01pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T21:01:18-07:00",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Compact snow and Slushy with slippery sections between Perry River Bridge (25 miles east of Sicamous) and Three Valley Avalanche Gate (18 miles west of Revelstoke). Last update: December 25th, 2026 at 4:45am PCT. Next update: December 25th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-25T04:45:55-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-15T12:04/"
+                                                                  "2026-12-21T09:54/"
                                                               ]
                                             },
-                               "lonlat":  "-120.02808,49.910020000000003"
+                               "lonlat":  "-118.69207,50.996569999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112028",
@@ -1658,19 +1658,19 @@
                                "lonlat":  "-122.98184000000001,50.103470000000002"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111460",
-                               "event_type":  "ROAD_CONDITION",
+                               "id":  "drivebc.ca/RIDE-111347",
+                               "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 6 NS BOTH",
-                               "description":  "Slippery sections and Compact snow between 7th Avenue (near New Denver) and Gravel Pit Road (2 miles south of Slocan). Last update: December 24th, 2026 at 8:57pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T20:57:15-07:00",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Highway 1 S",
+                               "description":  "Road maintenance from Highway 1, In Revelstoke and Victoria Rd to In Revelstoke and At Alpine Lane W. Starting 8:00 AM PCT on Wednesday January 13, 2027 until 5:00 PM PCT on Thursday January 14, 2027. From 8:00 AM to 5:00 PM PCT, Wednesday and Thursday. Right lane closed. Last update: December 17th, 2026 at 2:10pm PCT.",
+                               "updated":  "2026-12-17T14:10:31-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-18T13:42/"
+                                                                  "2027-01-13T15:00/2027-01-15T00:00"
                                                               ]
                                             },
-                               "lonlat":  "-117.37214,49.99147"
+                               "lonlat":  "-118.21581999999999,51.009439999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112056",
