@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-25 04:50 -07:00",
-    "fetched_at_utc":  "2026-12-25T11:50:07Z",
+    "fetched_at_local":  "2026-12-25 05:00 -07:00",
+    "fetched_at_utc":  "2026-12-25T12:00:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -36,21 +36,6 @@
                                                               ]
                                             },
                                "lonlat":  "-118.87271,50.251739999999998"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-112123",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Slushy with slippery sections and Winter driving conditions between Highway 7 (1 mile east of Hope) and Regent Street (near Yale). Last update: December 24th, 2026 at 2:42am PCT. Next update: December 25th, 2026 at 2:41am PCT.",
-                               "updated":  "2026-12-24T02:42:00-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-24T09:42/"
-                                                              ]
-                                            },
-                               "lonlat":  "-121.45715,49.396160000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111770",
@@ -113,19 +98,19 @@
                                "lonlat":  "-118.43512,49.034509999999997"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-102782",
-                               "event_type":  "INCIDENT",
+                               "id":  "drivebc.ca/RIDE-112123",
+                               "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
-                               "headline":  "INCIDENT",
-                               "roads":  "Other Roads BOTH",
-                               "description":  "Debris on road from Pavilion Road, At Pavilion Road and Pear Lake Road to Pavilion-Clinton Road, At Mowich Road and Pavilion-Clinton Road. Closed to all traffic except emergency vehicles. Last update: November 27th, 2026 at 12:29pm PCT. Next update: January 5th, 2027 at 12:00pm PCT.",
-                               "updated":  "2026-11-27T12:29:15-07:00",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Slushy with slippery sections and Winter driving conditions between Highway 7 (1 mile east of Hope) and Regent Street (near Yale). Last update: December 24th, 2026 at 2:42am PCT. Next update: December 25th, 2026 at 2:41am PCT.",
+                               "updated":  "2026-12-24T02:42:00-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-09-24T22:51/"
+                                                                  "2026-12-24T09:42/"
                                                               ]
                                             },
-                               "lonlat":  "-121.79105,50.993600000000001"
+                               "lonlat":  "-121.45715,49.396160000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-102273",
@@ -463,8 +448,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Other Roads BOTH",
-                               "description":  "Compact snow, Slippery sections, Limited visibility with snow and Blowing snow from Mission Mountain Road, Mission Dam to Shalath Cuff Off. Last update: December 24th, 2026 at 6:13pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T18:13:51-07:00",
+                               "description":  "Compact snow, Slippery sections, Limited visibility with snow and Blowing snow from Mission Mountain Road, Mission Dam to Shalath Cuff Off. Last update: December 25th, 2026 at 4:55am PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T04:55:40-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-19T00:52/"
@@ -473,19 +458,19 @@
                                "lonlat":  "-122.22484,50.736229999999999"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111957",
-                               "event_type":  "ROAD_CONDITION",
+                               "id":  "drivebc.ca/RIDE-111347",
+                               "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Compact snow and Slushy with slippery sections between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 25th, 2026 at 4:45am PCT. Next update: December 25th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-25T04:45:56-07:00",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Highway 1 S",
+                               "description":  "Road maintenance from Highway 1, In Revelstoke and Victoria Rd to In Revelstoke and At Alpine Lane W. Starting 8:00 AM PCT on Wednesday January 13, 2027 until 5:00 PM PCT on Thursday January 14, 2027. From 8:00 AM to 5:00 PM PCT, Wednesday and Thursday. Right lane closed. Last update: December 17th, 2026 at 2:10pm PCT.",
+                               "updated":  "2026-12-17T14:10:31-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-22T17:58/"
+                                                                  "2027-01-13T15:00/2027-01-15T00:00"
                                                               ]
                                             },
-                               "lonlat":  "-118.47317,50.927680000000002"
+                               "lonlat":  "-118.21581999999999,51.009439999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112093",
@@ -728,19 +713,19 @@
                                "lonlat":  "-119.30206,49.012009999999997"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111761",
-                               "event_type":  "ROAD_CONDITION",
+                               "id":  "drivebc.ca/RIDE-102782",
+                               "event_type":  "INCIDENT",
                                "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 395 BOTH",
-                               "description":  "Compact snow between US Border (British Columbia and USA Border) and Highway 3 (Christina Lake). Last update: December 24th, 2026 at 6:01pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T18:01:00-07:00",
+                               "headline":  "INCIDENT",
+                               "roads":  "Other Roads BOTH",
+                               "description":  "Debris on road from Pavilion Road, At Pavilion Road and Pear Lake Road to Pavilion-Clinton Road, At Mowich Road and Pavilion-Clinton Road. Closed to all traffic except emergency vehicles. Last update: November 27th, 2026 at 12:29pm PCT. Next update: January 5th, 2027 at 12:00pm PCT.",
+                               "updated":  "2026-11-27T12:29:15-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-21T04:01/"
+                                                                  "2026-09-24T22:51/"
                                                               ]
                                             },
-                               "lonlat":  "-118.22393,49.000250000000001"
+                               "lonlat":  "-121.79105,50.993600000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-101663",
@@ -788,6 +773,21 @@
                                "lonlat":  "-119.51108000000001,49.8795"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-111957",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Compact snow and Slushy with slippery sections between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 25th, 2026 at 4:51am PCT. Next update: December 25th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-25T04:51:47-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-22T17:58/"
+                                                              ]
+                                            },
+                               "lonlat":  "-118.47317,50.927680000000002"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-109701",
                                "event_type":  "INCIDENT",
                                "severity":  "MINOR",
@@ -808,8 +808,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Compact snow, Slippery sections and Limited visibility with snow between Victoria Road W (Revelstoke) and Albert Canyon Chain Up Area (3 miles east of East Boundary of Mount Revelstoke National Park). Last update: December 24th, 2026 at 4:04pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T16:04:41-07:00",
+                               "description":  "Compact snow, Slippery sections and Limited visibility with snow between Victoria Road W (Revelstoke) and Albert Canyon Chain Up Area (3 miles east of East Boundary of Mount Revelstoke National Park). Last update: December 25th, 2026 at 4:51am PCT. Next update: December 25th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-25T04:51:48-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T09:55/"
@@ -998,19 +998,19 @@
                                "lonlat":  "-120.6345,49.750610000000002"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111460",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 6 NS BOTH",
-                               "description":  "Slippery sections and Compact snow between 7th Avenue (near New Denver) and Gravel Pit Road (2 miles south of Slocan). Last update: December 24th, 2026 at 8:57pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T20:57:15-07:00",
+                               "id":  "drivebc.ca/RIDE-108686",
+                               "event_type":  "CONSTRUCTION",
+                               "severity":  "MAJOR",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Other Roads BOTH",
+                               "description":  "Road construction from Mission Mountain Road, 12km North of South Shalalth to At Carpenter South Forest Service Road. Starting 8:00 AM PCT on Monday November 30, 2026. From 8:00 AM to 4:00 PM PCT, weekdays. Closed intermittently. Watch for traffic control. Last update: November 30th, 2026 at 7:44am PCT. Expect 1-hour delay. Traffic will be held and cleared at the top of every hour.",
+                               "updated":  "2026-11-30T07:44:20-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-18T13:42/"
+                                                                  "2026-11-30T15:00/"
                                                               ]
                                             },
-                               "lonlat":  "-117.37214,49.99147"
+                               "lonlat":  "-122.26814,50.765349999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111714",
@@ -1223,19 +1223,19 @@
                                "lonlat":  "-121.09204,50.230029999999999"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-108686",
-                               "event_type":  "CONSTRUCTION",
-                               "severity":  "MAJOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Other Roads BOTH",
-                               "description":  "Road construction from Mission Mountain Road, 12km North of South Shalalth to At Carpenter South Forest Service Road. Starting 8:00 AM PCT on Monday November 30, 2026. From 8:00 AM to 4:00 PM PCT, weekdays. Closed intermittently. Watch for traffic control. Last update: November 30th, 2026 at 7:44am PCT. Expect 1-hour delay. Traffic will be held and cleared at the top of every hour.",
-                               "updated":  "2026-11-30T07:44:20-07:00",
+                               "id":  "drivebc.ca/RIDE-112023",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Slippery sections and Compact snow between Canoe Beach Drive NE and Perry River Bridge (Sicamous). Last update: December 24th, 2026 at 6:02pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T18:02:51-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-11-30T15:00/"
+                                                                  "2026-12-23T12:05/"
                                                               ]
                                             },
-                               "lonlat":  "-122.26814,50.765349999999998"
+                               "lonlat":  "-119.08807,50.788980000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111778",
@@ -1243,8 +1243,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Compact snow and Slushy with slippery sections between Perry River Bridge (25 miles east of Sicamous) and Three Valley Avalanche Gate (18 miles west of Revelstoke). Last update: December 25th, 2026 at 4:45am PCT. Next update: December 25th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-25T04:45:55-07:00",
+                               "description":  "Compact snow and Slushy with slippery sections between Perry River Bridge (25 miles east of Sicamous) and Three Valley Avalanche Gate (18 miles west of Revelstoke). Last update: December 25th, 2026 at 4:51am PCT. Next update: December 25th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-25T04:51:45-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T09:54/"
@@ -1468,8 +1468,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 23 BOTH",
-                               "description":  "Compact snow and Slippery sections between Junction Highway 31 and Junction Highway 1 (Revelstoke). Last update: December 25th, 2026 at 12:20am PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-25T00:20:05-07:00",
+                               "description":  "Compact snow and Slippery sections between Junction Highway 31 and Junction Highway 1 (Revelstoke). Last update: December 25th, 2026 at 4:52am PCT. Next update: December 25th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-25T04:52:11-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-20T10:31/"
@@ -1493,19 +1493,19 @@
                                "lonlat":  "-120.56189000000001,49.238869999999999"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112023",
+                               "id":  "drivebc.ca/RIDE-111665",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Slippery sections and Compact snow between Canoe Beach Drive NE and Perry River Bridge (Sicamous). Last update: December 24th, 2026 at 6:02pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T18:02:51-07:00",
+                               "roads":  "Highway 23 BOTH",
+                               "description":  "Compact snow and Slippery sections between Junction Highway 1 and Downie Ck. Bridge (Revelstoke). Last update: December 25th, 2026 at 4:52am PCT. Next update: December 25th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-25T04:52:12-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-23T12:05/"
+                                                                  "2026-12-20T10:31/"
                                                               ]
                                             },
-                               "lonlat":  "-119.08807,50.788980000000002"
+                               "lonlat":  "-118.21051,51.010469999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111879",
@@ -1538,21 +1538,6 @@
                                "lonlat":  "-119.22969999999999,50.241520000000001"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111665",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 23 BOTH",
-                               "description":  "Compact snow and Slippery sections between Junction Highway 1 and Downie Ck. Bridge (Revelstoke). Last update: December 25th, 2026 at 12:19am PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-25T00:19:56-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-20T10:31/"
-                                                              ]
-                                            },
-                               "lonlat":  "-118.21051,51.010469999999998"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-105243",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -1566,6 +1551,21 @@
                                                               ]
                                             },
                                "lonlat":  "-123.19484052999999,49.347385150000001"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-111761",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 395 BOTH",
+                               "description":  "Compact snow between US Border (British Columbia and USA Border) and Highway 3 (Christina Lake). Last update: December 24th, 2026 at 6:01pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T18:01:00-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-21T04:01/"
+                                                              ]
+                                            },
+                               "lonlat":  "-118.22393,49.000250000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112128",
@@ -1658,19 +1658,19 @@
                                "lonlat":  "-122.98184000000001,50.103470000000002"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111347",
-                               "event_type":  "CONSTRUCTION",
+                               "id":  "drivebc.ca/RIDE-111460",
+                               "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Highway 1 S",
-                               "description":  "Road maintenance from Highway 1, In Revelstoke and Victoria Rd to In Revelstoke and At Alpine Lane W. Starting 8:00 AM PCT on Wednesday January 13, 2027 until 5:00 PM PCT on Thursday January 14, 2027. From 8:00 AM to 5:00 PM PCT, Wednesday and Thursday. Right lane closed. Last update: December 17th, 2026 at 2:10pm PCT.",
-                               "updated":  "2026-12-17T14:10:31-07:00",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 6 NS BOTH",
+                               "description":  "Slippery sections and Compact snow between 7th Avenue (near New Denver) and Gravel Pit Road (2 miles south of Slocan). Last update: December 24th, 2026 at 8:57pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-24T20:57:15-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2027-01-13T15:00/2027-01-15T00:00"
+                                                                  "2026-12-18T13:42/"
                                                               ]
                                             },
-                               "lonlat":  "-118.21581999999999,51.009439999999998"
+                               "lonlat":  "-117.37214,49.99147"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112056",
@@ -1693,8 +1693,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 5 BOTH",
-                               "description":  "Compact snow and Slippery sections between Exit 202: Portia (11 miles south of Great Bear Snowshed) and Exit 228: Coquihalla Lakes Road (9 miles north of Coquihalla Summit). Last update: December 24th, 2026 at 9:00pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T21:00:28-07:00",
+                               "description":  "Compact snow, Snowing and Slushy with slippery sections between Exit 202: Portia (11 miles south of Great Bear Snowshed) and Exit 228: Coquihalla Lakes Road (9 miles north of Coquihalla Summit). Last update: December 25th, 2026 at 4:58am PCT. Next update: December 25th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-25T04:58:05-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-15T12:04/"
@@ -1963,8 +1963,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 5 BOTH",
-                               "description":  "Compact snow and Slippery sections between Exit 228: Coquihalla Lakes Road (9 miles north of Coquihalla Summit) and Exit 256: Coldwater Road (29 miles south of Merritt). Last update: December 24th, 2026 at 9:00pm PCT. Next update: December 25th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-24T21:00:29-07:00",
+                               "description":  "Compact snow, Snowing and Slushy with slippery sections between Exit 228: Coquihalla Lakes Road (9 miles north of Coquihalla Summit) and Exit 256: Coldwater Road (29 miles south of Merritt). Last update: December 25th, 2026 at 4:58am PCT. Next update: December 25th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-25T04:58:05-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-16T03:51/"
@@ -2008,8 +2008,8 @@
                   ],
     "snow_next_12h_cm":  {
                              "Coquihalla Summit":  {
-                                                       "total_cm":  4.3,
-                                                       "min_temp_c":  -6.4
+                                                       "total_cm":  3,
+                                                       "min_temp_c":  -6.2
                                                    },
                              "Merritt":  {
                                              "total_cm":  0,
@@ -2021,15 +2021,15 @@
                                           },
                              "Sun Peaks":  {
                                                "total_cm":  0,
-                                               "min_temp_c":  -4.9
+                                               "min_temp_c":  -4.4
                                            },
                              "Boston Bar":  {
                                                 "total_cm":  0,
-                                                "min_temp_c":  0
+                                                "min_temp_c":  0.3
                                             },
                              "Lytton":  {
-                                            "total_cm":  0.7,
-                                            "min_temp_c":  -1.4
+                                            "total_cm":  0.4,
+                                            "min_temp_c":  -1.1
                                         },
                              "Cache Creek":  {
                                                  "total_cm":  0,
@@ -2037,11 +2037,11 @@
                                              },
                              "Whistler":  {
                                               "total_cm":  0,
-                                              "min_temp_c":  0
+                                              "min_temp_c":  0.1
                                           },
                              "Duffey Lake summit":  {
                                                         "total_cm":  4.3,
-                                                        "min_temp_c":  -5.8
+                                                        "min_temp_c":  -5.4
                                                     },
                              "Lillooet":  {
                                               "total_cm":  0.1,
