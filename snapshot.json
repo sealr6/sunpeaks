@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 16:20 -07:00",
-    "fetched_at_utc":  "2026-12-26T23:20:07Z",
+    "fetched_at_local":  "2026-12-26 16:30 -07:00",
+    "fetched_at_utc":  "2026-12-26T23:30:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -568,8 +568,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Slippery sections between Waverly Park Frtg (15 miles east of Chase) and Bernie Road (8 miles west of Sicamous). Last update: December 26th, 2026 at 6:31am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-26T06:31:42-07:00",
+                               "description":  "Slippery sections between Waverly Park Frtg (15 miles east of Chase) and Bernie Road (8 miles west of Sicamous). Last update: December 26th, 2026 at 4:28pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-26T16:28:07-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-25T23:15/"
@@ -1416,21 +1416,6 @@
                                                               ]
                                             },
                                "lonlat":  "-119.08843,49.434399999999997"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-112293",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 6 EW BOTH",
-                               "description":  "Slippery sections between Gibson Road (6 miles east of Lumby) and North Fork Road (Cherryville). Last update: December 26th, 2026 at 6:33am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-26T06:33:31-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-26T13:33/"
-                                                              ]
-                                            },
-                               "lonlat":  "-118.87271,50.251739999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111664",
