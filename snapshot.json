@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-25 17:50 -07:00",
-    "fetched_at_utc":  "2026-12-26T00:50:06Z",
+    "fetched_at_local":  "2026-12-25 18:00 -07:00",
+    "fetched_at_utc":  "2026-12-26T01:00:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1801,7 +1801,7 @@
                                         },
                              "Cache Creek":  {
                                                  "total_cm":  0,
-                                                 "min_temp_c":  -1.6
+                                                 "min_temp_c":  -1.9
                                              },
                              "Whistler":  {
                                               "total_cm":  0,
@@ -1809,7 +1809,7 @@
                                           },
                              "Duffey Lake summit":  {
                                                         "total_cm":  0.1,
-                                                        "min_temp_c":  -8.5
+                                                        "min_temp_c":  -9
                                                     },
                              "Lillooet":  {
                                               "total_cm":  0,
