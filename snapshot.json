@@ -1,12 +1,27 @@
 {
-    "fetched_at_local":  "2026-12-25 20:50 -07:00",
-    "fetched_at_utc":  "2026-12-26T03:50:07Z",
+    "fetched_at_local":  "2026-12-25 21:00 -07:00",
+    "fetched_at_utc":  "2026-12-26T04:00:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
                     "open_meteo":  "ok"
                 },
     "drivebc_events":  [
+                           {
+                               "id":  "drivebc.ca/RIDE-112277",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 5A BOTH",
+                               "description":  "Compact snow and Slippery sections between Gulliford Lake Rest Area (2 miles south of Gulliford Lake Rest Area) and Junction Highway 97C (1 mile north of Aspen Grove). Last update: December 25th, 2026 at 8:48pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T20:48:25-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-26T03:48/"
+                                                              ]
+                                            },
+                               "lonlat":  "-120.6345,49.750610000000002"
+                           },
                            {
                                "id":  "drivebc.ca/RIDE-112041",
                                "event_type":  "CONSTRUCTION",
@@ -21,6 +36,21 @@
                                                               ]
                                             },
                                "lonlat":  "-122.33795000000001,49.038040000000002"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-112279",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 97C BOTH",
+                               "description":  "Compact snow and Slippery sections between Loon Lake Road and Eight Mile Road (Merritt). Last update: December 25th, 2026 at 8:48pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T20:48:28-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-26T03:48/"
+                                                              ]
+                                            },
+                               "lonlat":  "-120.60899999999999,49.949199999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-107630",
@@ -233,19 +263,19 @@
                                "lonlat":  "-122.33817000000001,49.038150000000002"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112176",
+                               "id":  "drivebc.ca/RIDE-112278",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 97 BOTH",
-                               "description":  "Slippery sections and Fog patches between Loon Lake Road (17 miles south of Clinton) and Cariboo Highway (Clinton). Last update: December 25th, 2026 at 4:04pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-25T16:04:37-07:00",
+                               "roads":  "Highway 8 BOTH",
+                               "description":  "Compact snow and Slippery sections between Dot Ranch Cut-Off Road West and Junction Highway 5 (Merritt). Last update: December 25th, 2026 at 8:48pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T20:48:26-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-24T14:26/"
+                                                                  "2026-12-26T03:48/"
                                                               ]
                                             },
-                               "lonlat":  "-121.45913,50.967570000000002"
+                               "lonlat":  "-121.09204,50.230029999999999"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-109768",
@@ -606,6 +636,21 @@
                                                               ]
                                             },
                                "lonlat":  "-120.57325,49.315109999999997"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-112176",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 97 BOTH",
+                               "description":  "Slippery sections and Fog patches between Loon Lake Road (17 miles south of Clinton) and Cariboo Highway (Clinton). Last update: December 25th, 2026 at 4:04pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T16:04:37-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-24T14:26/"
+                                                              ]
+                                            },
+                               "lonlat":  "-121.45913,50.967570000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111713",
@@ -1168,8 +1213,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 97C BOTH",
-                               "description":  "Compact snow and Slippery sections between Pennask Summit and Loon Lake Road (Pennask Summit). Last update: December 25th, 2026 at 3:54pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-25T15:54:35-07:00",
+                               "description":  "Compact snow and Slippery sections between Pennask Summit and Loon Lake Road (Pennask Summit). Last update: December 25th, 2026 at 8:48pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T20:48:26-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-15T12:04/"
@@ -1453,8 +1498,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 5 BOTH",
-                               "description":  "Compact snow and Slippery sections between Exit 256: Coldwater Road and Exit 286: Merritt - 97C (Merritt). Last update: December 25th, 2026 at 3:54pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-25T15:54:28-07:00",
+                               "description":  "Compact snow and Slippery sections between Exit 256: Coldwater Road and Exit 286: Merritt - 97C (Merritt). Last update: December 25th, 2026 at 8:48pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T20:48:25-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-20T22:53/"
@@ -1468,8 +1513,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 97C BOTH",
-                               "description":  "Compact snow and Slippery sections between Loon Lake Road (34 miles west of Pennask Summit) and Aspen Grove (23 miles east of Merritt). Last update: December 25th, 2026 at 3:54pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-25T15:54:37-07:00",
+                               "description":  "Compact snow and Slippery sections between Loon Lake Road (34 miles west of Pennask Summit) and Aspen Grove (23 miles east of Merritt). Last update: December 25th, 2026 at 8:48pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T20:48:27-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-15T12:04/"
@@ -1917,7 +1962,7 @@
                                             },
                              "Lytton":  {
                                             "total_cm":  0,
-                                            "min_temp_c":  -1.5
+                                            "min_temp_c":  -1.7
                                         },
                              "Cache Creek":  {
                                                  "total_cm":  0,
