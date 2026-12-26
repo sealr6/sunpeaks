@@ -444,7 +444,7 @@ nav .s{display:none}
   <p class="lede">Anything marked "book ahead" has a red button to its booking page. Hours were checked on Dec 19; holiday hours change, so confirm before you go.</p>
   <div class="ctl">
     <label for="aLoc">Location</label>
-    <select id="aLoc"><option value="">All locations</option><option value="Sun Peaks">Sun Peaks (near our stay)</option><option value="Kamloops">Kamloops (~50 min drive)</option><option value="Revelstoke">Revelstoke (~3 h drive)</option></select>
+    <select id="aLoc"><option value="">All locations</option><option value="Sun Peaks">Sun Peaks (near our stay)</option><option value="Kamloops">Kamloops (~50 min drive)</option></select>
     <select id="aRes" aria-label="Reservation"><option value="">Any reservation</option><option value="req">Book ahead</option><option value="no">No booking needed</option></select>
     <select id="aMine" aria-label="Status"><option value="">All items</option><option value="saved">Saved only</option><option value="booked">Booked only</option></select>
   </div>
@@ -466,7 +466,7 @@ nav .s{display:none}
     <div id="aurOut"><p class="note">Loading NOAA space-weather and cloud forecasts…</p></div>
   </details>
   <div class="ctl">
-    <select id="sLoc" aria-label="Location"><option value="">All locations</option><option value="Sun Peaks">Sun Peaks (near our stay)</option><option value="Kamloops">Kamloops (~50 min drive)</option><option value="Revelstoke">Revelstoke (~3 h drive)</option></select>
+    <select id="sLoc" aria-label="Location"><option value="">All locations</option><option value="Sun Peaks">Sun Peaks (near our stay)</option><option value="Kamloops">Kamloops (~50 min drive)</option></select>
     <select id="sMine" aria-label="Status"><option value="">All items</option><option value="saved">Saved only</option><option value="booked">Booked only</option></select>
   </div>
   <div class="grid" id="sightList"></div>
@@ -475,7 +475,7 @@ nav .s{display:none}
   <h3 class="xh">Trails &amp; short hikes</h3>
   <p class="lede">Winter walks and snowshoe trails suited to a casual group. Status was checked Dec 19, 2026; it changes with snowfall, so open the conditions page for the area before you set out. Sunset is about 4:20 PM, so be off the trail by 4.</p>
   <div class="ctl">
-    <select id="tLoc" aria-label="Location"><option value="">All locations</option><option value="Sun Peaks">Sun Peaks (near our stay)</option><option value="Kamloops">Kamloops (~50 min drive)</option><option value="Revelstoke">Revelstoke (~3 h drive)</option></select>
+    <select id="tLoc" aria-label="Location"><option value="">All locations</option><option value="Sun Peaks">Sun Peaks (near our stay)</option><option value="Kamloops">Kamloops (~50 min drive)</option></select>
     <select id="tLvl" aria-label="Difficulty"><option value="">Any difficulty</option><option value="Easy">Easy</option><option value="Moderate">Moderate</option><option value="Hard">Hard</option></select>
     <select id="tSt" aria-label="Status"><option value="">Any status</option><option value="open">Open only</option></select>
     <select id="tMine" aria-label="Saved"><option value="">All items</option><option value="saved">Saved only</option><option value="booked">Booked only</option></select>
@@ -489,7 +489,7 @@ nav .s{display:none}
   <p class="lede">Most restaurants run reduced hours on Dec 24–26 and many close Christmas Day. Call before driving anywhere for dinner.</p>
   <div class="ctl" id="cuisines" role="group" aria-label="Cuisine"></div>
   <div class="ctl">
-    <select id="eLoc" aria-label="Location"><option value="">All locations</option><option value="Sun Peaks">Sun Peaks (near our stay)</option><option value="Kamloops">Kamloops (~50 min drive)</option><option value="Revelstoke">Revelstoke (~3 h drive)</option><option value="way">On the way: Hope &amp; Merritt</option><option value="Hope">On the way: Hope only</option><option value="Merritt">On the way: Merritt only</option></select>
+    <select id="eLoc" aria-label="Location"><option value="">All locations</option><option value="Sun Peaks">Sun Peaks (near our stay)</option><option value="Kamloops">Kamloops (~50 min drive)</option><option value="way">On the way: Hope &amp; Merritt</option><option value="Hope">On the way: Hope only</option><option value="Merritt">On the way: Merritt only</option></select>
     <select id="eMine" aria-label="Status"><option value="">All items</option><option value="saved">Saved only</option><option value="booked">Booked only</option></select>
     <select id="eMin" aria-label="Minimum rating"><option value="0">Any rating</option><option value="4">4.0 ★ and up</option><option value="4.5">4.5 ★ and up</option></select>
     <select id="eSort" aria-label="Sort"><option value="">Sort: by town</option><option value="rate">Sort: highest rated</option><option value="count">Sort: most reviewed</option></select>
@@ -635,13 +635,7 @@ const acts = [
   {id:'k-climb',n:'Cliffside Climbing Gym',l:'Kamloops',r:0,h:'Sat/Sun 12–8 PM; "closed on statutory holidays" (unclear for Boxing Day)',x:'Indoor roped climbing and bouldering, drop-in.',q:'Cliffside Climbing Gym Kamloops',u:'http://cliffsideclimbing.com/'},
   {id:'k-movie',n:'Cineplex Cinemas Aberdeen Mall',l:'Kamloops',r:1,h:'Showtimes online',x:'Holiday movie in UltraAVX or D-BOX; buy seats for 5 together online.',q:'Cineplex Cinemas Aberdeen Mall Kamloops',u:'https://www.cineplex.com/theatre/cineplex-cinemas-aberdeen-mall'},
   {id:'k-escape',n:'EXIT Kamloops Escape Games',l:'Kamloops',r:1,h:'Hours not found; still operating is unconfirmed',x:'Themed escape rooms for 6–8 people. 304-1801 Princeton-Kamloops Hwy · (236) 425-2526.',q:'EXIT Kamloops Escape Games',u:'https://www.tourismkamloops.com/listings/exit-kamloops-escape-games'},
-  {id:'k-brew',n:'Red Collar Brewing & Gin Lane Distillery',l:'Kamloops',r:0,h:'Hot food listed 3–9 PM; hours not confirmed',x:'Downtown taproom at 355 Lansdowne St. Make it a crawl with Iron Road and Bright Eye breweries.',q:'Red Collar Brewing Kamloops',u:'http://redcollar.ca'},
-  {id:'r-shoe',n:'Mount Revelstoke National Park snowshoeing',l:'Revelstoke',r:0,h:'Daylight; Parks Canada pass needed',x:'Nels Nelsen area / Welcome Kiosk trails at the foot of the park.',q:'Mount Revelstoke National Park Nels Nelsen'},
-  {id:'r-dogs',n:'Revelstoke Dogsled Adventures',l:'Revelstoke',r:1,h:'Booked tours · 250-814-9067',x:'Guided dog-sled tours outside town.',q:'Revelstoke Dogsled Adventures',u:'https://revelstokedogsledadventures.ca/'},
-  {id:'r-sled',n:'Guided snowmobile tours, Great Canadian Tours',l:'Revelstoke',r:1,h:'Booked tours · 250-837-5030',x:'Certified guided tours into the backcountry; no experience needed.',q:'Great Canadian Snowmobile Tours Revelstoke',u:'https://riderevelstoke.ca/'},
-  {id:'r-skate',n:'Skating & fat biking',l:'Revelstoke',r:0,h:'Weather permitting',x:'Outdoor rinks around town and fat-bike rentals.',q:'Revelstoke outdoor skating'},
-  {id:'r-crazy',n:'Crazy Creek Hot Pools',l:'Revelstoke',r:0,h:'Daily 9 AM–10 PM year-round; drop-in; holiday hours not stated',x:'Hot pools near Malakwa, west of Revelstoke on Highway 1. Canyon Hot Springs, east of town, is closed in winter.',q:'Crazy Creek Hot Pools',u:'http://www.crazycreekresort.com/hot-pools'},
-  {id:'r-halcyon',n:'Halcyon Hot Springs',l:'Revelstoke',r:0,h:'Daily 9 AM–10 PM; day pass about $25; drop-in',x:'Lakeside springs about 1¼ h south of Revelstoke, including the Shelter Bay ferry.',q:'Halcyon Hot Springs',u:'https://halcyon-hotsprings.com/hot-springs/'}
+  {id:'k-brew',n:'Red Collar Brewing & Gin Lane Distillery',l:'Kamloops',r:0,h:'Hot food listed 3–9 PM; hours not confirmed',x:'Downtown taproom at 355 Lansdowne St. Make it a crawl with Iron Road and Bright Eye breweries.',q:'Red Collar Brewing Kamloops',u:'http://redcollar.ca'}
 ];
 
 const sights = [
@@ -653,21 +647,14 @@ const sights = [
   {id:'k-victoria',n:'Victoria Street, downtown',l:'Kamloops',r:0,h:'Shop hours; many closed Dec 25',x:'Main downtown shopping and café strip.',q:'Victoria Street Kamloops'},
   {id:'k-kag',n:'Kamloops Art Gallery',l:'Kamloops',r:0,h:'Check holiday hours',x:'Contemporary gallery at 101-465 Victoria St.',q:'Kamloops Art Gallery'},
   {id:'k-museum',n:'Kamloops Museum & Archives',l:'Kamloops',r:0,h:'Tue–Sat 9:30 AM–4:30 PM; holiday closures not stated',x:'City museum of local and Secwépemc history, at Seymour St and 2nd Ave.',q:'Kamloops Museum and Archives'},
-  {id:'a-trees',n:'Festival of Trees, Delta Hotel',l:'Kamloops',r:0,h:'Confirm it is still running Dec 27',x:'Decorated tree display in the hotel downtown.',q:'Delta Hotels Kamloops'},
-  {id:'r-downtown',n:'Historic downtown & Grizzly Plaza',l:'Revelstoke',r:0,h:'Shop hours; quieter Dec 25–26',x:'Walkable heritage main street with galleries and the grizzly statues in the plaza.',q:'Grizzly Plaza Revelstoke'},
-  {id:'r-glass',n:'Big Eddy Glass Works',l:'Revelstoke',r:0,h:'Listed 11 AM–6 PM daily; check holiday hours',x:'Glass-blowing studio and gallery, 1741 Celgar Rd.',q:'Big Eddy Glass Works Revelstoke'},
-  {id:'r-rail',n:'Revelstoke Railway Museum',l:'Revelstoke',r:0,h:'Winter hours limited; call 250-837-6060',x:'Indoor museum on the CPR mainline history.',q:'Revelstoke Railway Museum'},
-  {id:'r-arts',n:'Revelstoke Visual Arts Centre',l:'Revelstoke',r:0,h:'Seasonal hours',x:'Small gallery of local artists, 320 Wilson St.',q:'Revelstoke Visual Arts Centre'},
-  {id:'r-roxy',n:'The Roxy Theatre',l:'Revelstoke',r:0,h:'Showtimes vary · 250-837-5540',x:'Historic single-screen cinema at 115 Mackenzie Ave.',q:'Roxy Theatre Revelstoke',u:'https://www.goelevent.com/RoxyRevelstoke/e/Search'}
+  {id:'a-trees',n:'Festival of Trees, Delta Hotel',l:'Kamloops',r:0,h:'Confirm it is still running Dec 27',x:'Decorated tree display in the hotel downtown.',q:'Delta Hotels Kamloops'}
 ];
 
 const SPT = 'Sun Peaks snowshoe trail day ticket ($5.50; included with rentals and tours) from the Activities Desk, East Village Centre or online. Snowshoes required on this network; stay off groomed Nordic tracks.';
 const SPH = 'Daylight only';
-const MRP = 'Parks Canada pass required. Winter road is plowed only to the Nels Nelsen lot and Welcome Kiosk gate.';
 const trailCond = [
   {l:'Sun Peaks', links:[['Snowshoe trail status','https://www.sunpeaksresort.com/node/492'],['Trail map (PDF)','https://www.sunpeaksresort.com/sites/default/files/2025-10/sun-peaks-resort-snowshoe-trail-map-winter-2025-26.pdf'],['Snowshoe day tickets','https://store.sunpeaksresort.com/l/winter-activities/p/snowshoe-day-tickets']]},
-  {l:'Kamloops', links:[['Tourism Kamloops winter hiking','https://tourismkamloops.com/things-to-do/winter-hiking'],['City park notices','https://www.kamloops.ca/node/2544']]},
-  {l:'Revelstoke', links:[['Parks Canada trail conditions','https://parks.canada.ca/pn-np/bc/revelstoke/activ/randonee-hiking/etat-sentiers-trail-conditions'],['Avalanche forecast','https://www.avalanche.ca/map/forecasts/north-columbia']]}
+  {l:'Kamloops', links:[['Tourism Kamloops winter hiking','https://tourismkamloops.com/things-to-do/winter-hiking'],['City park notices','https://www.kamloops.ca/node/2544']]}
 ];
 const trails = [
   {id:'t-valley',n:'Valley Interpretive Trail',l:'Sun Peaks',d:'1.5 km one way (3 km return), nearly flat',lv:'Easy',o:'open',h:SPH,ru:SPT,x:'Flattest trail on the network, from the Covered Bridge to the East Village Centre. Good first outing.',q:'Covered Bridge Sun Peaks',u:'https://www.sunpeaksresort.com/node/492'},
@@ -681,14 +668,7 @@ const trails = [
   {id:'t-riverpier',n:'Riverside Park to Pioneer Park',l:'Kamloops',d:'2.8 km out-and-back, paved',lv:'Easy',o:'check',h:'Daylight; winter clearing not stated',ru:'Free.',x:'Riverside walk to the pier where the North and South Thompson rivers meet. Pairs with the skating loop.',q:'Riverside Park Kamloops',u:'https://tourismkamloops.com/things-to-do/winter-hiking'},
   {id:'t-mcarthur',n:'McArthur Island loop',l:'Kamloops',d:'3.5 km loop, ~10 m gain',lv:'Easy',o:'check',h:'Daylight; winter clearing not confirmed',ru:'Free. Can be icy.',x:'Flat island loop; good leg-stretch on Dec 27 before the drive home.',q:'McArthur Island Park Kamloops',u:'https://blog.komoot.nl/smarttour/e2843224153/mcarthur-island-trail-loop'},
   {id:'t-tower',n:'Tower Trail, Kenna Cartwright Nature Park',l:'Kamloops',d:'1.8 km climb',lv:'Moderate',o:'check',h:'Daylight; open but not cleared',ru:'Free. Bring ice cleats or microspikes.',x:'Climb to big city views in the city\'s largest park.',q:'Kenna Cartwright Nature Park Kamloops',u:'https://www.kamloops.ca/node/2544'},
-  {id:'t-battle',n:'Battle Bluff, Lac du Bois Grasslands',l:'Kamloops',d:'About 4.2–4.7 km out-and-back, roughly 200–260 m gain',lv:'Moderate',o:'check',h:'Daylight; not maintained in winter',ru:'Free. Snowshoes or crampons if there is snow; stay back from the bluff edge.',x:'Viewpoint over Kamloops Lake from the Tranquille Rd trailhead.',q:'Battle Bluff trailhead Kamloops',u:'https://tourismkamloops.com/blog/hiking-battle-bluff-in-kamloops'},
-  {id:'t-soren',n:'Soren Sorensen loops, Mount Revelstoke NP',l:'Revelstoke',d:'2 km or 5 km loops',lv:'Easy',o:'open',h:'Daylight',ru:MRP + ' Snowshoe and fat-bike trail.',x:'Old-growth forest loops from the Nels Nelsen parking area.',q:'Nels Nelsen parking Mount Revelstoke National Park',u:'https://parks.canada.ca/pn-np/bc/revelstoke/activ/hiver-winter'},
-  {id:'t-inspire',n:'Inspiration Woods',l:'Revelstoke',d:'2.5 km loop',lv:'Easy',o:'open',h:'Daylight',ru:MRP + ' Snowshoes recommended.',x:'Gentle forest walk from the Meadows in the Sky Parkway gate.',q:'Meadows in the Sky Parkway gate Revelstoke',u:'https://seerevelstoke.com/guides/revelstoke-snowshoeing-guide'},
-  {id:'t-summit',n:'Summit Trail to Monashee Viewpoint',l:'Revelstoke',d:'About 2 km from Nels Nelsen (or ~8 km by the closed parkway)',lv:'Moderate',o:'open',h:'Daylight',ru:MRP + ' Mostly simple avalanche terrain: turn back at the viewpoint, where risk rises. The Nels Nelsen ski jump area is closed.',x:'Climb to a view over the Columbia valley. Watch for snow slumping off rock cuts.',q:'Nels Nelsen parking Mount Revelstoke National Park',u:'https://parks.canada.ca/pn-np/bc/revelstoke/activ/hiver-winter'},
-  {id:'t-greenbelt',n:'Illecillewaet Greenbelt',l:'Revelstoke',d:'Your choice of distance',lv:'Easy',o:'open',h:'Daylight',ru:'Free. Stay off ski tracks.',x:'Plowed paths and riverbank trails in town, from Kovach Park, Centennial Park or the 4th St bridge.',q:'Centennial Park Revelstoke',u:'https://seerevelstoke.com/guides/revelstoke-snowshoeing-guide'},
-  {id:'t-macpherson',n:'Mt. Macpherson snowshoe trails',l:'Revelstoke',d:'About 6.6 km marked; Seven Bridges is 4.5 km',lv:'Easy',o:'open',h:'Daylight',ru:'Trail day fee (check current price). Snowshoe on marked trails only.',x:'Groomed Nordic area south of town on Hwy 23.',q:'Mt Macpherson Nordic Lodge Revelstoke',u:'https://www.revelstokenordic.org/'},
-  {id:'t-sutherland',n:'Sutherland Falls',l:'Revelstoke',d:'2 km one way',lv:'Easy',o:'open',h:'Daylight',ru:'Free. Walk down a road that is closed for the season.',x:'Frozen waterfall about 23 km south of town on Hwy 23, toward Blanket Creek.',q:'Sutherland Falls Revelstoke',u:'https://seerevelstoke.com/guides/revelstoke-snowshoeing-guide'},
-  {id:'t-cedars',n:'Giant Cedars & Skunk Cabbage boardwalks',l:'Revelstoke',d:'0.5–1.2 km boardwalks',lv:'Easy',o:'closed',h:'Closed in winter',ru:'Closed for the season under heavy snowpack.',x:'Listed so you don\'t make the drive: both are closed until spring.',q:'Giant Cedars Boardwalk Trail',u:'https://parks.canada.ca/pn-np/bc/revelstoke/activ/randonee-hiking/etat-sentiers-trail-conditions'}
+  {id:'t-battle',n:'Battle Bluff, Lac du Bois Grasslands',l:'Kamloops',d:'About 4.2–4.7 km out-and-back, roughly 200–260 m gain',lv:'Moderate',o:'check',h:'Daylight; not maintained in winter',ru:'Free. Snowshoes or crampons if there is snow; stay back from the bluff edge.',x:'Viewpoint over Kamloops Lake from the Tranquille Rd trailhead.',q:'Battle Bluff trailhead Kamloops',u:'https://tourismkamloops.com/blog/hiking-battle-bluff-in-kamloops'}
 ];
 
 const eats = [
@@ -706,25 +686,13 @@ const eats = [
   {id:'e-tiger',n:'Tiger Ramen',l:'Kamloops',c:['Japanese'],r:0,h:'Closed Sundays and Mondays, so not open for lunch on Sun Dec 27',x:'Ramen bowls; good for Boxing Day (Sat) instead.'},
   {id:'e-mittz',n:'Mittz Kitchen',l:'Kamloops',c:['Canadian','Brunch'],r:0,x:'Casual comfort food.'},
   {id:'e-bright',n:'Bright Eye Brewing',l:'Kamloops',c:['Pub'],r:0,x:'Craft brewery with food.'},
-  {id:'e-pams',n:'Paramjit\'s Kitchen',l:'Revelstoke',c:['Indian','Vegetarian-friendly'],r:1,h:'Listed as temporarily closed on Wanderlog; confirm before going',x:'Indian, German and Thai fusion.',u:'https://pamskitchen.ca/'},
-  {id:'e-kawakubo',n:'Kawakubo',l:'Revelstoke',c:['Japanese'],r:1,x:'Sushi and Japanese dishes downtown.',u:'https://www.kawakubo-revelstoke.com/'},
-  {id:'e-idiot',n:'The Village Idiot',l:'Revelstoke',c:['Pub'],r:0,h:'11:30 AM–11 PM; was open Christmas Day last year',x:'Pub with pizza and burgers.',u:'https://www.thevillageidiot.ca/'},
-  {id:'e-taco',n:'The Taco Club',l:'Revelstoke',c:['Mexican'],r:0,h:'Was open Christmas Day last year',x:'Latin street food and tacos.',u:'https://www.thetacoclub.ca/'},
-  {id:'e-begbie',n:'Mt. Begbie Brewing',l:'Revelstoke',c:['Pub'],r:0,h:'Thu–Sun 12–8 PM, closed Mon–Wed',x:'Brewery taproom with empanadas and tacos.',u:'https://www.mt-begbie.com/'},
-  {id:'e-quarter',n:'Quartermaster Eatery',l:'Revelstoke',c:['Canadian'],r:1,h:'3–9 PM daily; closed Christmas Day. Listed as temporarily closed on Wanderlog; confirm',x:'Seasonal BC farm-to-table dinner.',u:'https://quartermastereatery-bc.com/'},
-  {id:'r-bake',n:'The Modern Bakeshop & Cafe',l:'Revelstoke',c:['Bakery/Café','Brunch'],r:0,h:'Roughly Mon–Sat 8 AM–3 PM, closed Sun. Listed as temporarily closed on Wanderlog; confirm',x:'Popular bakery and coffee stop.',u:'https://themodernbakeshopandcafe.com/'},
   {id:'w-hope-tims',way:1,n:'Tim Hortons, Hope',l:'Hope',c:['Quick stop','Bakery/Café'],r:0,h:'Listed 24 h with drive-thru on Tim Hortons\' site (one directory says 5 AM–10 PM). No Dec 24 hours posted; (604) 869-0072',x:'Coffee and breakfast sandwiches on the highway strip (250 Old Hope Princeton Way). Fill up with gas in Hope too: no services for 115 km over the Coquihalla.',q:'Tim Hortons 250 Old Hope Princeton Way Hope BC'},
   {id:'w-hope-rolly',way:1,n:'Rolly\'s Restaurant, Hope',l:'Hope',c:['Canadian','Brunch'],r:0,h:'6 AM–9 PM daily (Wanderlog). No Dec 24 hours posted; 604-869-7448',x:'Retro sit-down diner with all-day breakfast, room for 5. Earliest sit-down opening in Hope; downtown, about 1–2 km off the highway.',q:'Rolly\'s Restaurant 888 Fraser Ave Hope BC'},
   {id:'w-hope-home',way:1,n:'Home Restaurant, Hope',l:'Hope',c:['Canadian','Brunch'],r:0,h:'7 AM–8 PM daily. No Dec 24 hours posted',x:'Family-style sit-down diner on the highway strip near the Coquihalla turnoff, so the least detour.',q:'Home Restaurant 665 Old Hope Princeton Way Hope BC'},
   {id:'w-hope-moose',way:1,n:'Blue Moose Coffee House, Hope',l:'Hope',c:['Quick stop','Bakery/Café','Brunch'],r:0,h:'7 AM–5 PM daily. No Dec 24 hours posted',x:'Order-at-the-counter coffee and breakfast café downtown. Fast, but seating may be tight for 5.',q:'Blue Moose Coffee House 322 Wallace St Hope BC'},
   {id:'w-mer-tims',way:1,n:'Tim Hortons, Merritt',l:'Merritt',c:['Quick stop','Bakery/Café'],r:0,h:'Listed 24 h with drive-thru on Tim Hortons\' site (one directory says 6 AM–11 PM). No Dec 24 hours posted; (250) 378-4661',x:'Coffee and breakfast sandwiches at 3340 River Ranch Rd, next to McDonald\'s. Last gas before Kamloops (85 km).',q:'Tim Hortons 3340 River Ranch Rd Merritt BC'},
   {id:'w-mer-kekuli',way:1,n:'Kekuli Cafe, Merritt',l:'Merritt',c:['Quick stop','Bakery/Café','Brunch'],r:0,h:'Usually Mon–Fri 6:30 AM–4:30 PM. Its site lists Christmas Eve 9 AM–3 PM (year not stated); 250-378-3588',x:'Indigenous café famous for bannock. Counter service, quick.',q:'Kekuli Cafe 2051 Voght St Merritt BC'},
-  {id:'w-mer-home',way:1,n:'Home Restaurant, Merritt',l:'Merritt',c:['Canadian','Brunch'],r:0,h:'8 AM–8 PM daily. No Dec 24 hours posted',x:'Family-style sit-down diner, room for 5.',q:'Home Restaurant 3561 Voght St Merritt BC'},
-  {id:'r-mainst',n:'Main Street Cafe',l:'Revelstoke',c:['Brunch','Vegetarian-friendly'],r:0,x:'Breakfast and lunch, with vegan and gluten-free options.',u:'https://mainstcaferevy.com/'},
-  {id:'r-terra',n:'TerraVita Kitchen',l:'Revelstoke',c:['Bakery/Café','Brunch'],r:0,h:'7 AM–4 PM daily',x:'Farm-to-table bakery café; a breakfast or lunch stop.',u:'https://terravitakitchen.ca/'},
-  {id:'e-sincero',n:'Sincero Cafe',l:'Revelstoke',c:['Vietnamese','Vegetarian-friendly'],r:0,x:'Vietnamese; local guides note good vegetarian options and gluten-free pho.',u:'https://www.sincero.ca/'},
-  {id:'e-bella',n:'Bella Vita',l:'Revelstoke',c:['Italian'],r:1,h:'Was open Christmas Day last year',x:'Italian osteria.',u:'https://bellavitarevelstoke.ca/'},
-  {id:'e-den',n:'The Den Revelstoke',l:'Revelstoke',c:['Canadian'],r:0,h:'Was open Christmas Day last year',x:'Comfort food and cocktails.',u:'https://www.thedenrevelstoke.ca/'}
+  {id:'w-mer-home',way:1,n:'Home Restaurant, Merritt',l:'Merritt',c:['Canadian','Brunch'],r:0,h:'8 AM–8 PM daily. No Dec 24 hours posted',x:'Family-style sit-down diner, room for 5.',q:'Home Restaurant 3561 Voght St Merritt BC'}
 ];
 
 /* Ratings seen Dec 19, 2026 (Google & Tripadvisor figures as shown on each restaurant's Wanderlog page) */
@@ -745,21 +713,11 @@ const RATINGS = {
   'e-tiger': R(4.7, 683, 4.6, 139, W + '2040191/tiger-ramen'),
   'e-mittz': R(4.4, 1053, 4.3, 503, W + '2040155/mittz-kitchen'),
   'e-bright': R(4.6, 690, 4.0, 29, W + '1380608/bright-eye-brewing'),
-  'e-pams': R(4.1, 1271, 4.4, 467, W + '2774891/paramjits-kitchen'),
-  'e-kawakubo': R(4.6, 903, 4.7, 331, W + '493611/kawakubo-revelstoke'),
-  'e-idiot': R(4.5, 3121, 4.4, 1549, W + '821465/the-village-idiot-bar-and-grill'),
-  'e-taco': R(4.4, 2142, 4.3, 452, W + '1625396/the-taco-club'),
-  'e-begbie': R(4.6, 342, 4.6, 52, W + '1058774/mt-begbie-brewing-tasting-room--restaurant'),
-  'e-quarter': R(4.5, 422, 4.6, 318, W + '806019/quartermaster-eatery'),
-  'r-bake': R(4.5, 925, 4.5, 459, W + '1058772/the-modern-bakeshop--cafe'),
-  'r-mainst': R(4.6, 652, 4.5, 323, W + '502030/main-street-cafe'),
-  'r-terra': R(4.7, 567, 4.8, 32, W + '2520140/terravita-kitchen'),
   'w-hope-rolly': R(4.4, 3289),
   'w-hope-home': R(4.4, 4288),
   'w-hope-moose': R(4.5, 2300),
   'w-mer-kekuli': R(4.7, 1759),
-  'w-mer-home': R(4.4, 1152),
-  'e-sincero': R(4.5, 604, 4.5, 20, W + '3156469/sincero-cafe')
+  'w-mer-home': R(4.4, 1152)
 };
 
 /* Menu (m) and website (w) links, each loaded or seen linked from the official site, Dec 19, 2026. ml = button label */
@@ -779,25 +737,13 @@ const MENUS = {
   'e-tiger': {none:true},
   'e-mittz': {w:'https://mittzkitchen.com', m:'https://mittzkitchen.com/menu/'},
   'e-bright': {w:'https://brighteyebrewing.com/', m:'https://brighteyebrewing.com/eat'},
-  'e-pams': {w:'https://pamskitchen.ca/', m:'https://pamskitchen.ca/menu'},
-  'e-kawakubo': {w:'https://www.kawakubo-revelstoke.com/', m:'https://www.kawakubo-revelstoke.com/menu/'},
-  'e-idiot': {w:'https://www.thevillageidiot.ca/', m:'https://www.thevillageidiot.ca/food-menu'},
-  'e-taco': {w:'https://www.thetacoclub.ca/', m:'https://www.thetacoclub.ca/food-menu'},
-  'e-begbie': {w:'https://www.mt-begbie.com/tasting-room/', m:'https://www.mt-begbie.com/wp-content/uploads/2026/06/Mt.-Begbie-Brewing-Co.-%E2%80%94-V6-Canvas-Lock-Master-CHIPS-PATCHED.pdf', ml:'Food menu (PDF)'},
-  'e-quarter': {w:'https://quartermastereatery-bc.com/', m:'https://quartermastereatery-bc.com/restaurant/', ml:'Sample menu'},
-  'r-bake': {none:true},
-  'r-mainst': {w:'https://mainstcaferevy.com/', m:'https://mainstcaferevy.com/menu'},
-  'r-terra': {w:'https://terravitakitchen.ca/', m:'https://terravitakitchen.ca/wp-content/uploads/Breakfast-Menu-September-2026.pdf', ml:'Breakfast menu (PDF)', m2:'https://terravitakitchen.ca/wp-content/uploads/Lunch-Menu-September-2026.pdf', ml2:'Lunch menu (PDF)'},
-  'e-sincero': {w:'https://www.sincero.ca/', m:'https://www.sincero.ca/team-4'},
-  'e-bella': {w:'https://bellavitarevelstoke.ca/', m:'https://bellavitarevelstoke.ca/menu'},
   'w-hope-tims': {w:'https://locations.timhortons.ca/en/bc/hope/250-old-hope-princeton-way/'},
   'w-hope-rolly': {w:'https://rollysrestaurant.com/'},
   'w-hope-home': {w:'https://homerestaurants.ca/hope-location/', m:'https://homerestaurants.ca/hope-menu/'},
   'w-hope-moose': {w:'http://www.bluemoose.coffee/', m:'https://www.bluemoose.coffee/menu'},
   'w-mer-tims': {w:'https://locations.timhortons.ca/en/bc/merritt/3340-river-ranch-rd/'},
   'w-mer-kekuli': {w:'https://www.kekulicafe.com/locations', m:'https://www.kekulicafe.com/menu'},
-  'w-mer-home': {w:'https://homerestaurants.ca/merritt-location/', m:'https://homerestaurants.ca/merritt-menu/'},
-  'e-den': {w:'https://www.thedenrevelstoke.ca/', m:'https://order.toasttab.com/online/the-den-4102-4104-1701-coursier-ave', ml:ORD}
+  'w-mer-home': {w:'https://homerestaurants.ca/merritt-location/', m:'https://homerestaurants.ca/merritt-menu/'}
 };
 
 const gros = [
@@ -812,8 +758,7 @@ const gros = [
 const PLACES = [
   {n:'Sun Peaks village', lat:50.8838, lon:-119.8857},
   {n:'Kamloops', lat:50.6745, lon:-120.3273},
-  {n:'Coquihalla Summit', lat:49.6047, lon:-121.0861},
-  {n:'Revelstoke', lat:50.9981, lon:-118.1957}
+  {n:'Coquihalla Summit', lat:49.6047, lon:-121.0861}
 ];
 /* more forecast cards, for the towns and passes on Plans A, B and C (daily forecast only) */
 const WXX = [
@@ -828,8 +773,7 @@ const T0 = -25, T1 = 10, pct = v => Math.max(0, Math.min(100, (v - T0) / (T1 - T
 let wxData = {asOf:'Dec 19 snapshot', days:['2026-12-24','2026-12-25','2026-12-26','2026-12-27'], places:[
   {n:'Sun Peaks village',c:[71,3,45,3],hi:[-8.3,-7,-8,-7.4],lo:[-15,-13.5,-14.7,-15.1],sn:[0.6,0,0,0],p:[47,23,31,30]},
   {n:'Kamloops',c:[45,3,3,3],hi:[-0.2,-0.7,-2.1,-2.5],lo:[-5.2,-4.4,-6.2,-6.5],sn:[0,0,0,0],p:[39,16,29,27]},
-  {n:'Coquihalla Summit',c:[73,71,45,3],hi:[-5.7,-5.2,-9,-7.4],lo:[-16.3,-15.6,-17.3,-16],sn:[4.3,0.8,0,0],p:[80,54,46,51]},
-  {n:'Revelstoke',c:[73,71,3,3],hi:[-1.9,-2.5,-3.1,-2.4],lo:[-12.2,-11.5,-14.5,-15.9],sn:[4,0.4,0,0],p:[72,50,35,40]}
+  {n:'Coquihalla Summit',c:[73,71,45,3],hi:[-5.7,-5.2,-9,-7.4],lo:[-16.3,-15.6,-17.3,-16],sn:[4.3,0.8,0,0],p:[80,54,46,51]}
 ]};
 /* Environment Canada check for one forecast card row (towns EC covers), or a note for places it doesn't */
 const RAINC = c => (c >= 51 && c <= 67) || (c >= 80 && c <= 82), SNOWC = c => (c >= 71 && c <= 77) || c === 85 || c === 86;
@@ -872,7 +816,7 @@ const ecPlaceNote = place => {
   return '';
 };
 const drawWx = () => {
-  const want = PLANS[plan].wx.concat('Revelstoke');
+  const want = PLANS[plan].wx;
   $('wxHead').textContent = `Forecast for ${PLANS[plan].n} · ` + wxData.asOf + (live.wx ? ' · Canada\'s GEM model' : '');
   $('wx').innerHTML = want.map(n => wxData.places.find(p => p.n === n)).filter(Boolean).map(w => `<div class="item"><h3>${esc(w.n)}</h3>${w.now ? `<div class="meta">Now: ${esc(w.now)}</div>` : ''}${ecPlaceNote(w.n)}${w.c.map((c,i)=>`<div class="wd"><span>${dayLbl(wxData.days[i])}</span><span><span class="meta">${code(c)}${w.sn[i]?` · ${w.sn[i]} cm`:''} · ${w.p[i]}%</span><div class="bar" aria-hidden="true"><i style="left:${pct(w.lo[i])}%;right:${100-pct(w.hi[i])}%"></i></div>${live.wx ? ecCheck(w.n, wxData.days[i], c, w.hi[i]) : ''}</span><b>${Math.round(w.lo[i])}° / ${Math.round(w.hi[i])}°</b></div>`).join('')}<small>Low / high °C · snow · chance of precipitation</small></div>`).join('');
   $('wxNote').innerHTML = live.ec ? 'Each day is checked against Environment Canada\'s official forecast where it has one: ✓ means it agrees (rain vs snow, and high within 3°); ⚠ means it differs, so go with Environment Canada. Hold a check line for its full text.' : '';
@@ -997,8 +941,7 @@ const SEGS = [
   {k:'h1w', n:'Hwy 1 · Vancouver to Hope'},
   {k:'coq', n:'Hwy 5 Coquihalla · Hope to Merritt'},
   {k:'h5m', n:'Hwy 5 · Merritt to Kamloops'},
-  {k:'sp',  n:'Kamloops to Sun Peaks (Hwy 5 N, Tod Mountain / Sun Peaks Rd)'},
-  {k:'h1e', n:'Hwy 1 · Kamloops to Revelstoke (optional)'}
+  {k:'sp',  n:'Kamloops to Sun Peaks (Hwy 5 N, Tod Mountain / Sun Peaks Rd)'}
 ];
 const segOf = ev => {
   const road = (ev.roads && ev.roads[0] && ev.roads[0].name) || '';
@@ -1016,7 +959,6 @@ const segOf = ev => {
   }
   if (/^highway 1$/i.test(road)) {
     if (lon < -121.35 && lat < 49.40 && lon > -123.3) return 'h1w';
-    if (lon > -120.45 && lon < -118.15 && lat > 50.5) return 'h1e';
     if (lat > 50.6 && lat < 50.95 && lon < -120.4 && lon > -121.4) return 'a1ck';   /* Cache Creek to Kamloops: on Plan B (Fraser Canyon) and Plan C */
     if (lat >= 49.40 && lat < 50.95 && lon < -120.4 && lon > -121.8) return 'a1fc';   /* backup: Fraser Canyon, Hope to Cache Creek */
   }
@@ -1064,7 +1006,7 @@ const refresh = async manual => {
   const [roadsR, localR, alertsR, dailyR, hourlyR, snowR, ecR, altR, snowCR, ecCR, snowBR] = await Promise.allSettled([
     Promise.all([getJSON(O511 + '&road_name=Highway%201'), getJSON(O511 + '&road_name=Highway%205')]),
     getJSON(O511 + '&bbox=-120.4,50.65,-119.8,51.0'),
-    getJSON('https://api.weather.gc.ca/collections/weather-alerts/items?f=json&lang=en&limit=100&bbox=-122.6,49.0,-117.8,51.3'),
+    getJSON('https://api.weather.gc.ca/collections/weather-alerts/items?f=json&lang=en&limit=100&bbox=-122.6,49.0,-119.3,51.3'),
     getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${wlat}&longitude=${wlon}&daily=weather_code,temperature_2m_max,temperature_2m_min,snowfall_sum,precipitation_probability_max&models=gem_seamless&timezone=America%2FVancouver&start_date=${start}&end_date=${ymd(e0)}`),
     getJSON(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,weather_code&hourly=snowfall&forecast_hours=12&models=gem_seamless&timezone=America%2FVancouver`),
     getJSON(SN_URL),
@@ -1093,8 +1035,6 @@ const refresh = async manual => {
     const item = {id: ev.id, lvl, type: lvl === 'upcoming' ? 'upcoming ' + type : type, text: tidy(ev.description), upd: ev.updated};
     res.segs[k].push(item);
     if (ALT[k]) return;
-    /* optional Revelstoke leg: listed road by road, but no banner unless it's a closure or avalanche control (shown yellow) */
-    if (k === 'h1e') { if (lvl !== 'severe') return; lvl = 'caution'; }
     if (lvl === 'severe' || lvl === 'caution') res.alerts.push({id: ev.id, lvl, where: SEGS.find(s => s.k === k).n, text: item.text});
   });
   if (alertsR.status === 'fulfilled') {
@@ -1500,7 +1440,7 @@ $('aurOut').addEventListener('click', e => { const r = e.target.closest('tr[data
 drawAur(); setTimeout(loadAur, 1500); setInterval(loadAur, 1800000);
 
 /* ---- Environment Canada city forecasts (Roads tab), checked against the hourly chart ---- */
-const EC_TOWNS = [{id:'bc-36', n:'Hope', k:0}, {id:'bc-49', n:'Merritt', k:2}, {id:'bc-45', n:'Kamloops', k:4}, {id:'bc-65', n:'Revelstoke', k:null}];
+const EC_TOWNS = [{id:'bc-36', n:'Hope', k:0}, {id:'bc-49', n:'Merritt', k:2}, {id:'bc-45', n:'Kamloops', k:4}];
 /* Plan C towns (Environment Canada has city pages for all of these) */
 const EC_C = [{id:'bc-50', n:'Squamish'}, {id:'bc-86', n:'Whistler'}, {id:'bc-16', n:'Pemberton'}, {id:'bc-28', n:'Lillooet'}, {id:'bc-55', n:'Cache Creek'}, {id:'bc-33', n:'Lytton'}];
 const ecAllTowns = () => { const m = new Map(); [...((live.ec && live.ec.towns) || []), ...((live.ecC && live.ecC.towns) || [])].forEach(t => { if (!m.has(t.n)) m.set(t.n, t); }); return [...m.values()]; };
@@ -1539,7 +1479,7 @@ const drawEC = () => {
   if (!e) { $('ecOut').innerHTML = '<p class="note">Waiting for the first Environment Canada update. It needs signal once.</p>'; return; }
   const tripDays = ['2026-12-24', '2026-12-25', '2026-12-26', '2026-12-27'];
   let clashes = 0;
-  const names = PLANS[plan].ec.concat('Revelstoke'), all = ecAllTowns(), towns = names.map(n => all.find(t => t.n === n)).filter(Boolean);
+  const names = PLANS[plan].ec, all = ecAllTowns(), towns = names.map(n => all.find(t => t.n === n)).filter(Boolean);
   const html = towns.map(t => {
     const pers = t.per.slice(0, 6);
     return `<div class="ectown"><h4>${esc(t.n)}${t.now != null && t.now !== '' ? `<span>now ${Math.round(t.now)}°C</span>` : ''}</h4><ul>${pers.map(p => {
@@ -1652,7 +1592,6 @@ const PLANS = {
     x:'Skips Hope, the Coquihalla and Merritt completely. The longest way, and the Duffey Lake Road over Cayoosh Pass (about 1,275 m) is steep and narrow, with avalanche paths and little cell signal. Only worth it if you decide before leaving Vancouver.'}
 };
 const PLAN_KEYS = ['A', 'B', 'C'];
-const REVY = /eagle pass|rogers pass|revelstoke|shuswap/i;
 let plan = (() => { try { return localStorage.getItem('spPlan') || 'A'; } catch (e) { return 'A'; } })();
 if (!PLANS[plan]) plan = 'A';
 const segName = k => (SEGS.find(s => s.k === k) || {}).n || ALT[k] || k;
@@ -1817,8 +1756,8 @@ const drawPlan = () => {
     const l = lx[i]; if (!l) return stop;
     return stop + `<li class="leg"><span class="km"></span><div class="body">${altChip([].concat(l.seg))}${l.svc ? `<span class="chip warn">${l.svc}</span>` : ''}<p>${Math.abs(sx[i + 1].km - s.km)} km · ${esc(l.x)}</p></div></li>`;
   }).join('');
-  /* highway status, road by road (plus the optional Revelstoke leg) */
-  const keys = P.segs.concat('h1e');
+  /* highway status, road by road */
+  const keys = P.segs;
   $('roadOut').innerHTML = keys.map(k => { const l = (live.segs && live.segs[k]) || []; return `<div class="pbseg${l.some(i => i.lvl === 'severe') ? ' closed' : ''}"><h4>${esc(segName(k))}</h4>${altChip([k])}${l.length ? `<p>${l.map(evLine).join('<br><br>')}</p>` : ''}</div>`; }).join('') + '<p class="note">From DriveBC Open511. Check the <a href="https://www.drivebc.ca/">DriveBC map</a> before you set off: in a big storm, several passes can close at once.</p>';
   $('roadSum').textContent = !live.t ? 'No live road check yet' : !me.checked ? 'Some roads not checked in the last update' : me.sev.length ? `Closed or major problem: ${[...new Set(P.segs.filter(k => ((live.segs && live.segs[k]) || []).some(i => i.lvl === 'severe')).map(segName))].join(', ')}` : me.cau.length ? `${me.cau.length} caution${me.cau.length > 1 ? 's' : ''} on this route` : 'No problems reported on this route';
   $('roadFold').classList.toggle('warn', !!(me && me.sev.length));
@@ -1830,10 +1769,8 @@ $('planPick').addEventListener('click', e => { const b = e.target.closest('[data
 const planAlerts = k => {
   const P = PLANS[k], out = [];
   if (roadsChecked(k)) P.segs.forEach(s => ((live.segs && live.segs[s]) || []).forEach(i => { if (i.lvl === 'severe' || i.lvl === 'caution') out.push({id: i.id, lvl: i.lvl, where: segName(s), text: i.text}); }));
-  ((live.segs && live.segs.h1e) || []).forEach(i => { if (i.lvl === 'severe') out.push({id: i.id, lvl: 'caution', where: segName('h1e'), text: i.text}); });
   planWarns(k).forEach(w => out.push({id: 'eccc:' + w.name + '|' + w.where, lvl: w.lvl, where: w.where, text: (w.name || 'Weather alert') + ': ' + w.text}));
-  allWarns().filter(w => REVY.test(w.where || '') && !P.re.test(w.where || '')).forEach(w => out.push({id: 'eccc:' + w.name + '|' + w.where, lvl: 'caution', where: w.where + ' (Revelstoke day trip)', text: (w.name || 'Weather alert') + ': ' + w.text}));
-  (live.alerts || []).filter(a => /^snowc?:/.test(a.id) && (P.wx.includes(a.where) || a.where === 'Revelstoke')).forEach(a => out.push(a));
+  (live.alerts || []).filter(a => /^snowc?:/.test(a.id) && (P.wx.includes(a.where))).forEach(a => out.push(a));
   return out;
 };
 
