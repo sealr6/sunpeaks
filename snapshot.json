@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-25 20:20 -07:00",
-    "fetched_at_utc":  "2026-12-26T03:20:07Z",
+    "fetched_at_local":  "2026-12-25 20:30 -07:00",
+    "fetched_at_utc":  "2026-12-26T03:30:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1528,8 +1528,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 5 BOTH",
-                               "description":  "Compact snow, Snowing and Slushy with slippery sections between Exit 202: Portia (11 miles south of Great Bear Snowshed) and Exit 228: Coquihalla Lakes Road (9 miles north of Coquihalla Summit). Last update: December 25th, 2026 at 3:54pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-25T15:54:19-07:00",
+                               "description":  "Slippery sections between Exit 202: Portia (11 miles south of Great Bear Snowshed) and Exit 228: Coquihalla Lakes Road (9 miles north of Coquihalla Summit). Last update: December 25th, 2026 at 8:26pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T20:26:01-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-15T12:04/"
@@ -1723,8 +1723,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 5 BOTH",
-                               "description":  "Compact snow, Snowing and Slushy with slippery sections between Exit 228: Coquihalla Lakes Road (9 miles north of Coquihalla Summit) and Exit 256: Coldwater Road (29 miles south of Merritt). Last update: December 25th, 2026 at 3:54pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-25T15:54:21-07:00",
+                               "description":  "Slippery sections between Exit 228: Coquihalla Lakes Road (9 miles north of Coquihalla Summit) and Exit 256: Coldwater Road (29 miles south of Merritt). Last update: December 25th, 2026 at 8:26pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T20:26:01-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-16T03:51/"
