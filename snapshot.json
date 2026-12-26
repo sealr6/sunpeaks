@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-25 21:40 -07:00",
-    "fetched_at_utc":  "2026-12-26T04:40:07Z",
+    "fetched_at_local":  "2026-12-25 21:50 -07:00",
+    "fetched_at_utc":  "2026-12-26T04:50:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -718,8 +718,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Compact snow and Slushy with slippery sections between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 25th, 2026 at 3:40pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-25T15:40:44-07:00",
+                               "description":  "Compact snow, Slushy with slippery sections and Limited visibility with fog between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 25th, 2026 at 9:47pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T21:47:22-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-22T17:58/"
