@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 09:10 -07:00",
-    "fetched_at_utc":  "2026-12-26T16:10:06Z",
+    "fetched_at_local":  "2026-12-26 09:20 -07:00",
+    "fetched_at_utc":  "2026-12-26T16:20:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -773,19 +773,19 @@
                                "lonlat":  "-118.22212,49.100720000000003"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-109125",
-                               "event_type":  "CONSTRUCTION",
+                               "id":  "drivebc.ca/RIDE-112316",
+                               "event_type":  "INCIDENT",
                                "severity":  "MINOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Other Roads BOTH",
-                               "description":  "Utility work from 264 Street, In Langley - District and At 264 Street and 58 Avenue to Highway 13, At 48 Avenue. Starting 7:00 AM PCT on Tuesday December 1, 2026 until 7:00 AM PCT on Sunday January 31, 2027. All day, every day. Lane closures in both directions. Speed Limit restriction: 40 km/hr. Last update: December 16th, 2026 at 4:17pm PCT. Road widening to allow Hydro and Telus to perform relocation work. Lane shifts in place 24/7.",
-                               "updated":  "2026-12-16T16:17:18-07:00",
+                               "headline":  "INCIDENT",
+                               "roads":  "Highway 1 W",
+                               "description":  "Vehicle incident at Highway 1, 1st Avenue and In Vancouver. Reduced to one lane. Last update: December 26th, 2026 at 9:15am PCT. Next update: December 26th, 2026 at 10:00am PCT.",
+                               "updated":  "2026-12-26T09:15:58-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-01T14:00/2027-01-31T14:00"
+                                                                  "2026-12-26T16:15/"
                                                               ]
                                             },
-                               "lonlat":  "-122.49274,49.107509999999998"
+                               "lonlat":  "-123.02727,49.268970000000003"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112299",
@@ -1103,6 +1103,21 @@
                                "lonlat":  "-119.31984,50.826549999999997"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-110631",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 31 BOTH",
+                               "description":  "Compact snow, Slippery sections and Snowing between Goat Range Provincial Pk and Junction Highway 23 (Trout Lake). Last update: December 26th, 2026 at 6:47am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T06:47:12-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-13T11:58/"
+                                                              ]
+                                            },
+                               "lonlat":  "-117.27594000000001,50.51041"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-110948",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -1253,19 +1268,19 @@
                                "lonlat":  "-122.83917,50.851469999999999"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-110631",
-                               "event_type":  "ROAD_CONDITION",
+                               "id":  "drivebc.ca/RIDE-109125",
+                               "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 31 BOTH",
-                               "description":  "Compact snow, Slippery sections and Snowing between Goat Range Provincial Pk and Junction Highway 23 (Trout Lake). Last update: December 26th, 2026 at 6:47am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-26T06:47:12-07:00",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Other Roads BOTH",
+                               "description":  "Utility work from 264 Street, In Langley - District and At 264 Street and 58 Avenue to Highway 13, At 48 Avenue. Starting 7:00 AM PCT on Tuesday December 1, 2026 until 7:00 AM PCT on Sunday January 31, 2027. All day, every day. Lane closures in both directions. Speed Limit restriction: 40 km/hr. Last update: December 16th, 2026 at 4:17pm PCT. Road widening to allow Hydro and Telus to perform relocation work. Lane shifts in place 24/7.",
+                               "updated":  "2026-12-16T16:17:18-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-13T11:58/"
+                                                                  "2026-12-01T14:00/2027-01-31T14:00"
                                                               ]
                                             },
-                               "lonlat":  "-117.27594000000001,50.51041"
+                               "lonlat":  "-122.49274,49.107509999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-102538",
