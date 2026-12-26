@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 08:20 -07:00",
-    "fetched_at_utc":  "2026-12-26T15:20:06Z",
+    "fetched_at_local":  "2026-12-26 08:30 -07:00",
+    "fetched_at_utc":  "2026-12-26T15:30:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -193,8 +193,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Slushy with slippery sections and Compact snow between Perry River Bridge (25 miles east of Sicamous) and Three Valley Avalanche Gate (18 miles west of Revelstoke). Last update: December 26th, 2026 at 7:31am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-26T07:31:43-07:00",
+                               "description":  "Slushy with slippery sections between Perry River Bridge (25 miles east of Sicamous) and Three Valley Avalanche Gate (18 miles west of Revelstoke). Last update: December 26th, 2026 at 8:24am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T08:24:41-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T09:54/"
@@ -358,8 +358,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Slushy with slippery sections and Compact snow between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 26th, 2026 at 7:31am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-26T07:31:45-07:00",
+                               "description":  "Slushy with slippery sections between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 26th, 2026 at 8:24am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T08:24:41-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-22T17:58/"
@@ -683,6 +683,21 @@
                                "lonlat":  "-121.36178,49.361629999999998"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-111715",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 3 BOTH",
+                               "description":  "Compact snow and Slippery sections between Highway 3B and Columbia Avenue (Castlegar). Last update: December 26th, 2026 at 6:51am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T06:51:23-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-20T22:52/"
+                                                              ]
+                                            },
+                               "lonlat":  "-117.94139,49.261400000000002"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-109701",
                                "event_type":  "INCIDENT",
                                "severity":  "MINOR",
@@ -953,19 +968,19 @@
                                "lonlat":  "-121.96151999999999,50.769129999999997"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111715",
-                               "event_type":  "ROAD_CONDITION",
+                               "id":  "drivebc.ca/RIDE-101111",
+                               "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 3 BOTH",
-                               "description":  "Compact snow and Slippery sections between Highway 3B and Columbia Avenue (Castlegar). Last update: December 26th, 2026 at 6:51am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-26T06:51:23-07:00",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Highway 97 BOTH",
+                               "description":  "Construction work from Highway 97, 7km North of Summerland and Callan Rd to N Beach Rd. Starting 7:00 AM PDT on Tuesday September 8, 2026. From 6:30 AM to 5:00 PM PDT, weekdays. Speed Limit restriction: 70 km/h. Last update: December 18th, 2026 at 3:29pm PCT. Expect limited on-site activity  Dec 19 - Jan 4. Please obey all traffic signage and posted speed limits during this time. If motorists observe any suspicious activity around or in the work site, please contact the RCMP.",
+                               "updated":  "2026-12-18T15:29:18-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-20T22:52/"
+                                                                  "2026-09-08T14:00/"
                                                               ]
                                             },
-                               "lonlat":  "-117.94139,49.261400000000002"
+                               "lonlat":  "-119.69965000000001,49.656390000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111769",
@@ -1073,19 +1088,19 @@
                                "lonlat":  "-117.81578,49.078249999999997"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-110949",
-                               "event_type":  "ROAD_CONDITION",
+                               "id":  "drivebc.ca/RIDE-110416",
+                               "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 97C BOTH",
-                               "description":  "Slippery sections and Compact snow between Loon Lake Road (34 miles west of Pennask Summit) and Aspen Grove (23 miles east of Merritt). Last update: December 26th, 2026 at 6:52am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-26T06:52:17-07:00",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Road maintenance at Highway 1, Myers Frtg Rd. Starting 8:30 AM PCT on Wednesday December 16, 2026. From 8:30 AM to 5:30 PM PCT, Wednesday. Expect minor delays. Last update: December 16th, 2026 at 4:51pm PCT.",
+                               "updated":  "2026-12-16T16:51:17-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-15T12:04/"
+                                                                  "2026-12-16T15:30/"
                                                               ]
                                             },
-                               "lonlat":  "-120.46647,49.886319999999998"
+                               "lonlat":  "-119.31984,50.826549999999997"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-110948",
@@ -1208,6 +1223,21 @@
                                "lonlat":  "-121.82892,50.880879999999998"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-112294",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 97 BOTH",
+                               "description":  "Fog patches between Bridgeman Road (Summerland) and Drought Road (Peachland). Last update: December 26th, 2026 at 6:36am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T06:36:12-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-26T13:36/"
+                                                              ]
+                                            },
+                               "lonlat":  "-119.68259,49.633960000000002"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-111941",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -1266,21 +1296,6 @@
                                                               ]
                                             },
                                "lonlat":  "-121.79105,50.993600000000001"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-101111",
-                               "event_type":  "CONSTRUCTION",
-                               "severity":  "MINOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Highway 97 BOTH",
-                               "description":  "Construction work from Highway 97, 7km North of Summerland and Callan Rd to N Beach Rd. Starting 7:00 AM PDT on Tuesday September 8, 2026. From 6:30 AM to 5:00 PM PDT, weekdays. Speed Limit restriction: 70 km/h. Last update: December 18th, 2026 at 3:29pm PCT. Expect limited on-site activity  Dec 19 - Jan 4. Please obey all traffic signage and posted speed limits during this time. If motorists observe any suspicious activity around or in the work site, please contact the RCMP.",
-                               "updated":  "2026-12-18T15:29:18-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-09-08T14:00/"
-                                                              ]
-                                            },
-                               "lonlat":  "-119.69965000000001,49.656390000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111699",
@@ -1403,19 +1418,19 @@
                                "lonlat":  "-118.22393,49.000250000000001"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112294",
+                               "id":  "drivebc.ca/RIDE-110949",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 97 BOTH",
-                               "description":  "Fog patches between Bridgeman Road (Summerland) and Drought Road (Peachland). Last update: December 26th, 2026 at 6:36am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-26T06:36:12-07:00",
+                               "roads":  "Highway 97C BOTH",
+                               "description":  "Slippery sections and Compact snow between Loon Lake Road (34 miles west of Pennask Summit) and Aspen Grove (23 miles east of Merritt). Last update: December 26th, 2026 at 6:52am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T06:52:17-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-26T13:36/"
+                                                                  "2026-12-15T12:04/"
                                                               ]
                                             },
-                               "lonlat":  "-119.68259,49.633960000000002"
+                               "lonlat":  "-120.46647,49.886319999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111877",
@@ -1581,21 +1596,6 @@
                                                               ]
                                             },
                                "lonlat":  "-122.51437,49.109780000000001"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-110416",
-                               "event_type":  "CONSTRUCTION",
-                               "severity":  "MINOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Road maintenance at Highway 1, Myers Frtg Rd. Starting 8:30 AM PCT on Wednesday December 16, 2026. From 8:30 AM to 5:30 PM PCT, Wednesday. Expect minor delays. Last update: December 16th, 2026 at 4:51pm PCT.",
-                               "updated":  "2026-12-16T16:51:17-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-16T15:30/"
-                                                              ]
-                                            },
-                               "lonlat":  "-119.31984,50.826549999999997"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112300",
