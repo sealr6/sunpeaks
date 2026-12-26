@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 05:50 -07:00",
-    "fetched_at_utc":  "2026-12-26T12:50:07Z",
+    "fetched_at_local":  "2026-12-26 06:00 -07:00",
+    "fetched_at_utc":  "2026-12-26T13:00:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1649,16 +1649,16 @@
                   ],
     "snow_next_12h_cm":  {
                              "Coquihalla Summit":  {
-                                                       "total_cm":  0.9,
-                                                       "min_temp_c":  -9.5
+                                                       "total_cm":  2.2,
+                                                       "min_temp_c":  -8.9
                                                    },
                              "Merritt":  {
                                              "total_cm":  0,
-                                             "min_temp_c":  -4.1
+                                             "min_temp_c":  -3.4
                                          },
                              "Kamloops":  {
                                               "total_cm":  0,
-                                              "min_temp_c":  0
+                                              "min_temp_c":  0.4
                                           },
                              "Sun Peaks":  {
                                                "total_cm":  1.2,
@@ -1678,11 +1678,11 @@
                                              },
                              "Whistler":  {
                                               "total_cm":  0.8,
-                                              "min_temp_c":  -2
+                                              "min_temp_c":  -1.4
                                           },
                              "Duffey Lake summit":  {
-                                                        "total_cm":  6.1,
-                                                        "min_temp_c":  -9.1
+                                                        "total_cm":  7,
+                                                        "min_temp_c":  -8.8
                                                     },
                              "Lillooet":  {
                                               "total_cm":  0,
