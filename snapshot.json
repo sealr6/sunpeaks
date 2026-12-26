@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 12:30 -07:00",
-    "fetched_at_utc":  "2026-12-26T19:30:06Z",
+    "fetched_at_local":  "2026-12-26 12:40 -07:00",
+    "fetched_at_utc":  "2026-12-26T19:40:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1858,14 +1858,14 @@
                                "severity":  "MAJOR",
                                "headline":  "INCIDENT",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Vehicle incident from Highway 1, In Revelstoke. Assessment in progress. Watch for traffic control. Last update: December 26th, 2026 at 11:59am PCT. Next update: December 26th, 2026 at 1:00pm PCT. Vehicle incident. Please watch for traffic control and slow down.",
-                               "updated":  "2026-12-26T11:59:22-07:00",
+                               "description":  "Vehicle incident from Highway 1, In Revelstoke. Assessment in progress. Watch for traffic control. Last update: December 26th, 2026 at 12:37pm PCT. Next update: December 26th, 2026 at 1:00pm PCT. Vehicle incident. Please watch for traffic control and slow down.",
+                               "updated":  "2026-12-26T12:37:36-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-26T18:55/"
                                                               ]
                                             },
-                               "lonlat":  "-118.15321,50.9925"
+                               "lonlat":  "-118.15752999999999,50.994030000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112311",
