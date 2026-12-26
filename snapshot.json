@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 04:40 -07:00",
-    "fetched_at_utc":  "2026-12-26T11:40:07Z",
+    "fetched_at_local":  "2026-12-26 04:50 -07:00",
+    "fetched_at_utc":  "2026-12-26T11:50:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -488,19 +488,19 @@
                                "lonlat":  "-122.33837,49.038260000000001"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111939",
+                               "id":  "drivebc.ca/RIDE-112262",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 97C BOTH",
-                               "description":  "Slippery sections and Fog patches between Highland Valley Copper Mine and the end of Highway 97C (Ashcroft). Last update: December 25th, 2026 at 4:04pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-25T16:04:03-07:00",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Fog patches and Slippery sections between Waverly Park Frtg (15 miles east of Chase) and Bernie Road (8 miles west of Sicamous). Last update: December 25th, 2026 at 4:15pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T16:15:07-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-22T13:58/"
+                                                                  "2026-12-25T23:15/"
                                                               ]
                                             },
-                               "lonlat":  "-121.00313,50.47878"
+                               "lonlat":  "-119.51033,50.889000000000003"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111967",
@@ -523,8 +523,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 99 BOTH",
-                               "description":  "Slippery sections and Compact snow between Seton Lake Road and Hat Creek Road (50 miles north of Lillooet). Last update: December 25th, 2026 at 4:07pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-25T16:07:12-07:00",
+                               "description":  "Slippery sections, Compact snow and Fog patches between Seton Lake Road and Hat Creek Road (50 miles north of Lillooet). Last update: December 26th, 2026 at 4:43am PCT. Next update: December 26th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-26T04:43:51-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-25T01:00/"
@@ -623,34 +623,34 @@
                                "lonlat":  "-121.4526,49.799959999999999"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111460",
+                               "id":  "drivebc.ca/RIDE-112174",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 6 NS BOTH",
-                               "description":  "Slippery sections and Compact snow between 7th Avenue (near New Denver) and Gravel Pit Road (2 miles south of Slocan). Last update: December 25th, 2026 at 8:36pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-25T20:36:45-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-18T13:42/"
-                                                              ]
-                                            },
-                               "lonlat":  "-117.37214,49.99147"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-112176",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 97 BOTH",
-                               "description":  "Slippery sections and Fog patches between Loon Lake Road (17 miles south of Clinton) and Cariboo Highway (Clinton). Last update: December 25th, 2026 at 4:04pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-25T16:04:37-07:00",
+                               "roads":  "Highway 12 BOTH",
+                               "description":  "Slippery sections and Fog patches between Six Mile Road (27 miles north of Lytton) and the end of Highway 12 (Lillooet). Last update: December 26th, 2026 at 4:43am PCT. Next update: December 26th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-26T04:43:10-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-24T14:26/"
                                                               ]
                                             },
-                               "lonlat":  "-121.45913,50.967570000000002"
+                               "lonlat":  "-121.68210999999999,50.445459999999997"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-111347",
+                               "event_type":  "CONSTRUCTION",
+                               "severity":  "MINOR",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Highway 1 S",
+                               "description":  "Road maintenance from Highway 1, In Revelstoke and Victoria Rd to In Revelstoke and At Alpine Lane W. Starting 8:00 AM PCT on Wednesday January 13, 2027 until 5:00 PM PCT on Thursday January 14, 2027. From 8:00 AM to 5:00 PM PCT, Wednesday and Thursday. Right lane closed. Last update: December 17th, 2026 at 2:10pm PCT.",
+                               "updated":  "2026-12-17T14:10:31-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2027-01-13T15:00/2027-01-15T00:00"
+                                                              ]
+                                            },
+                               "lonlat":  "-118.21581999999999,51.009439999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111713",
@@ -696,21 +696,6 @@
                                                               ]
                                             },
                                "lonlat":  "-121.36178,49.361629999999998"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-112262",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Fog patches and Slippery sections between Waverly Park Frtg (15 miles east of Chase) and Bernie Road (8 miles west of Sicamous). Last update: December 25th, 2026 at 4:15pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-25T16:15:07-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-25T23:15/"
-                                                              ]
-                                            },
-                               "lonlat":  "-119.51033,50.889000000000003"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111957",
@@ -1288,8 +1273,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Road 40 BOTH",
-                               "description":  "Compact snow and Slippery sections between Haylmore Avenue and Michelmoon Forest Service Road (42 to 99 miles west of Lillooet). Last update: December 25th, 2026 at 4:06pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-25T16:06:52-07:00",
+                               "description":  "Compact snow and Slippery sections between Haylmore Avenue and Michelmoon Forest Service Road (42 to 99 miles west of Lillooet). Last update: December 26th, 2026 at 4:42am PCT. Next update: December 26th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-26T04:42:12-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-22T14:01/"
@@ -1378,8 +1363,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 99 BOTH",
-                               "description":  "Compact snow and Slippery sections between Lil\u0027wat Place (38 miles south of Lillooet) and Seton Lake Road (Lillooet). Last update: December 25th, 2026 at 4:06pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-25T16:06:53-07:00",
+                               "description":  "Slippery sections, Compact snow and Fog patches between Lil\u0027wat Place (38 miles south of Lillooet) and Seton Lake Road (Lillooet). Last update: December 26th, 2026 at 4:43am PCT. Next update: December 26th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-26T04:43:52-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-24T00:22/"
@@ -1508,36 +1493,6 @@
                                "lonlat":  "-120.56189000000001,49.238869999999999"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112174",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 12 BOTH",
-                               "description":  "Compact snow and Slippery sections between Six Mile Road (27 miles north of Lytton) and the end of Highway 12 (Lillooet). Last update: December 25th, 2026 at 4:06pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-25T16:06:52-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-24T14:26/"
-                                                              ]
-                                            },
-                               "lonlat":  "-121.68210999999999,50.445459999999997"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-112246",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 97 BOTH",
-                               "description":  "Fog patches and Slippery sections between Monte Creek (Cache Creek) and Loon Lake Road (17 miles south of Clinton). Last update: December 25th, 2026 at 4:05pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-25T16:05:27-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-25T14:00/"
-                                                              ]
-                                            },
-                               "lonlat":  "-121.32538,50.80883"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-112100",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -1568,19 +1523,19 @@
                                "lonlat":  "-121.35911,50.4133"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111347",
-                               "event_type":  "CONSTRUCTION",
+                               "id":  "drivebc.ca/RIDE-111460",
+                               "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Highway 1 S",
-                               "description":  "Road maintenance from Highway 1, In Revelstoke and Victoria Rd to In Revelstoke and At Alpine Lane W. Starting 8:00 AM PCT on Wednesday January 13, 2027 until 5:00 PM PCT on Thursday January 14, 2027. From 8:00 AM to 5:00 PM PCT, Wednesday and Thursday. Right lane closed. Last update: December 17th, 2026 at 2:10pm PCT.",
-                               "updated":  "2026-12-17T14:10:31-07:00",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 6 NS BOTH",
+                               "description":  "Slippery sections and Compact snow between 7th Avenue (near New Denver) and Gravel Pit Road (2 miles south of Slocan). Last update: December 25th, 2026 at 8:36pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T20:36:45-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2027-01-13T15:00/2027-01-15T00:00"
+                                                                  "2026-12-18T13:42/"
                                                               ]
                                             },
-                               "lonlat":  "-118.21581999999999,51.009439999999998"
+                               "lonlat":  "-117.37214,49.99147"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112056",
@@ -1708,8 +1663,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Road 40 BOTH",
-                               "description":  "Compact snow and Slippery sections between Mission Mountain Road (42 miles west of Lillooet) and Moha Road (Lillooet). Last update: December 25th, 2026 at 4:06pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-25T16:06:51-07:00",
+                               "description":  "Slippery sections and Fog patches between Mission Mountain Road (42 miles west of Lillooet) and Moha Road (Lillooet). Last update: December 26th, 2026 at 4:42am PCT. Next update: December 26th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-26T04:42:58-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-25T01:02/"
