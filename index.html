@@ -253,6 +253,7 @@ details.fold2>summary{font-weight:600;font-size:15px;color:var(--teal)}
 .tag.loc{font-weight:600}
 .row{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin-top:auto;padding-top:6px}
 .row label{display:flex;align-items:center;gap:6px;min-height:44px;font-size:15px;cursor:pointer}
+.colist{list-style:none;padding:0;margin:6px 0 10px}.colist li{border-top:1px solid var(--line)}.colist label{display:flex;gap:10px;align-items:flex-start;padding:10px 0;min-height:44px;cursor:pointer;font-size:15px}.colist input{width:20px;height:20px;margin-top:2px;flex:none}.colist b{display:block}.colist label.done span{opacity:.5;text-decoration:line-through}
 .row input{width:20px;height:20px;accent-color:var(--teal)}
 .empty{color:var(--mute)}
 .wx{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
@@ -394,6 +395,12 @@ nav .s{display:none}
       <a id="stayDrive" href="https://www.google.com/maps/dir/?api=1&amp;origin=Vancouver%20BC&amp;destination=Woodhaven%20Sun%20Peaks%20BC&amp;travelmode=driving">Drive from Vancouver</a>
     </div>
   </div>
+  <details class="route fold" id="coFold">
+    <summary><h3>Check-out checklist · Dec 27, 10:00 AM</h3><span class="sumline" id="coSum"></span></summary>
+    <p class="note">From 3 Peaks Rentals' check-out note. Tap to tick; ticks stay on this phone.</p>
+    <ul class="colist" id="coList"></ul>
+    <button type="button" id="coReset">Clear ticks</button>
+  </details>
   <div id="pbPlan" hidden></div>
   <details class="route fold" id="route">
     <summary><h3>The drive, stop by stop</h3><span class="sumline" id="routeSum"></span></summary>
@@ -894,6 +901,29 @@ const drawSaved = () => {
   $('savedBox').innerHTML =`<div><div class="big">${b.length}</div><h3>Booked</h3>${ul(b,'Nothing booked yet.')}</div><div><div class="big">${s.length}</div><h3>Saved, not booked</h3>${ul(s,'Tick "Saved" on anything you like.')}</div><div><div class="big">${need.length}</div><h3>Saved but still needs booking</h3>${ul(need,'No open reservations.')}</div>`;
 };
 const drawAll = () => { drawActs(); drawSights(); drawTrails(); drawEats(); drawGros(); drawSaved(); };
+
+/* check-out checklist (from the 3 Peaks Rentals note) */
+const CO_ITEMS = [
+  ['dish', 'Dishes', 'Run dirty dishes through the dishwasher or wash them by hand. If there\'s time, put them away in their spots.'],
+  ['towel', 'Towels', 'Put used towels in the bathtub or shower. No need to wash them.'],
+  ['sofa', 'Sofa bed', 'Put the used sofa-bed bedding on the sofa (if we used it).'],
+  ['therm', 'Thermostat', 'Set the thermostat to 15°C (winter setting).'],
+  ['light', 'Lights', 'Switch off all lights.'],
+  ['lock', 'Windows & doors', 'Double-check every window and door is closed and locked.'],
+  ['trash', 'Garbage & recycling', 'Sort garbage and recycling, including bathroom bins, and leave them INSIDE by the front entrance. Never outside: wildlife.'],
+  ['clean', 'Tidy up', 'Leave the unit in respectable shape. A very dirty unit can mean an extra cleaning charge.'],
+  ['out', 'Out by 10:00 AM', 'Check out by 10:00 AM on Sun Dec 27.']
+];
+let coSt = {}; try { coSt = JSON.parse(localStorage.getItem('spCheckout') || '{}') || {}; } catch (e) {}
+const drawCO = () => {
+  $('coList').innerHTML = CO_ITEMS.map(([k, t, x]) => `<li><label class="${coSt[k] ? 'done' : ''}"><input type="checkbox" data-co="${k}" ${coSt[k] ? 'checked' : ''}><span><b>${t}</b>${esc(x)}</span></label></li>`).join('');
+  const n = CO_ITEMS.filter(i => coSt[i[0]]).length;
+  $('coSum').textContent = n === CO_ITEMS.length ? '✓ All done' : `${n} of ${CO_ITEMS.length} done`;
+};
+$('coList').addEventListener('change', e => { const k = e.target.dataset.co; if (!k) return; if (e.target.checked) coSt[k] = 1; else delete coSt[k]; try { localStorage.setItem('spCheckout', JSON.stringify(coSt)); } catch (er) {} drawCO(); });
+$('coReset').addEventListener('click', () => { coSt = {}; try { localStorage.removeItem('spCheckout'); } catch (er) {} drawCO(); });
+drawCO();
+if (new Date() >= new Date(2026, 11, 26)) $('coFold').open = true;
 
 document.addEventListener('change', e => {
   const t = e.target;
