@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 04:20 -07:00",
-    "fetched_at_utc":  "2026-12-26T11:20:07Z",
+    "fetched_at_local":  "2026-12-26 04:30 -07:00",
+    "fetched_at_utc":  "2026-12-26T11:30:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1888,10 +1888,18 @@
                       {
                           "name":  "wind warning",
                           "type":  "warning",
-                          "region":  "Sunshine Coast - Gibsons to Earls Cove",
+                          "region":  "Howe Sound",
                           "status":  "issued",
-                          "expires":  "2026-12-26T16:26:37.285Z",
-                          "text":  "Damaging winds are expected.\n\nWhat:\nSoutheasterly wind gusts ranging from 80-100 km/h.\n\nWhen:\nSaturday morning to early afternoon.\n\nWhere:\n- East Vancouver Island - Courtenay to Campbell River\n- East Vancouver Island - Nanoose Bay to Fanny Bay\n- Sunshine Coast\n\nAdditional information:\nA strong low pressure passing off the B.C. coast on Saturday will bring a period of strong southeasterly winds with gusts ranging from 80-100 km/h. The strong winds will intensify early Saturday morning and should ease to more moderate winds by early afternoon.\n\nLocal utility outages are possible. Disruptions to services and travel are possible.\n\nSecure loose objects.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
+                          "expires":  "2026-12-27T00:35:35.472Z",
+                          "text":  "Damaging winds are expected.\n\nWhat:\nNortherly outflow winds gusting 80-100 km/h changing to gusty southerly winds.\n\nWhen:\nToday.\n\nWhere:\nHowe Sound.\n\nAdditional information:\nA strong low pressure passing off the B.C. coast this morning will bring a period of strong winds to the region. Northerly outflow winds with gusts ranging from 80-100 km/h over southern sections of Howe sound this morning will change to southerly winds with gusts of 60-80 km/h late this morning. Gusty winds will ease in the afternoon.\n\nLocal utility outages are possible.\n\nBe prepared to adapt your driving for changing conditions.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
+                      },
+                      {
+                          "name":  "wind warning",
+                          "type":  "warning",
+                          "region":  "Sunshine Coast - Gibsons to Earls Cove",
+                          "status":  "continued",
+                          "expires":  "2026-12-27T01:37:13.585Z",
+                          "text":  "Damaging winds are expected.\n\nWhat:\nSoutheasterly wind gusts ranging from 80-100 km/h.\n\nWhen:\nNow to early afternoon.\n\nWhere:\n- East Vancouver Island - Courtenay to Campbell River\n- East Vancouver Island - Nanoose Bay to Fanny Bay\n- Sunshine Coast\n\nAdditional information:\nA strong low pressure passing off the B.C. coast on Saturday is bringing a period of strong southeasterly winds with gusts ranging from 80-100 km/h this morning. The strong winds should ease to more moderate winds by early afternoon.\n\nLocal utility outages are possible.\n\nSecure loose objects. Prepare for possible disruptions to transportation, services, and utilities.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
                       }
                   ],
     "snow_next_12h_cm":  {
