@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 01:50 -07:00",
-    "fetched_at_utc":  "2026-12-26T08:50:07Z",
+    "fetched_at_local":  "2026-12-26 02:00 -07:00",
+    "fetched_at_utc":  "2026-12-26T09:00:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1893,7 +1893,7 @@
                                               "min_temp_c":  -1.5
                                           },
                              "Sun Peaks":  {
-                                               "total_cm":  0.7,
+                                               "total_cm":  0.8,
                                                "min_temp_c":  -5.9
                                            },
                              "Boston Bar":  {
@@ -1913,7 +1913,7 @@
                                               "min_temp_c":  -2
                                           },
                              "Duffey Lake summit":  {
-                                                        "total_cm":  3.1,
+                                                        "total_cm":  3.7,
                                                         "min_temp_c":  -8.7
                                                     },
                              "Lillooet":  {
