@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-25 20:10 -07:00",
-    "fetched_at_utc":  "2026-12-26T03:10:07Z",
+    "fetched_at_local":  "2026-12-25 20:20 -07:00",
+    "fetched_at_utc":  "2026-12-26T03:20:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1348,8 +1348,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 23 BOTH",
-                               "description":  "Compact snow and Slippery sections between Junction Highway 1 and Downie Ck. Bridge (Revelstoke). Last update: December 25th, 2026 at 3:41pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-25T15:41:47-07:00",
+                               "description":  "Compact snow and Slushy with slippery sections between Junction Highway 1 and Downie Ck. Bridge (Revelstoke). Last update: December 25th, 2026 at 8:16pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T20:16:21-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-20T10:31/"
