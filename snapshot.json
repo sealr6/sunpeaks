@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-25 23:10 -07:00",
-    "fetched_at_utc":  "2026-12-26T06:10:07Z",
+    "fetched_at_local":  "2026-12-25 23:20 -07:00",
+    "fetched_at_utc":  "2026-12-26T06:20:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -458,19 +458,19 @@
                                "lonlat":  "-119.82857,49.259709999999998"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112168",
-                               "event_type":  "ROAD_CONDITION",
+                               "id":  "drivebc.ca/RIDE-103476",
+                               "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 7 BOTH",
-                               "description":  "Heavy rain between Brooks Road and Junction with Highway 9 (Kent). Last update: December 24th, 2026 at 7:08am PCT. Next update: December 25th, 2026 at 7:08am PCT.",
-                               "updated":  "2026-12-24T07:08:06-07:00",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Road construction from Highway 1, In Abbotsford and Mt. Lehman Interchange to At Fraser Highway West Underpass. Starting 9:00 PM PDT on Tuesday October 13, 2026 until 5:00 AM PCT on Thursday December 31, 2026. From 9:00 PM to 5:00 AM PDT the next day, Monday to Saturday. Lane closures in both directions. Watch for traffic control. Speed Limit restriction: 80km/hr. Last update: December 16th, 2026 at 4:22pm PCT.",
+                               "updated":  "2026-12-16T16:22:02-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-24T14:08/"
+                                                                  "2026-10-14T04:00/2026-12-31T12:00"
                                                               ]
                                             },
-                               "lonlat":  "-122.04147,49.201239999999999"
+                               "lonlat":  "-122.33837,49.038260000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111939",
@@ -621,21 +621,6 @@
                                                               ]
                                             },
                                "lonlat":  "-117.37214,49.99147"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-111878",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 3 BOTH",
-                               "description":  "Slushy with slippery sections between Saturday Creek and Whipsaw Creek Road (Princeton). Last update: December 25th, 2026 at 4:12pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-25T16:12:07-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-21T23:39/"
-                                                              ]
-                                            },
-                               "lonlat":  "-120.57325,49.315109999999997"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112176",
@@ -833,21 +818,6 @@
                                "lonlat":  "-122.98184000000001,50.103470000000002"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112169",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 7 BOTH",
-                               "description":  "Heavy rain between Junction with Highway 9 (Kent) and the end of Highway 7 (Lougheed Highway) (1 mile east of Hope). Last update: December 24th, 2026 at 7:08am PCT. Next update: December 25th, 2026 at 7:08am PCT.",
-                               "updated":  "2026-12-24T07:08:08-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-24T14:08/"
-                                                              ]
-                                            },
-                               "lonlat":  "-121.7666,49.240569999999998"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-101659",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -938,21 +908,6 @@
                                "lonlat":  "-117.71566,49.096910000000001"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-103476",
-                               "event_type":  "CONSTRUCTION",
-                               "severity":  "MINOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Road construction from Highway 1, In Abbotsford and Mt. Lehman Interchange to At Fraser Highway West Underpass. Starting 9:00 PM PDT on Tuesday October 13, 2026 until 5:00 AM PCT on Thursday December 31, 2026. From 9:00 PM to 5:00 AM PDT the next day, Monday to Saturday. Lane closures in both directions. Watch for traffic control. Speed Limit restriction: 80km/hr. Last update: December 16th, 2026 at 4:22pm PCT.",
-                               "updated":  "2026-12-16T16:22:02-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-10-14T04:00/2026-12-31T12:00"
-                                                              ]
-                                            },
-                               "lonlat":  "-122.33837,49.038260000000001"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-111714",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -983,19 +938,19 @@
                                "lonlat":  "-122.36631,50.385170000000002"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112171",
+                               "id":  "drivebc.ca/RIDE-111878",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 9 BOTH",
-                               "description":  "Heavy rain between Pioneer Avenue (Kent) and Esplanade Avenue (Harrison Hot Springs). Last update: December 24th, 2026 at 7:08am PCT. Next update: December 25th, 2026 at 7:08am PCT.",
-                               "updated":  "2026-12-24T07:08:11-07:00",
+                               "roads":  "Highway 3 BOTH",
+                               "description":  "Slushy with slippery sections between Saturday Creek and Whipsaw Creek Road (Princeton). Last update: December 25th, 2026 at 4:12pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-25T16:12:07-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-24T14:08/"
+                                                                  "2026-12-21T23:39/"
                                                               ]
                                             },
-                               "lonlat":  "-121.78307,49.247300000000003"
+                               "lonlat":  "-120.57325,49.315109999999997"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-106807",
@@ -1761,21 +1716,6 @@
                                                               ]
                                             },
                                "lonlat":  "-121.91683,49.307940000000002"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-112170",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 9 BOTH",
-                               "description":  "Heavy rain between the start of Highway 9 (4 miles south of Kent) and Hot Springs Road (Kent). Last update: December 24th, 2026 at 7:08am PCT. Next update: December 25th, 2026 at 7:08am PCT.",
-                               "updated":  "2026-12-24T07:08:09-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-24T14:08/"
-                                                              ]
-                                            },
-                               "lonlat":  "-121.76056,49.181100000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112040",
