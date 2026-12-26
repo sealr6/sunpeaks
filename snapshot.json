@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 10:20 -07:00",
-    "fetched_at_utc":  "2026-12-26T17:20:06Z",
+    "fetched_at_local":  "2026-12-26 10:30 -07:00",
+    "fetched_at_utc":  "2026-12-26T17:30:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -216,6 +216,21 @@
                                                               ]
                                             },
                                "lonlat":  "-122.94833151,49.189938980000001"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-110616",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 3 BOTH",
+                               "description":  "Compact snow and Slippery sections between East Lake Drive (15 miles east of Christina Lake) and Mannix Road (24 miles west of Castlegar). Last update: December 26th, 2026 at 6:51am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T06:51:21-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-13T11:52/"
+                                                              ]
+                                            },
+                               "lonlat":  "-118.11335,49.189410000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112310",
@@ -703,8 +718,8 @@
                                "severity":  "MAJOR",
                                "headline":  "INCIDENT",
                                "roads":  "Highway 1 W",
-                               "description":  "Vehicle incident at Highway 1, In Surrey and 2km East of 160 Street Underpass. Reduced to one lane. Expect delays. Last update: December 26th, 2026 at 10:04am PCT. Next update: December 26th, 2026 at 10:30am PCT.",
-                               "updated":  "2026-12-26T10:04:19-07:00",
+                               "description":  "Vehicle incident at Highway 1, In Surrey and 2km East of 160 Street Underpass. HOV lane closed. Expect delays. Last update: December 26th, 2026 at 10:27am PCT. Next update: December 26th, 2026 at 11:00am PCT.",
+                               "updated":  "2026-12-26T10:27:28-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-26T16:53/"
@@ -878,19 +893,19 @@
                                "lonlat":  "-118.40009000000001,50.05462"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-110616",
-                               "event_type":  "ROAD_CONDITION",
+                               "id":  "drivebc.ca/RIDE-110416",
+                               "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 3 BOTH",
-                               "description":  "Compact snow and Slippery sections between East Lake Drive (15 miles east of Christina Lake) and Mannix Road (24 miles west of Castlegar). Last update: December 26th, 2026 at 6:51am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-26T06:51:21-07:00",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Road maintenance at Highway 1, Myers Frtg Rd. Starting 8:30 AM PCT on Wednesday December 16, 2026. From 8:30 AM to 5:30 PM PCT, Wednesday. Expect minor delays. Last update: December 16th, 2026 at 4:51pm PCT.",
+                               "updated":  "2026-12-16T16:51:17-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-13T11:52/"
+                                                                  "2026-12-16T15:30/"
                                                               ]
                                             },
-                               "lonlat":  "-118.11335,49.189410000000002"
+                               "lonlat":  "-119.31984,50.826549999999997"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112017",
@@ -1133,19 +1148,19 @@
                                "lonlat":  "-117.81578,49.078249999999997"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-110416",
-                               "event_type":  "CONSTRUCTION",
+                               "id":  "drivebc.ca/RIDE-110949",
+                               "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Road maintenance at Highway 1, Myers Frtg Rd. Starting 8:30 AM PCT on Wednesday December 16, 2026. From 8:30 AM to 5:30 PM PCT, Wednesday. Expect minor delays. Last update: December 16th, 2026 at 4:51pm PCT.",
-                               "updated":  "2026-12-16T16:51:17-07:00",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 97C BOTH",
+                               "description":  "Slippery sections and Compact snow between Loon Lake Road (34 miles west of Pennask Summit) and Aspen Grove (23 miles east of Merritt). Last update: December 26th, 2026 at 6:52am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T06:52:17-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-16T15:30/"
+                                                                  "2026-12-15T12:04/"
                                                               ]
                                             },
-                               "lonlat":  "-119.31984,50.826549999999997"
+                               "lonlat":  "-120.46647,49.886319999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-110948",
@@ -1266,21 +1281,6 @@
                                                               ]
                                             },
                                "lonlat":  "-121.82892,50.880879999999998"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-112294",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 97 BOTH",
-                               "description":  "Fog patches between Bridgeman Road (Summerland) and Drought Road (Peachland). Last update: December 26th, 2026 at 6:36am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-26T06:36:12-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-26T13:36/"
-                                                              ]
-                                            },
-                               "lonlat":  "-119.68259,49.633960000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111941",
@@ -1463,19 +1463,19 @@
                                "lonlat":  "-118.22393,49.000250000000001"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-110949",
+                               "id":  "drivebc.ca/RIDE-112294",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 97C BOTH",
-                               "description":  "Slippery sections and Compact snow between Loon Lake Road (34 miles west of Pennask Summit) and Aspen Grove (23 miles east of Merritt). Last update: December 26th, 2026 at 6:52am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-26T06:52:17-07:00",
+                               "roads":  "Highway 97 BOTH",
+                               "description":  "Fog patches between Bridgeman Road (Summerland) and Drought Road (Peachland). Last update: December 26th, 2026 at 6:36am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T06:36:12-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-15T12:04/"
+                                                                  "2026-12-26T13:36/"
                                                               ]
                                             },
-                               "lonlat":  "-120.46647,49.886319999999998"
+                               "lonlat":  "-119.68259,49.633960000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111877",
