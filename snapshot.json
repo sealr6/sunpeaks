@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 06:30 -07:00",
-    "fetched_at_utc":  "2026-12-26T13:30:07Z",
+    "fetched_at_local":  "2026-12-26 06:40 -07:00",
+    "fetched_at_utc":  "2026-12-26T13:40:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -36,6 +36,21 @@
                                                               ]
                                             },
                                "lonlat":  "-122.73484000000001,49.138100000000001"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-111993",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 97C BOTH",
+                               "description":  "Compact snow, Slippery sections and Limited visibility with fog between Junction Highway 97 (West Kelowna) and Brenda Mine Road (10 miles east of Pennask Summit). Last update: December 26th, 2026 at 6:37am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T06:37:11-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-23T00:32/"
+                                                              ]
+                                            },
+                               "lonlat":  "-119.66388999999999,49.805889999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111407",
@@ -98,21 +113,6 @@
                                "lonlat":  "-122.22484,50.736229999999999"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111762",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 41 BOTH",
-                               "description":  "Compact snow and Slippery sections between US Border (British Columbia and USA Border) and Junction Highway 3 (Grand Forks). Last update: December 26th, 2026 at 4:19am PST. Next update: December 26th, 2026 at 6:00am PST.",
-                               "updated":  "2026-12-26T05:19:59-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-21T04:01/"
-                                                              ]
-                                            },
-                               "lonlat":  "-118.50308,48.999870000000001"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-102273",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -158,19 +158,19 @@
                                "lonlat":  "-120.50493,49.458289999999998"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111994",
+                               "id":  "drivebc.ca/RIDE-111778",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 97C BOTH",
-                               "description":  "Compact snow, Slippery sections and Limited visibility with fog between Trepanier Road and Pennask Summit (Pennask Summit). Last update: December 26th, 2026 at 5:05am PCT. Next update: December 26th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-26T05:05:37-07:00",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Slushy with slippery sections and Compact snow between Perry River Bridge (25 miles east of Sicamous) and Three Valley Avalanche Gate (18 miles west of Revelstoke). Last update: December 26th, 2026 at 4:57am PCT. Next update: December 26th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-26T04:57:45-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-23T00:32/"
+                                                                  "2026-12-21T09:54/"
                                                               ]
                                             },
-                               "lonlat":  "-119.93401,49.869349999999997"
+                               "lonlat":  "-118.69207,50.996569999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-100077",
@@ -233,19 +233,19 @@
                                "lonlat":  "-122.33817000000001,49.038150000000002"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111778",
+                               "id":  "drivebc.ca/RIDE-112263",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Slushy with slippery sections and Compact snow between Perry River Bridge (25 miles east of Sicamous) and Three Valley Avalanche Gate (18 miles west of Revelstoke). Last update: December 26th, 2026 at 4:57am PCT. Next update: December 26th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-26T04:57:45-07:00",
+                               "roads":  "Highway 97B BOTH",
+                               "description":  "Slippery sections between Black Road and the end of Highway 97B (Salmon Arm). Last update: December 26th, 2026 at 6:30am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T06:30:51-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-21T09:54/"
+                                                                  "2026-12-25T23:15/"
                                                               ]
                                             },
-                               "lonlat":  "-118.69207,50.996569999999998"
+                               "lonlat":  "-119.21083,50.664029999999997"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-109768",
@@ -383,6 +383,21 @@
                                "lonlat":  "-121.44852,49.370690000000003"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-112293",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 6 EW BOTH",
+                               "description":  "Slippery sections between Gibson Road (6 miles east of Lumby) and North Fork Road (Cherryville). Last update: December 26th, 2026 at 6:33am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T06:33:31-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-26T13:33/"
+                                                              ]
+                                            },
+                               "lonlat":  "-118.87271,50.251739999999998"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-111856",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -418,8 +433,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 6 EW BOTH",
-                               "description":  "Compact snow and Slippery sections between North Fork Road (Cherryville) and Monashee Summit (Monashee Summit). Last update: December 26th, 2026 at 5:10am PCT. Next update: December 26th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-26T05:10:19-07:00",
+                               "description":  "Compact snow and Slippery sections between North Fork Road (Cherryville) and Monashee Summit (Monashee Summit). Last update: December 26th, 2026 at 6:33am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T06:33:43-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-25T23:14/"
@@ -463,8 +478,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Slippery sections between Waverly Park Frtg (15 miles east of Chase) and Bernie Road (8 miles west of Sicamous). Last update: December 26th, 2026 at 5:09am PCT. Next update: December 26th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-26T05:09:11-07:00",
+                               "description":  "Slippery sections between Waverly Park Frtg (15 miles east of Chase) and Bernie Road (8 miles west of Sicamous). Last update: December 26th, 2026 at 6:31am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T06:31:42-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-25T23:15/"
@@ -473,19 +488,19 @@
                                "lonlat":  "-119.51033,50.889000000000003"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111993",
-                               "event_type":  "ROAD_CONDITION",
+                               "id":  "drivebc.ca/RIDE-111967",
+                               "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 97C BOTH",
-                               "description":  "Compact snow, Slippery sections and Limited visibility with fog between Junction Highway 97 (West Kelowna) and Brenda Mine Road (10 miles east of Pennask Summit). Last update: December 26th, 2026 at 5:05am PCT. Next update: December 26th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-26T05:05:38-07:00",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Highway 7 BOTH",
+                               "description":  "Utility work from Highway 7, In Kent and At Ruby-Lougheed Creek Forest Service Road to 245m Northeast of Garnet Creek Forest Service Road (Access to Ruby Creek Pit Road). Starting 9:00 AM PCT on Tuesday January 5, 2027 until 3:00 PM PCT on Saturday January 9, 2027. From 9:00 AM to 3:00 PM PCT, Monday to Saturday. Single lane alternating traffic. Watch for traffic control. Last update: December 22nd, 2026 at 3:23pm PCT.",
+                               "updated":  "2026-12-22T15:23:56-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-23T00:32/"
+                                                                  "2027-01-05T16:00/2027-01-09T22:00"
                                                               ]
                                             },
-                               "lonlat":  "-119.66388999999999,49.805889999999998"
+                               "lonlat":  "-121.61995,49.345390000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112209",
@@ -1103,6 +1118,21 @@
                                "lonlat":  "-120.6396,50.313760000000002"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-112295",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 97 BOTH",
+                               "description":  "Fog patches between Drought Road (Peachland) and William R Bennett Bridge (Kelowna). Last update: December 26th, 2026 at 6:36am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T06:36:30-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-26T13:36/"
+                                                              ]
+                                            },
+                               "lonlat":  "-119.67368,49.800359999999998"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-112058",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MAJOR",
@@ -1146,21 +1176,6 @@
                                                               ]
                                             },
                                "lonlat":  "-121.82892,50.880879999999998"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-111967",
-                               "event_type":  "CONSTRUCTION",
-                               "severity":  "MINOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Highway 7 BOTH",
-                               "description":  "Utility work from Highway 7, In Kent and At Ruby-Lougheed Creek Forest Service Road to 245m Northeast of Garnet Creek Forest Service Road (Access to Ruby Creek Pit Road). Starting 9:00 AM PCT on Tuesday January 5, 2027 until 3:00 PM PCT on Saturday January 9, 2027. From 9:00 AM to 3:00 PM PCT, Monday to Saturday. Single lane alternating traffic. Watch for traffic control. Last update: December 22nd, 2026 at 3:23pm PCT.",
-                               "updated":  "2026-12-22T15:23:56-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2027-01-05T16:00/2027-01-09T22:00"
-                                                              ]
-                                            },
-                               "lonlat":  "-121.61995,49.345390000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111941",
@@ -1433,6 +1448,21 @@
                                "lonlat":  "-121.19942,49.50564"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-111994",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 97C BOTH",
+                               "description":  "Compact snow, Slippery sections and Limited visibility with fog between Trepanier Road and Pennask Summit (Pennask Summit). Last update: December 26th, 2026 at 6:36am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T06:36:59-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-23T00:32/"
+                                                              ]
+                                            },
+                               "lonlat":  "-119.93401,49.869349999999997"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-105348",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -1568,19 +1598,34 @@
                                "lonlat":  "-120.63346,49.749079999999999"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112263",
+                               "id":  "drivebc.ca/RIDE-112294",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 97B BOTH",
-                               "description":  "Slippery sections between Black Road and the end of Highway 97B (Salmon Arm). Last update: December 26th, 2026 at 5:09am PCT. Next update: December 26th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-26T05:09:35-07:00",
+                               "roads":  "Highway 97 BOTH",
+                               "description":  "Fog patches between Bridgeman Road (Summerland) and Drought Road (Peachland). Last update: December 26th, 2026 at 6:36am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T06:36:12-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-25T23:15/"
+                                                                  "2026-12-26T13:36/"
                                                               ]
                                             },
-                               "lonlat":  "-119.21083,50.664029999999997"
+                               "lonlat":  "-119.68259,49.633960000000002"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-111762",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 41 BOTH",
+                               "description":  "Compact snow and Slippery sections between US Border (British Columbia and USA Border) and Junction Highway 3 (Grand Forks). Last update: December 26th, 2026 at 4:19am PST. Next update: December 26th, 2026 at 6:00am PST.",
+                               "updated":  "2026-12-26T05:19:59-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-21T04:01/"
+                                                              ]
+                                            },
+                               "lonlat":  "-118.50308,48.999870000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111091",
