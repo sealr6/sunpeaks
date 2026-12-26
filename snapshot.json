@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 02:30 -07:00",
-    "fetched_at_utc":  "2026-12-26T09:30:07Z",
+    "fetched_at_local":  "2026-12-26 02:40 -07:00",
+    "fetched_at_utc":  "2026-12-26T09:40:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -366,6 +366,21 @@
                                                               ]
                                             },
                                "lonlat":  "-121.47184325000001,49.362420909999997"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-112280",
+                               "event_type":  "INCIDENT",
+                               "severity":  "MINOR",
+                               "headline":  "INCIDENT",
+                               "roads":  "Highway 15 N",
+                               "description":  "Flooding at Highway 15, In Surrey. Lane blocked. Last update: December 26th, 2026 at 2:37am PCT. Next update: December 26th, 2026 at 3:30am PCT.",
+                               "updated":  "2026-12-26T02:37:15-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-26T09:37/"
+                                                              ]
+                                            },
+                               "lonlat":  "-122.73493000000001,49.126950000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111678",
