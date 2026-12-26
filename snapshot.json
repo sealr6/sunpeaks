@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-25 22:50 -07:00",
-    "fetched_at_utc":  "2026-12-26T05:50:07Z",
+    "fetched_at_local":  "2026-12-25 23:00 -07:00",
+    "fetched_at_utc":  "2026-12-26T06:00:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1953,7 +1953,7 @@
                                               "min_temp_c":  -1.5
                                           },
                              "Sun Peaks":  {
-                                               "total_cm":  0,
+                                               "total_cm":  0.1,
                                                "min_temp_c":  -5.9
                                            },
                              "Boston Bar":  {
@@ -1961,7 +1961,7 @@
                                                 "min_temp_c":  0
                                             },
                              "Lytton":  {
-                                            "total_cm":  0.1,
+                                            "total_cm":  1.4,
                                             "min_temp_c":  -2.9
                                         },
                              "Cache Creek":  {
@@ -1973,12 +1973,12 @@
                                               "min_temp_c":  -2
                                           },
                              "Duffey Lake summit":  {
-                                                        "total_cm":  0.3,
+                                                        "total_cm":  1.4,
                                                         "min_temp_c":  -8.7
                                                     },
                              "Lillooet":  {
                                               "total_cm":  0,
-                                              "min_temp_c":  -0.8
+                                              "min_temp_c":  -1.5
                                           }
                          }
 }
