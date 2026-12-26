@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 04:50 -07:00",
-    "fetched_at_utc":  "2026-12-26T11:50:07Z",
+    "fetched_at_local":  "2026-12-26 05:00 -07:00",
+    "fetched_at_utc":  "2026-12-26T12:00:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -193,8 +193,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Slushy with slippery sections and Compact snow between Perry River Bridge (25 miles east of Sicamous) and Three Valley Avalanche Gate (18 miles west of Revelstoke). Last update: December 26th, 2026 at 3:33am PCT. Next update: December 26th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-26T03:33:08-07:00",
+                               "description":  "Slushy with slippery sections and Compact snow between Perry River Bridge (25 miles east of Sicamous) and Three Valley Avalanche Gate (18 miles west of Revelstoke). Last update: December 26th, 2026 at 4:57am PCT. Next update: December 26th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-26T04:57:45-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T09:54/"
@@ -703,8 +703,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Slushy with slippery sections and Compact snow between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 26th, 2026 at 3:33am PCT. Next update: December 26th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-26T03:33:09-07:00",
+                               "description":  "Slushy with slippery sections and Compact snow between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 26th, 2026 at 4:57am PCT. Next update: December 26th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-26T04:57:48-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-22T17:58/"
@@ -733,8 +733,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Compact snow and Slushy with slippery sections between Victoria Road W (Revelstoke) and Albert Canyon Chain Up Area (3 miles east of East Boundary of Mount Revelstoke National Park). Last update: December 25th, 2026 at 8:29pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-25T20:29:31-07:00",
+                               "description":  "Compact snow and Slushy with slippery sections between Victoria Road W (Revelstoke) and Albert Canyon Chain Up Area (3 miles east of East Boundary of Mount Revelstoke National Park). Last update: December 26th, 2026 at 4:57am PCT. Next update: December 26th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-26T04:57:51-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T09:55/"
@@ -1378,8 +1378,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 23 BOTH",
-                               "description":  "Compact snow and Slippery sections between Junction Highway 31 and Junction Highway 1 (Revelstoke). Last update: December 25th, 2026 at 5:08pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-25T17:08:19-07:00",
+                               "description":  "Compact snow and Slippery sections between Junction Highway 31 and Junction Highway 1 (Revelstoke). Last update: December 26th, 2026 at 4:58am PCT. Next update: December 26th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-26T04:58:19-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-20T10:31/"
@@ -1408,8 +1408,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 23 BOTH",
-                               "description":  "Compact snow and Slushy with slippery sections between Junction Highway 1 and Downie Ck. Bridge (Revelstoke). Last update: December 25th, 2026 at 8:16pm PCT. Next update: December 26th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-25T20:16:21-07:00",
+                               "description":  "Compact snow and Slushy with slippery sections between Junction Highway 1 and Downie Ck. Bridge (Revelstoke). Last update: December 26th, 2026 at 4:58am PCT. Next update: December 26th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-26T04:58:23-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-20T10:31/"
@@ -1828,17 +1828,17 @@
                           "name":  "blowing snow advisory",
                           "type":  "advisory",
                           "region":  "Coquihalla Highway - Merritt to Kamloops",
-                          "status":  "issued",
-                          "expires":  "2026-12-26T15:12:49.870Z",
-                          "text":  "Poor visibility in blowing snow is expected.\n\nWhen:\nSaturday afternoon.\n\nWhere:\n- Okanagan Connector\n- Coquihalla Highway from Merritt to Kamloops\n\nAdditional information:\nStrong winds from a low pressure system off the B.C. coast combined with some fresh snowfall could lead to near-zero visibility in blowing snow along exposed sections of the Okanagan Connector and the Coquihalla Highway from Merritt to Kamloops. Winds and blowing snow will subside on Saturday evening.\n\nTravel will likely be hazardous in some locations.\n\nWeather in the mountains can change suddenly resulting in hazardous driving conditions.\n\nThe site https://shiftintowinter.ca/ reminds drivers to know before you go. Adjust to winter driving behaviour and use winter tires and chains.\n\nBlowing snow advisories are issued when widespread poor visibility in blowing snow is expected.\n\nRoad conditions are available at https://www.drivebc.ca/.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
+                          "status":  "continued",
+                          "expires":  "2026-12-27T03:55:08.156Z",
+                          "text":  "What:\n- Poor visibility in blowing snow.\n- Strong crosswinds.\n\nWhen:\nToday.\n\nWhere:\n- Okanagan Connector\n- Coquihalla Highway from Merritt to Kamloops\n\nAdditional information:\nStrong winds from a low pressure system off the B.C. coast combined with some fresh snowfall could lead to near-zero visibility in blowing snow along exposed sections of the Okanagan Connector and the Coquihalla Highway from Merritt to Kamloops. In addition, high sided vehicles may experience areas of moderate to strong crosswinds. Winds and blowing snow will subside on this evening.\n\nTravel will likely be hazardous in some locations.\n\nWeather in the mountains can change suddenly resulting in hazardous driving conditions.\n\nThe site https://shiftintowinter.ca/ reminds drivers to know before you go. Adjust to winter driving behaviour and use winter tires and chains.\n\nBlowing snow advisories are issued when widespread poor visibility in blowing snow is expected.\n\nRoad conditions are available at https://www.drivebc.ca/.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
                       },
                       {
                           "name":  "blowing snow advisory",
                           "type":  "advisory",
                           "region":  "Okanagan Connector - Merritt to Kelowna",
-                          "status":  "issued",
-                          "expires":  "2026-12-26T15:12:49.870Z",
-                          "text":  "Poor visibility in blowing snow is expected.\n\nWhen:\nSaturday afternoon.\n\nWhere:\n- Okanagan Connector\n- Coquihalla Highway from Merritt to Kamloops\n\nAdditional information:\nStrong winds from a low pressure system off the B.C. coast combined with some fresh snowfall could lead to near-zero visibility in blowing snow along exposed sections of the Okanagan Connector and the Coquihalla Highway from Merritt to Kamloops. Winds and blowing snow will subside on Saturday evening.\n\nTravel will likely be hazardous in some locations.\n\nWeather in the mountains can change suddenly resulting in hazardous driving conditions.\n\nThe site https://shiftintowinter.ca/ reminds drivers to know before you go. Adjust to winter driving behaviour and use winter tires and chains.\n\nBlowing snow advisories are issued when widespread poor visibility in blowing snow is expected.\n\nRoad conditions are available at https://www.drivebc.ca/.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
+                          "status":  "continued",
+                          "expires":  "2026-12-27T03:55:08.156Z",
+                          "text":  "What:\n- Poor visibility in blowing snow.\n- Strong crosswinds.\n\nWhen:\nToday.\n\nWhere:\n- Okanagan Connector\n- Coquihalla Highway from Merritt to Kamloops\n\nAdditional information:\nStrong winds from a low pressure system off the B.C. coast combined with some fresh snowfall could lead to near-zero visibility in blowing snow along exposed sections of the Okanagan Connector and the Coquihalla Highway from Merritt to Kamloops. In addition, high sided vehicles may experience areas of moderate to strong crosswinds. Winds and blowing snow will subside on this evening.\n\nTravel will likely be hazardous in some locations.\n\nWeather in the mountains can change suddenly resulting in hazardous driving conditions.\n\nThe site https://shiftintowinter.ca/ reminds drivers to know before you go. Adjust to winter driving behaviour and use winter tires and chains.\n\nBlowing snow advisories are issued when widespread poor visibility in blowing snow is expected.\n\nRoad conditions are available at https://www.drivebc.ca/.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
                       },
                       {
                           "name":  "wind warning",
@@ -1859,16 +1859,16 @@
                   ],
     "snow_next_12h_cm":  {
                              "Coquihalla Summit":  {
-                                                       "total_cm":  0.4,
-                                                       "min_temp_c":  -11.1
+                                                       "total_cm":  0.9,
+                                                       "min_temp_c":  -9.5
                                                    },
                              "Merritt":  {
                                              "total_cm":  0,
-                                             "min_temp_c":  -4.5
+                                             "min_temp_c":  -4.1
                                          },
                              "Kamloops":  {
                                               "total_cm":  0,
-                                              "min_temp_c":  -0.3
+                                              "min_temp_c":  0
                                           },
                              "Sun Peaks":  {
                                                "total_cm":  1.2,
@@ -1876,7 +1876,7 @@
                                            },
                              "Boston Bar":  {
                                                 "total_cm":  0,
-                                                "min_temp_c":  -0.4
+                                                "min_temp_c":  0.5
                                             },
                              "Lytton":  {
                                             "total_cm":  2.7,
@@ -1888,11 +1888,11 @@
                                              },
                              "Whistler":  {
                                               "total_cm":  0.8,
-                                              "min_temp_c":  -2.5
+                                              "min_temp_c":  -2
                                           },
                              "Duffey Lake summit":  {
-                                                        "total_cm":  5.2,
-                                                        "min_temp_c":  -9.2
+                                                        "total_cm":  6.1,
+                                                        "min_temp_c":  -9.1
                                                     },
                              "Lillooet":  {
                                               "total_cm":  0,
