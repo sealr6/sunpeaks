@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 03:50 -07:00",
-    "fetched_at_utc":  "2026-12-26T10:50:07Z",
+    "fetched_at_local":  "2026-12-26 04:00 -07:00",
+    "fetched_at_utc":  "2026-12-26T11:00:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1063,8 +1063,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Compact snow, Slushy with slippery sections and Winter driving conditions between First Avalanche Gate (17 miles east of Hope) and Saturday Creek (3 miles west of Sunday Summit). Last update: December 25th, 2026 at 3:51pm PCT. Next update: December 26th, 2026 at 3:51pm PCT.",
-                               "updated":  "2026-12-25T15:51:50-07:00",
+                               "description":  "Compact snow and Slippery sections between First Avalanche Gate (17 miles east of Hope) and Saturday Creek (3 miles west of Sunday Summit). Last update: December 26th, 2026 at 3:57am PCT. Next update: December 27th, 2026 at 3:57am PCT.",
+                               "updated":  "2026-12-26T03:57:45-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-14T11:27/"
@@ -1896,8 +1896,8 @@
                   ],
     "snow_next_12h_cm":  {
                              "Coquihalla Summit":  {
-                                                       "total_cm":  0.2,
-                                                       "min_temp_c":  -11.5
+                                                       "total_cm":  0.4,
+                                                       "min_temp_c":  -11.1
                                                    },
                              "Merritt":  {
                                              "total_cm":  0,
@@ -1905,7 +1905,7 @@
                                          },
                              "Kamloops":  {
                                               "total_cm":  0,
-                                              "min_temp_c":  -0.6
+                                              "min_temp_c":  -0.3
                                           },
                              "Sun Peaks":  {
                                                "total_cm":  1.2,
@@ -1913,7 +1913,7 @@
                                            },
                              "Boston Bar":  {
                                                 "total_cm":  0,
-                                                "min_temp_c":  -0.7
+                                                "min_temp_c":  -0.4
                                             },
                              "Lytton":  {
                                             "total_cm":  2.7,
@@ -1928,7 +1928,7 @@
                                               "min_temp_c":  -2.5
                                           },
                              "Duffey Lake summit":  {
-                                                        "total_cm":  4.3,
+                                                        "total_cm":  5.2,
                                                         "min_temp_c":  -9.2
                                                     },
                              "Lillooet":  {
