@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 00:50 -07:00",
-    "fetched_at_utc":  "2026-12-26T07:50:07Z",
+    "fetched_at_local":  "2026-12-26 01:00 -07:00",
+    "fetched_at_utc":  "2026-12-26T08:00:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1881,7 +1881,7 @@
                   ],
     "snow_next_12h_cm":  {
                              "Coquihalla Summit":  {
-                                                       "total_cm":  0.1,
+                                                       "total_cm":  0.2,
                                                        "min_temp_c":  -11.8
                                                    },
                              "Merritt":  {
@@ -1893,7 +1893,7 @@
                                               "min_temp_c":  -1.5
                                           },
                              "Sun Peaks":  {
-                                               "total_cm":  0.4,
+                                               "total_cm":  0.7,
                                                "min_temp_c":  -5.9
                                            },
                              "Boston Bar":  {
@@ -1901,7 +1901,7 @@
                                                 "min_temp_c":  0
                                             },
                              "Lytton":  {
-                                            "total_cm":  2.8,
+                                            "total_cm":  3.7,
                                             "min_temp_c":  -2.9
                                         },
                              "Cache Creek":  {
@@ -1913,7 +1913,7 @@
                                               "min_temp_c":  -2
                                           },
                              "Duffey Lake summit":  {
-                                                        "total_cm":  2.4,
+                                                        "total_cm":  3.1,
                                                         "min_temp_c":  -8.7
                                                     },
                              "Lillooet":  {
