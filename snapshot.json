@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 13:40 -07:00",
-    "fetched_at_utc":  "2026-12-26T20:40:06Z",
+    "fetched_at_local":  "2026-12-26 13:50 -07:00",
+    "fetched_at_utc":  "2026-12-26T20:50:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1221,21 +1221,6 @@
                                                               ]
                                             },
                                "lonlat":  "-120.46647,49.886319999999998"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-112325",
-                               "event_type":  "INCIDENT",
-                               "severity":  "MINOR",
-                               "headline":  "INCIDENT",
-                               "roads":  "Highway 99 N",
-                               "description":  "Vehicle incident at Highway 99, Culliton Creek Bridge. Right lane blocked. Last update: December 26th, 2026 at 11:27am PCT. Next update: December 26th, 2026 at 12:00pm PCT.",
-                               "updated":  "2026-12-26T11:27:43-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-26T18:27/"
-                                                              ]
-                                            },
-                               "lonlat":  "-123.16126,49.877580000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-110948",
