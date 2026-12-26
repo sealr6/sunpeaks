@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 07:30 -07:00",
-    "fetched_at_utc":  "2026-12-26T14:30:06Z",
+    "fetched_at_local":  "2026-12-26 07:40 -07:00",
+    "fetched_at_utc":  "2026-12-26T14:40:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -193,8 +193,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Slushy with slippery sections and Compact snow between Perry River Bridge (25 miles east of Sicamous) and Three Valley Avalanche Gate (18 miles west of Revelstoke). Last update: December 26th, 2026 at 4:57am PCT. Next update: December 26th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-26T04:57:45-07:00",
+                               "description":  "Slushy with slippery sections and Compact snow between Perry River Bridge (25 miles east of Sicamous) and Three Valley Avalanche Gate (18 miles west of Revelstoke). Last update: December 26th, 2026 at 7:31am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T07:31:43-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T09:54/"
@@ -216,6 +216,21 @@
                                                               ]
                                             },
                                "lonlat":  "-122.94833151,49.189938980000001"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-112309",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 99 BOTH",
+                               "description":  "Slippery sections between Seton Lake Road and Hat Creek Road (50 miles north of Lillooet). Last update: December 26th, 2026 at 7:07am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T07:07:33-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-26T14:07/"
+                                                              ]
+                                            },
+                               "lonlat":  "-121.93388,50.680630000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112310",
@@ -343,8 +358,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Slushy with slippery sections and Compact snow between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 26th, 2026 at 4:57am PCT. Next update: December 26th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-26T04:57:48-07:00",
+                               "description":  "Slushy with slippery sections and Compact snow between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 26th, 2026 at 7:31am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T07:31:45-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-22T17:58/"
@@ -668,21 +683,6 @@
                                "lonlat":  "-121.36178,49.361629999999998"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112298",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 3 BOTH",
-                               "description":  "Slippery sections between Snazaist Street (Hedley) and Innis Place (near Keremeos). Last update: December 26th, 2026 at 6:41am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-26T06:41:38-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-26T13:41/"
-                                                              ]
-                                            },
-                               "lonlat":  "-120.07843,49.356029999999997"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-109701",
                                "event_type":  "INCIDENT",
                                "severity":  "MINOR",
@@ -703,8 +703,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Compact snow and Slushy with slippery sections between Victoria Road W (Revelstoke) and Albert Canyon Chain Up Area (3 miles east of East Boundary of Mount Revelstoke National Park). Last update: December 26th, 2026 at 4:57am PCT. Next update: December 26th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-26T04:57:51-07:00",
+                               "description":  "Compact snow and Slushy with slippery sections between Victoria Road W (Revelstoke) and Albert Canyon Chain Up Area (3 miles east of East Boundary of Mount Revelstoke National Park). Last update: December 26th, 2026 at 7:33am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T07:33:11-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T09:55/"
@@ -908,19 +908,19 @@
                                "lonlat":  "-118.67237,49.117040000000003"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111769",
+                               "id":  "drivebc.ca/RIDE-112298",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 3A BOTH",
-                               "description":  "Compact snow and Slippery sections between Brilliant Powerplant Road (1 mile east of Brilliant) and Baker Street (near Nelson). Last update: December 26th, 2026 at 6:47am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-26T06:47:25-07:00",
+                               "roads":  "Highway 3 BOTH",
+                               "description":  "Slippery sections between Snazaist Street (Hedley) and Innis Place (near Keremeos). Last update: December 26th, 2026 at 6:41am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T06:41:38-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-21T04:05/"
+                                                                  "2026-12-26T13:41/"
                                                               ]
                                             },
-                               "lonlat":  "-117.61844000000001,49.328949999999999"
+                               "lonlat":  "-120.07843,49.356029999999997"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112303",
@@ -968,19 +968,19 @@
                                "lonlat":  "-117.94139,49.261400000000002"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112293",
+                               "id":  "drivebc.ca/RIDE-111769",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 6 EW BOTH",
-                               "description":  "Slippery sections between Gibson Road (6 miles east of Lumby) and North Fork Road (Cherryville). Last update: December 26th, 2026 at 6:33am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-26T06:33:31-07:00",
+                               "roads":  "Highway 3A BOTH",
+                               "description":  "Compact snow and Slippery sections between Brilliant Powerplant Road (1 mile east of Brilliant) and Baker Street (near Nelson). Last update: December 26th, 2026 at 6:47am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T06:47:25-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-26T13:33/"
+                                                                  "2026-12-21T04:05/"
                                                               ]
                                             },
-                               "lonlat":  "-118.87271,50.251739999999998"
+                               "lonlat":  "-117.61844000000001,49.328949999999999"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-100066",
@@ -1298,19 +1298,19 @@
                                "lonlat":  "-119.08843,49.434399999999997"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111665",
+                               "id":  "drivebc.ca/RIDE-112293",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 23 BOTH",
-                               "description":  "Compact snow and Slushy with slippery sections between Junction Highway 1 and Downie Ck. Bridge (Revelstoke). Last update: December 26th, 2026 at 4:58am PCT. Next update: December 26th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-26T04:58:23-07:00",
+                               "roads":  "Highway 6 EW BOTH",
+                               "description":  "Slippery sections between Gibson Road (6 miles east of Lumby) and North Fork Road (Cherryville). Last update: December 26th, 2026 at 6:33am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T06:33:31-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-20T10:31/"
+                                                                  "2026-12-26T13:33/"
                                                               ]
                                             },
-                               "lonlat":  "-118.21051,51.010469999999998"
+                               "lonlat":  "-118.87271,50.251739999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111664",
@@ -1318,8 +1318,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 23 BOTH",
-                               "description":  "Compact snow and Slippery sections between Junction Highway 31 and Junction Highway 1 (Revelstoke). Last update: December 26th, 2026 at 4:58am PCT. Next update: December 26th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-26T04:58:19-07:00",
+                               "description":  "Compact snow and Slippery sections between Junction Highway 31 and Junction Highway 1 (Revelstoke). Last update: December 26th, 2026 at 7:33am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T07:33:38-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-20T10:31/"
@@ -1343,19 +1343,19 @@
                                "lonlat":  "-122.26814,50.765349999999998"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112309",
+                               "id":  "drivebc.ca/RIDE-111665",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 99 BOTH",
-                               "description":  "Slippery sections between Seton Lake Road and Hat Creek Road (50 miles north of Lillooet). Last update: December 26th, 2026 at 7:07am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-26T07:07:33-07:00",
+                               "roads":  "Highway 23 BOTH",
+                               "description":  "Compact snow and Slushy with slippery sections between Junction Highway 1 and Downie Ck. Bridge (Revelstoke). Last update: December 26th, 2026 at 7:33am PCT. Next update: December 26th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-26T07:33:47-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-26T14:07/"
+                                                                  "2026-12-20T10:31/"
                                                               ]
                                             },
-                               "lonlat":  "-121.93388,50.680630000000001"
+                               "lonlat":  "-118.21051,51.010469999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111879",
