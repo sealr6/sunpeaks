@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 08:10 -07:00",
-    "fetched_at_utc":  "2026-12-26T15:10:06Z",
+    "fetched_at_local":  "2026-12-26 08:20 -07:00",
+    "fetched_at_utc":  "2026-12-26T15:20:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1033,8 +1033,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Compact snow and Slippery sections between First Avalanche Gate (17 miles east of Hope) and Saturday Creek (3 miles west of Sunday Summit). Last update: December 26th, 2026 at 3:57am PCT. Next update: December 27th, 2026 at 3:57am PCT.",
-                               "updated":  "2026-12-26T03:57:45-07:00",
+                               "description":  "Compact snow, Slippery sections and Winter driving conditions between First Avalanche Gate (17 miles east of Hope) and Saturday Creek (3 miles west of Sunday Summit). Last update: December 26th, 2026 at 8:14am PCT. Next update: December 27th, 2026 at 8:14am PCT.",
+                               "updated":  "2026-12-26T08:14:59-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-14T11:27/"
