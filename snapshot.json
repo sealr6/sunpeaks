@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 03:30 -07:00",
-    "fetched_at_utc":  "2026-12-27T10:30:06Z",
+    "fetched_at_local":  "2026-12-27 03:40 -07:00",
+    "fetched_at_utc":  "2026-12-27T10:40:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -98,19 +98,19 @@
                                "lonlat":  "-121.4507,49.919409999999999"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111760",
-                               "event_type":  "ROAD_CONDITION",
+                               "id":  "drivebc.ca/RIDE-100047",
+                               "event_type":  "INCIDENT",
                                "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 3 BOTH",
-                               "description":  "Slushy sections between Riverside Drive (near Grand Forks) and Paulson Cross Country Recsite (near Christina Lake). Last update: December 26th, 2026 at 8:51pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-26T20:51:26-07:00",
+                               "headline":  "INCIDENT",
+                               "roads":  "Other Roads BOTH",
+                               "description":  "Washout at Silver Skagit Road, In Hope. Last update: September 15th, 2026 at 8:01pm PDT. Next update: March 1st, 2027 at 11:00am MST. Road has been impacted by washout, repairs are underway. Expect delays in both directions and drive with caution.",
+                               "updated":  "2026-09-15T20:01:47-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-21T04:00/"
+                                                                  "2026-06-25T00:46/"
                                                               ]
                                             },
-                               "lonlat":  "-118.43512,49.034509999999997"
+                               "lonlat":  "-121.47184325000001,49.362420909999997"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111762",
@@ -413,34 +413,34 @@
                                "lonlat":  "-120.57325,49.315109999999997"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111676",
+                               "id":  "drivebc.ca/RIDE-111957",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 6 NS BOTH",
-                               "description":  "Compact snow and Slushy with slippery sections between the start of Highway 6 NS (Nakusp) and Summit Lake Road (Summit Lake). Last update: December 26th, 2026 at 8:47pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-26T20:47:26-07:00",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Compact snow and Slushy with slippery sections between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 27th, 2026 at 3:29am PCT. Next update: December 27th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-27T03:29:23-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-20T11:57/"
+                                                                  "2026-12-22T17:58/"
                                                               ]
                                             },
-                               "lonlat":  "-117.81018,50.249119999999998"
+                               "lonlat":  "-118.47317,50.927680000000002"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-100047",
-                               "event_type":  "INCIDENT",
+                               "id":  "drivebc.ca/RIDE-112379",
+                               "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
-                               "headline":  "INCIDENT",
-                               "roads":  "Other Roads BOTH",
-                               "description":  "Washout at Silver Skagit Road, In Hope. Last update: September 15th, 2026 at 8:01pm PDT. Next update: March 1st, 2027 at 11:00am MST. Road has been impacted by washout, repairs are underway. Expect delays in both directions and drive with caution.",
-                               "updated":  "2026-09-15T20:01:47-07:00",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Slippery sections between Perry River Bridge (25 miles east of Sicamous) and Three Valley Avalanche Gate (18 miles west of Revelstoke). Last update: December 27th, 2026 at 3:29am PCT. Next update: December 27th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-27T03:29:31-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-06-25T00:46/"
+                                                                  "2026-12-27T10:29/"
                                                               ]
                                             },
-                               "lonlat":  "-121.47184325000001,49.362420909999997"
+                               "lonlat":  "-118.69207,50.996569999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112353",
@@ -653,6 +653,21 @@
                                "lonlat":  "-121.61995,49.345390000000002"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-111760",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 3 BOTH",
+                               "description":  "Slushy sections between Riverside Drive (near Grand Forks) and Paulson Cross Country Recsite (near Christina Lake). Last update: December 26th, 2026 at 8:51pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-26T20:51:26-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-21T04:00/"
+                                                              ]
+                                            },
+                               "lonlat":  "-118.43512,49.034509999999997"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-110417",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -801,21 +816,6 @@
                                                               ]
                                             },
                                "lonlat":  "-117.94139,49.261400000000002"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-112311",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Road 40 BOTH",
-                               "description":  "Slippery sections and Compact snow between Mission Mountain Road (42 miles west of Lillooet) and Moha Road (Lillooet). Last update: December 26th, 2026 at 4:16pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-26T16:16:52-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-26T14:07/"
-                                                              ]
-                                            },
-                               "lonlat":  "-122.21996,50.789659999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-109701",
@@ -1223,21 +1223,6 @@
                                "lonlat":  "-120.75924000000001,50.123190000000001"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111957",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Compact snow and Slippery sections between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 26th, 2026 at 8:35pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-26T20:35:30-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-22T17:58/"
-                                                              ]
-                                            },
-                               "lonlat":  "-118.47317,50.927680000000002"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-110948",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -1508,6 +1493,21 @@
                                "lonlat":  "-120.46647,49.886319999999998"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-112370",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 8 BOTH",
+                               "description":  "Slippery sections between Dot Ranch Cut-Off Road West and Junction Highway 5 (Merritt). Last update: December 26th, 2026 at 8:52pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-26T20:52:57-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-27T03:52/"
+                                                              ]
+                                            },
+                               "lonlat":  "-121.09204,50.230029999999999"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-111766",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -1521,6 +1521,21 @@
                                                               ]
                                             },
                                "lonlat":  "-117.46684999999999,49.753999999999998"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-111676",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 6 NS BOTH",
+                               "description":  "Compact snow and Slushy with slippery sections between the start of Highway 6 NS (Nakusp) and Summit Lake Road (Summit Lake). Last update: December 26th, 2026 at 8:47pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-26T20:47:26-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-20T11:57/"
+                                                              ]
+                                            },
+                               "lonlat":  "-117.81018,50.249119999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-103722",
@@ -1838,19 +1853,19 @@
                                "lonlat":  "-121.61158,50.796210000000002"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112370",
+                               "id":  "drivebc.ca/RIDE-112311",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 8 BOTH",
-                               "description":  "Slippery sections between Dot Ranch Cut-Off Road West and Junction Highway 5 (Merritt). Last update: December 26th, 2026 at 8:52pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-26T20:52:57-07:00",
+                               "roads":  "Road 40 BOTH",
+                               "description":  "Slippery sections and Compact snow between Mission Mountain Road (42 miles west of Lillooet) and Moha Road (Lillooet). Last update: December 26th, 2026 at 4:16pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-26T16:16:52-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-27T03:52/"
+                                                                  "2026-12-26T14:07/"
                                                               ]
                                             },
-                               "lonlat":  "-121.09204,50.230029999999999"
+                               "lonlat":  "-122.21996,50.789659999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111504",
