@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 19:00 -07:00",
-    "fetched_at_utc":  "2026-12-27T02:00:07Z",
+    "fetched_at_local":  "2026-12-26 19:10 -07:00",
+    "fetched_at_utc":  "2026-12-27T02:10:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -38,19 +38,19 @@
                                "lonlat":  "-118.99981,49.057189999999999"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112280",
-                               "event_type":  "INCIDENT",
+                               "id":  "drivebc.ca/RIDE-112322",
+                               "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
-                               "headline":  "INCIDENT",
-                               "roads":  "Highway 15 N",
-                               "description":  "Flooding at Highway 15, In Surrey. Lane blocked. Last update: December 26th, 2026 at 4:13am PCT. Next update: December 26th, 2026 at 5:30am PCT.",
-                               "updated":  "2026-12-26T04:13:40-07:00",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Snowing and Slippery sections between Junction Highway 12 (Lytton) and Colvin Road (near Spences Bridge). Last update: December 26th, 2026 at 3:54pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-26T15:54:01-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-26T09:37/"
+                                                                  "2026-12-26T18:25/"
                                                               ]
                                             },
-                               "lonlat":  "-122.73493000000001,49.126950000000001"
+                               "lonlat":  "-121.57671999999999,50.223680000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-107630",
@@ -248,19 +248,19 @@
                                "lonlat":  "-122.94833151,49.189938980000001"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112355",
-                               "event_type":  "INCIDENT",
+                               "id":  "drivebc.ca/RIDE-110616",
+                               "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
-                               "headline":  "INCIDENT",
-                               "roads":  "Highway 1 E",
-                               "description":  "Vehicle incident at Highway 1, In Surrey. Right lane blocked. Last update: December 26th, 2026 at 6:56pm PCT. Next update: December 26th, 2026 at 7:30pm PCT.",
-                               "updated":  "2026-12-26T18:56:23-07:00",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 3 BOTH",
+                               "description":  "Compact snow and Slippery sections between East Lake Drive (15 miles east of Christina Lake) and Mannix Road (24 miles west of Castlegar). Last update: December 26th, 2026 at 3:55pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-26T15:55:48-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-26T23:33/"
+                                                                  "2026-12-13T11:52/"
                                                               ]
                                             },
-                               "lonlat":  "-122.6931,49.170319999999997"
+                               "lonlat":  "-118.11335,49.189410000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112310",
@@ -473,19 +473,19 @@
                                "lonlat":  "-120.50493,49.458289999999998"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112322",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Snowing and Slippery sections between Junction Highway 12 (Lytton) and Colvin Road (near Spences Bridge). Last update: December 26th, 2026 at 3:54pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-26T15:54:01-07:00",
+                               "id":  "drivebc.ca/RIDE-112363",
+                               "event_type":  "INCIDENT",
+                               "severity":  "MAJOR",
+                               "headline":  "INCIDENT",
+                               "roads":  "Other Roads N",
+                               "description":  "Vehicle fire at Main Street Offramp, In North Vancouver - District. Ramp blocked. Last update: December 26th, 2026 at 7:02pm PCT. Next update: December 26th, 2026 at 8:00pm PCT.",
+                               "updated":  "2026-12-26T19:02:21-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-26T18:25/"
+                                                                  "2026-12-27T02:02/"
                                                               ]
                                             },
-                               "lonlat":  "-121.57671999999999,50.223680000000002"
+                               "lonlat":  "-123.02759,49.305950000000003"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111678",
@@ -801,21 +801,6 @@
                                                               ]
                                             },
                                "lonlat":  "-119.30206,49.012009999999997"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-110616",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 3 BOTH",
-                               "description":  "Compact snow and Slippery sections between East Lake Drive (15 miles east of Christina Lake) and Mannix Road (24 miles west of Castlegar). Last update: December 26th, 2026 at 3:55pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-26T15:55:48-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-13T11:52/"
-                                                              ]
-                                            },
-                               "lonlat":  "-118.11335,49.189410000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-101663",
@@ -1776,6 +1761,21 @@
                                                               ]
                                             },
                                "lonlat":  "-120.63346,49.749079999999999"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-112280",
+                               "event_type":  "INCIDENT",
+                               "severity":  "MINOR",
+                               "headline":  "INCIDENT",
+                               "roads":  "Highway 15 N",
+                               "description":  "Flooding at Highway 15, In Surrey. Lane blocked. Last update: December 26th, 2026 at 4:13am PCT. Next update: December 26th, 2026 at 5:30am PCT.",
+                               "updated":  "2026-12-26T04:13:40-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-26T09:37/"
+                                                              ]
+                                            },
+                               "lonlat":  "-122.73493000000001,49.126950000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112356",
