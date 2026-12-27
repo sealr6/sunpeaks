@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 11:10 -07:00",
-    "fetched_at_utc":  "2026-12-27T18:10:07Z",
+    "fetched_at_local":  "2026-12-27 11:20 -07:00",
+    "fetched_at_utc":  "2026-12-27T18:20:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -306,21 +306,6 @@
                                                               ]
                                             },
                                "lonlat":  "-122.33817000000001,49.038150000000002"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-112420",
-                               "event_type":  "INCIDENT",
-                               "severity":  "MINOR",
-                               "headline":  "INCIDENT",
-                               "roads":  "Other Roads E",
-                               "description":  "Vehicle incident at Deltaport Way Offramp, On-ramp to Hwy 17A northbound. Entrance ramp closed. Last update: December 27th, 2026 at 10:52am PCT. Next update: December 27th, 2026 at 12:00pm PCT.",
-                               "updated":  "2026-12-27T10:52:45-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-27T17:52/"
-                                                              ]
-                                            },
-                               "lonlat":  "-123.05576000000001,49.059449999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-109768",
