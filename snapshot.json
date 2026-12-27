@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 09:50 -07:00",
-    "fetched_at_utc":  "2026-12-27T16:50:07Z",
+    "fetched_at_local":  "2026-12-27 10:00 -07:00",
+    "fetched_at_utc":  "2026-12-27T17:00:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -998,21 +998,6 @@
                                "lonlat":  "-118.87271,50.251739999999998"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112414",
-                               "event_type":  "INCIDENT",
-                               "severity":  "MINOR",
-                               "headline":  "INCIDENT",
-                               "roads":  "Highway 91A S",
-                               "description":  "Vehicle incident at Highway 91A, In Delta and Before merge to Hwy 91. Right lane blocked. Last update: December 27th, 2026 at 9:11am PCT. Next update: December 27th, 2026 at 10:00am PCT. Crews are on scene.",
-                               "updated":  "2026-12-27T09:11:20-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-27T14:54/"
-                                                              ]
-                                            },
-                               "lonlat":  "-122.9542,49.172519999999999"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-111714",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -1940,8 +1925,8 @@
                   ],
     "snow_next_12h_cm":  {
                              "Coquihalla Summit":  {
-                                                       "total_cm":  0.9,
-                                                       "min_temp_c":  -5.7
+                                                       "total_cm":  0.8,
+                                                       "min_temp_c":  -8.3
                                                    },
                              "Merritt":  {
                                              "total_cm":  0,
@@ -1953,11 +1938,11 @@
                                           },
                              "Sun Peaks":  {
                                                "total_cm":  0,
-                                               "min_temp_c":  -3
+                                               "min_temp_c":  -3.1
                                            },
                              "Boston Bar":  {
                                                 "total_cm":  0,
-                                                "min_temp_c":  3.6
+                                                "min_temp_c":  3.8
                                             },
                              "Lytton":  {
                                             "total_cm":  0,
@@ -1965,15 +1950,15 @@
                                         },
                              "Cache Creek":  {
                                                  "total_cm":  0,
-                                                 "min_temp_c":  0.6
+                                                 "min_temp_c":  0.8
                                              },
                              "Whistler":  {
-                                              "total_cm":  0.1,
-                                              "min_temp_c":  -0.1
+                                              "total_cm":  0,
+                                              "min_temp_c":  0.7
                                           },
                              "Duffey Lake summit":  {
                                                         "total_cm":  0.8,
-                                                        "min_temp_c":  -7.9
+                                                        "min_temp_c":  -7.3
                                                     },
                              "Lillooet":  {
                                               "total_cm":  0,
