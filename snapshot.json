@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 21:40 -07:00",
-    "fetched_at_utc":  "2026-12-27T04:40:07Z",
+    "fetched_at_local":  "2026-12-26 21:50 -07:00",
+    "fetched_at_utc":  "2026-12-27T04:50:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -413,6 +413,21 @@
                                "lonlat":  "-117.81018,50.249119999999998"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-111763",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 6 EW BOTH",
+                               "description":  "Compact snow and Slushy with slippery sections between Needles Ferry (Needles) and Junction Highway 23 (Nakusp). Last update: December 26th, 2026 at 8:47pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-26T20:47:25-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-21T04:02/"
+                                                              ]
+                                            },
+                               "lonlat":  "-118.08257999999999,49.871850000000002"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-100047",
                                "event_type":  "INCIDENT",
                                "severity":  "MINOR",
@@ -803,19 +818,19 @@
                                "lonlat":  "-117.94139,49.261400000000002"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112365",
-                               "event_type":  "INCIDENT",
+                               "id":  "drivebc.ca/RIDE-112311",
+                               "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
-                               "headline":  "INCIDENT",
-                               "roads":  "Highway 5 S",
-                               "description":  "Vehicle incident from Highway 5, Shuswap Rd to Mount Paul Way. Southbound lane closure. Assessment in progress. Last update: December 26th, 2026 at 8:45pm PCT. Next update: December 26th, 2026 at 10:00pm PCT.",
-                               "updated":  "2026-12-26T20:45:20-07:00",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Road 40 BOTH",
+                               "description":  "Slippery sections and Compact snow between Mission Mountain Road (42 miles west of Lillooet) and Moha Road (Lillooet). Last update: December 26th, 2026 at 4:16pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-26T16:16:52-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-27T03:45/"
+                                                                  "2026-12-26T14:07/"
                                                               ]
                                             },
-                               "lonlat":  "-120.29897,50.682130000000001"
+                               "lonlat":  "-122.21996,50.789659999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-109701",
@@ -1613,21 +1628,6 @@
                                "lonlat":  "-121.19942,49.50564"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112311",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Road 40 BOTH",
-                               "description":  "Slippery sections and Compact snow between Mission Mountain Road (42 miles west of Lillooet) and Moha Road (Lillooet). Last update: December 26th, 2026 at 4:16pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-26T16:16:52-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-26T14:07/"
-                                                              ]
-                                            },
-                               "lonlat":  "-122.21996,50.789659999999998"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-105348",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -1823,19 +1823,19 @@
                                "lonlat":  "-120.63346,49.749079999999999"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111763",
-                               "event_type":  "ROAD_CONDITION",
+                               "id":  "drivebc.ca/RIDE-112365",
+                               "event_type":  "INCIDENT",
                                "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 6 EW BOTH",
-                               "description":  "Compact snow and Slushy with slippery sections between Needles Ferry (Needles) and Junction Highway 23 (Nakusp). Last update: December 26th, 2026 at 8:47pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-26T20:47:25-07:00",
+                               "headline":  "INCIDENT",
+                               "roads":  "Highway 5 S",
+                               "description":  "Vehicle incident from Highway 5, Shuswap Rd to Mount Paul Way. Southbound lane closure. Assessment in progress. Last update: December 26th, 2026 at 9:48pm PCT. Next update: December 26th, 2026 at 11:00pm PCT.",
+                               "updated":  "2026-12-26T21:48:17-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-21T04:02/"
+                                                                  "2026-12-27T03:45/"
                                                               ]
                                             },
-                               "lonlat":  "-118.08257999999999,49.871850000000002"
+                               "lonlat":  "-120.29897,50.682130000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112356",
