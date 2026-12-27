@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 07:50 -07:00",
-    "fetched_at_utc":  "2026-12-27T14:50:06Z",
+    "fetched_at_local":  "2026-12-27 08:00 -07:00",
+    "fetched_at_utc":  "2026-12-27T15:00:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1013,6 +1013,21 @@
                                "lonlat":  "-118.87271,50.251739999999998"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-112414",
+                               "event_type":  "INCIDENT",
+                               "severity":  "MINOR",
+                               "headline":  "INCIDENT",
+                               "roads":  "Highway 91A S",
+                               "description":  "Vehicle incident at Highway 91A, In Delta and Before merge to Hwy 91. Right lane blocked. Last update: December 27th, 2026 at 7:54am PCT. Next update: December 27th, 2026 at 9:00am PCT.",
+                               "updated":  "2026-12-27T07:54:12-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-27T14:54/"
+                                                              ]
+                                            },
+                               "lonlat":  "-122.9542,49.172519999999999"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-111714",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -1970,24 +1985,24 @@
                   ],
     "snow_next_12h_cm":  {
                              "Coquihalla Summit":  {
-                                                       "total_cm":  1,
-                                                       "min_temp_c":  -5.1
+                                                       "total_cm":  0.6,
+                                                       "min_temp_c":  -6.5
                                                    },
                              "Merritt":  {
                                              "total_cm":  0,
-                                             "min_temp_c":  -0.4
+                                             "min_temp_c":  -0.2
                                          },
                              "Kamloops":  {
                                               "total_cm":  0,
-                                              "min_temp_c":  -0.3
+                                              "min_temp_c":  0
                                           },
                              "Sun Peaks":  {
                                                "total_cm":  0,
-                                               "min_temp_c":  -6.4
+                                               "min_temp_c":  -6.3
                                            },
                              "Boston Bar":  {
                                                 "total_cm":  0,
-                                                "min_temp_c":  3.6
+                                                "min_temp_c":  3.7
                                             },
                              "Lytton":  {
                                             "total_cm":  0,
