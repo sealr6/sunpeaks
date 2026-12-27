@@ -1624,6 +1624,8 @@ const PLANS = {
 const PLAN_KEYS = ['A', 'B', 'C'];
 let plan = (() => { try { return localStorage.getItem('spPlan') || 'A'; } catch (e) { return 'A'; } })();
 if (!PLANS[plan]) plan = 'A';
+/* return day: the group is driving Plan A home, so switch to it once (they can still change it) */
+try { if (new Date() >= new Date(2026, 11, 27) && !localStorage.getItem('spPlan27')) { plan = 'A'; localStorage.setItem('spPlan', 'A'); localStorage.setItem('spPlan27', '1'); } } catch (e) {}
 const segName = k => (SEGS.find(s => s.k === k) || {}).n || ALT[k] || k;
 const driveDay = () => ymd(new Date()) >= '2026-12-26' ? '2026-12-27' : '2026-12-24';
 const allWarns = () => { const m = new Map(); [...(live.warns || []), ...((live.ecC && live.ecC.warns) || [])].forEach(w => m.set(w.name + '|' + w.where, w)); return [...m.values()]; };
