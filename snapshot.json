@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 02:00 -07:00",
-    "fetched_at_utc":  "2026-12-27T09:00:06Z",
+    "fetched_at_local":  "2026-12-27 02:10 -07:00",
+    "fetched_at_utc":  "2026-12-27T09:10:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -563,19 +563,19 @@
                                "lonlat":  "-118.62942,50.246859999999998"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112376",
-                               "event_type":  "INCIDENT",
-                               "severity":  "MAJOR",
-                               "headline":  "INCIDENT",
-                               "roads":  "Highway 1 W",
-                               "description":  "Vehicle incident at Highway 1, In Burnaby and East of Kensington Ave. Reduced to one lane. Emergency vehicles on scene. Expect delays due to congestion. Last update: December 27th, 2026 at 1:02am PCT. Next update: December 27th, 2026 at 2:00am PCT.",
-                               "updated":  "2026-12-27T01:02:48-07:00",
+                               "id":  "drivebc.ca/RIDE-111767",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 6 NS BOTH",
+                               "description":  "Compact snow and Slippery sections between Slocan Park Road (3 miles south of Passmore) and Junction Highway 3A (Playmor Junction). Last update: December 26th, 2026 at 8:48pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-26T20:48:02-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-27T08:01/"
+                                                                  "2026-12-21T04:04/"
                                                               ]
                                             },
-                               "lonlat":  "-122.9576,49.240780000000001"
+                               "lonlat":  "-117.62546,49.517099999999999"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-102970",
@@ -1581,21 +1581,6 @@
                                                               ]
                                             },
                                "lonlat":  "-121.19942,49.50564"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-111767",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 6 NS BOTH",
-                               "description":  "Compact snow and Slippery sections between Slocan Park Road (3 miles south of Passmore) and Junction Highway 3A (Playmor Junction). Last update: December 26th, 2026 at 8:48pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-26T20:48:02-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-21T04:04/"
-                                                              ]
-                                            },
-                               "lonlat":  "-117.62546,49.517099999999999"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-105348",
