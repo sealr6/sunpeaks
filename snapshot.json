@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 07:00 -07:00",
-    "fetched_at_utc":  "2026-12-27T14:00:06Z",
+    "fetched_at_local":  "2026-12-27 07:10 -07:00",
+    "fetched_at_utc":  "2026-12-27T14:10:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -188,19 +188,19 @@
                                "lonlat":  "-121.00669000000001,49.656359999999999"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-102273",
-                               "event_type":  "CONSTRUCTION",
+                               "id":  "drivebc.ca/RIDE-112408",
+                               "event_type":  "INCIDENT",
                                "severity":  "MINOR",
-                               "headline":  "CONSTRUCTION",
+                               "headline":  "INCIDENT",
                                "roads":  "Other Roads BOTH",
-                               "description":  "Bridge construction from Gilbert Road, In Richmond to Dinsmore Bridge, In Richmond. Starting 10:00 PM PDT on Monday September 14, 2026 until 6:00 AM PCT on Sunday January 31, 2027. From 10:00 PM to 6:00 AM PDT the next day, Monday to Thursday and Sunday. Bridge closed. Detour in effect. Watch for traffic control. Last update: December 21st, 2026 at 10:52am PCT. No closures through January 3rd 2027.\nBridge will be open to traffic during the day. Detour via No. 2 Rd. Bridge.",
-                               "updated":  "2026-12-21T10:52:56-07:00",
+                               "description":  "Vehicle incident at Nordel Way, In Delta. Left lane closed in both directions. Watch for traffic control. Last update: December 27th, 2026 at 7:08am PCT. Next update: December 27th, 2026 at 7:45am PCT.",
+                               "updated":  "2026-12-27T07:08:12-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-09-15T05:00/2027-01-31T13:00"
+                                                                  "2026-12-27T14:08/"
                                                               ]
                                             },
-                               "lonlat":  "-123.15146,49.181150000000002"
+                               "lonlat":  "-122.93649000000001,49.145339999999997"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112350",
@@ -1223,6 +1223,21 @@
                                "lonlat":  "-119.00870999999999,50.764989999999997"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-102273",
+                               "event_type":  "CONSTRUCTION",
+                               "severity":  "MINOR",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Other Roads BOTH",
+                               "description":  "Bridge construction from Gilbert Road, In Richmond to Dinsmore Bridge, In Richmond. Starting 10:00 PM PDT on Monday September 14, 2026 until 6:00 AM PCT on Sunday January 31, 2027. From 10:00 PM to 6:00 AM PDT the next day, Monday to Thursday and Sunday. Bridge closed. Detour in effect. Watch for traffic control. Last update: December 21st, 2026 at 10:52am PCT. No closures through January 3rd 2027.\nBridge will be open to traffic during the day. Detour via No. 2 Rd. Bridge.",
+                               "updated":  "2026-12-21T10:52:56-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-09-15T05:00/2027-01-31T13:00"
+                                                              ]
+                                            },
+                               "lonlat":  "-123.15146,49.181150000000002"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-110948",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -1453,8 +1468,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 23 BOTH",
-                               "description":  "Compact snow, Limited visibility with snow and Slushy with slippery sections between Junction Highway 31 and Junction Highway 1 (Revelstoke). Last update: December 27th, 2026 at 5:01am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T05:01:45-07:00",
+                               "description":  "Compact snow and Slushy with slippery sections between Junction Highway 31 and Junction Highway 1 (Revelstoke). Last update: December 27th, 2026 at 6:58am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:58:25-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-20T10:31/"
@@ -1483,8 +1498,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 23 BOTH",
-                               "description":  "Compact snow, Slushy with slippery sections and Limited visibility with snow between Junction Highway 1 and Downie Ck. Bridge (Revelstoke). Last update: December 27th, 2026 at 5:01am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T05:01:57-07:00",
+                               "description":  "Compact snow and Slushy with slippery sections between Junction Highway 1 and Downie Ck. Bridge (Revelstoke). Last update: December 27th, 2026 at 6:59am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:59:20-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-20T10:31/"
