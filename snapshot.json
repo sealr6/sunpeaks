@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 18:50 -07:00",
-    "fetched_at_utc":  "2026-12-27T01:50:07Z",
+    "fetched_at_local":  "2026-12-26 19:00 -07:00",
+    "fetched_at_utc":  "2026-12-27T02:00:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -248,19 +248,19 @@
                                "lonlat":  "-122.94833151,49.189938980000001"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-110616",
-                               "event_type":  "ROAD_CONDITION",
+                               "id":  "drivebc.ca/RIDE-112355",
+                               "event_type":  "INCIDENT",
                                "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 3 BOTH",
-                               "description":  "Compact snow and Slippery sections between East Lake Drive (15 miles east of Christina Lake) and Mannix Road (24 miles west of Castlegar). Last update: December 26th, 2026 at 3:55pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-26T15:55:48-07:00",
+                               "headline":  "INCIDENT",
+                               "roads":  "Highway 1 E",
+                               "description":  "Vehicle incident at Highway 1, In Surrey. Right lane blocked. Last update: December 26th, 2026 at 6:56pm PCT. Next update: December 26th, 2026 at 7:30pm PCT.",
+                               "updated":  "2026-12-26T18:56:23-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-13T11:52/"
+                                                                  "2026-12-26T23:33/"
                                                               ]
                                             },
-                               "lonlat":  "-118.11335,49.189410000000002"
+                               "lonlat":  "-122.6931,49.170319999999997"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112310",
@@ -803,6 +803,21 @@
                                "lonlat":  "-119.30206,49.012009999999997"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-110616",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 3 BOTH",
+                               "description":  "Compact snow and Slippery sections between East Lake Drive (15 miles east of Christina Lake) and Mannix Road (24 miles west of Castlegar). Last update: December 26th, 2026 at 3:55pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-26T15:55:48-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-13T11:52/"
+                                                              ]
+                                            },
+                               "lonlat":  "-118.11335,49.189410000000002"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-101663",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -966,21 +981,6 @@
                                                               ]
                                             },
                                "lonlat":  "-119.14984,49.866329999999998"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-112355",
-                               "event_type":  "INCIDENT",
-                               "severity":  "MINOR",
-                               "headline":  "INCIDENT",
-                               "roads":  "Highway 1 E",
-                               "description":  "Vehicle incident at Highway 1, In Surrey. Reduced to two lanes. Right lane blocked. Last update: December 26th, 2026 at 5:03pm PCT. Next update: December 26th, 2026 at 7:30pm PCT.",
-                               "updated":  "2026-12-26T17:03:52-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-26T23:33/"
-                                                              ]
-                                            },
-                               "lonlat":  "-122.6931,49.170319999999997"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-101659",
@@ -1858,7 +1858,7 @@
                   ],
     "snow_next_12h_cm":  {
                              "Coquihalla Summit":  {
-                                                       "total_cm":  7.9,
+                                                       "total_cm":  7.6,
                                                        "min_temp_c":  -6
                                                    },
                              "Merritt":  {
@@ -1867,11 +1867,11 @@
                                          },
                              "Kamloops":  {
                                               "total_cm":  0,
-                                              "min_temp_c":  0.7
+                                              "min_temp_c":  -0.2
                                           },
                              "Sun Peaks":  {
                                                "total_cm":  0.5,
-                                               "min_temp_c":  -5.6
+                                               "min_temp_c":  -5.8
                                            },
                              "Boston Bar":  {
                                                 "total_cm":  0,
@@ -1883,14 +1883,14 @@
                                         },
                              "Cache Creek":  {
                                                  "total_cm":  0,
-                                                 "min_temp_c":  0.6
+                                                 "min_temp_c":  0.4
                                              },
                              "Whistler":  {
                                               "total_cm":  0,
                                               "min_temp_c":  0.3
                                           },
                              "Duffey Lake summit":  {
-                                                        "total_cm":  6.5,
+                                                        "total_cm":  5.7,
                                                         "min_temp_c":  -4.2
                                                     },
                              "Lillooet":  {
