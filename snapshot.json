@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 05:10 -07:00",
-    "fetched_at_utc":  "2026-12-27T12:10:06Z",
+    "fetched_at_local":  "2026-12-27 05:20 -07:00",
+    "fetched_at_utc":  "2026-12-27T12:20:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -53,6 +53,21 @@
                                "lonlat":  "-122.73484000000001,49.138100000000001"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-112388",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 97B BOTH",
+                               "description":  "Slippery sections between the start of Highway 97B (9 miles south of Salmon Arm) and Black Road (Salmon Arm). Last update: December 27th, 2026 at 5:12am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-27T05:12:02-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-27T12:12/"
+                                                              ]
+                                            },
+                               "lonlat":  "-119.15259,50.601900000000001"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-111407",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -96,6 +111,21 @@
                                                               ]
                                             },
                                "lonlat":  "-121.47184325000001,49.362420909999997"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-112389",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 97 BOTH",
+                               "description":  "Slippery sections between Crystal Waters Road (13 miles south of Coldstream) and Grandview Flats Road N (17 miles north of Vernon). Last update: December 27th, 2026 at 5:12am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-27T05:12:02-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-27T12:12/"
+                                                              ]
+                                            },
+                               "lonlat":  "-119.38493,50.133920000000003"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111469",
@@ -171,6 +201,21 @@
                                                               ]
                                             },
                                "lonlat":  "-120.74878,50.08981"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-112391",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Westside Rd BOTH",
+                               "description":  "Slippery sections between Shelter Cove and Highway 97 North (17 to 60 miles east of West Kelowna). Last update: December 27th, 2026 at 5:12am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-27T05:12:04-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-27T12:12/"
+                                                              ]
+                                            },
+                               "lonlat":  "-119.49805000000001,50.061030000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112040",
@@ -283,8 +328,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 97B BOTH",
-                               "description":  "Slippery sections between Black Road and the end of Highway 97B (Salmon Arm). Last update: December 26th, 2026 at 4:28pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-26T16:28:50-07:00",
+                               "description":  "Slippery sections between Black Road and the end of Highway 97B (Salmon Arm). Last update: December 27th, 2026 at 5:12am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-27T05:12:18-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-25T23:15/"
@@ -428,6 +473,21 @@
                                "lonlat":  "-121.44852,49.370690000000003"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-112387",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 97A BOTH",
+                               "description":  "Slippery sections between the start of Highway 97A (26 miles south of Enderby) and Davidson Drive (5 miles south of Sicamous). Last update: December 27th, 2026 at 5:12am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-27T05:12:01-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-27T12:12/"
+                                                              ]
+                                            },
+                               "lonlat":  "-119.24216,50.337330000000001"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-111856",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -463,8 +523,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 6 EW BOTH",
-                               "description":  "Compact snow and Slippery sections between North Fork Road (Cherryville) and Monashee Summit (Monashee Summit). Last update: December 26th, 2026 at 4:28pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-26T16:28:28-07:00",
+                               "description":  "Compact snow and Slippery sections between North Fork Road (Cherryville) and Monashee Summit (Monashee Summit). Last update: December 27th, 2026 at 5:08am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-27T05:08:55-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-25T23:14/"
@@ -508,8 +568,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Slippery sections between Waverly Park Frtg (15 miles east of Chase) and Bernie Road (8 miles west of Sicamous). Last update: December 26th, 2026 at 4:28pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-26T16:28:07-07:00",
+                               "description":  "Slippery sections between Waverly Park Frtg (15 miles east of Chase) and Bernie Road (8 miles west of Sicamous). Last update: December 27th, 2026 at 5:12am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-27T05:12:13-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-25T23:15/"
@@ -1088,6 +1148,21 @@
                                "lonlat":  "-120.46647,49.886319999999998"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-112386",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 97A BOTH",
+                               "description":  "Slippery sections between Davidson Drive (5 miles south of Sicamous) and the end of Highway 97A (Sicamous). Last update: December 27th, 2026 at 5:08am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-27T05:08:35-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-27T12:08/"
+                                                              ]
+                                            },
+                               "lonlat":  "-119.00870999999999,50.764989999999997"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-110948",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -1131,6 +1206,21 @@
                                                               ]
                                             },
                                "lonlat":  "-120.6396,50.313760000000002"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-112385",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Slippery sections between Canoe Beach Drive NE and Perry River Bridge (Sicamous). Last update: December 27th, 2026 at 5:08am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-27T05:08:34-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-27T12:08/"
+                                                              ]
+                                            },
+                               "lonlat":  "-119.08807,50.788980000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-110631",
@@ -1446,6 +1536,21 @@
                                                               ]
                                             },
                                "lonlat":  "-118.40009000000001,50.05462"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-112390",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 6 EW BOTH",
+                               "description":  "Slippery sections between 25 Avenue (Vernon) and Aberdeen Road (Coldstream). Last update: December 27th, 2026 at 5:12am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-27T05:12:03-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-27T12:12/"
+                                                              ]
+                                            },
+                               "lonlat":  "-119.27383,50.260939999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-110944",
