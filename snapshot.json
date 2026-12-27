@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 23:50 -07:00",
-    "fetched_at_utc":  "2026-12-27T06:50:07Z",
+    "fetched_at_local":  "2026-12-27 00:00 -07:00",
+    "fetched_at_utc":  "2026-12-27T07:00:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -411,21 +411,6 @@
                                                               ]
                                             },
                                "lonlat":  "-117.81018,50.249119999999998"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-111763",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 6 EW BOTH",
-                               "description":  "Compact snow and Slushy with slippery sections between Needles Ferry (Needles) and Junction Highway 23 (Nakusp). Last update: December 26th, 2026 at 8:47pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-26T20:47:25-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-21T04:02/"
-                                                              ]
-                                            },
-                               "lonlat":  "-118.08257999999999,49.871850000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-100047",
@@ -1808,19 +1793,19 @@
                                "lonlat":  "-120.63346,49.749079999999999"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112365",
-                               "event_type":  "INCIDENT",
+                               "id":  "drivebc.ca/RIDE-111763",
+                               "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
-                               "headline":  "INCIDENT",
-                               "roads":  "Highway 5 S",
-                               "description":  "Vehicle incident from Highway 5, Shuswap Rd to Mount Paul Way. Southbound lane closure. Assessment in progress. Last update: December 26th, 2026 at 10:55pm PCT. Next update: December 27th, 2026 at 12:00am PCT.",
-                               "updated":  "2026-12-26T22:55:11-07:00",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 6 EW BOTH",
+                               "description":  "Compact snow and Slushy with slippery sections between Needles Ferry (Needles) and Junction Highway 23 (Nakusp). Last update: December 26th, 2026 at 8:47pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-26T20:47:25-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-27T03:45/"
+                                                                  "2026-12-21T04:02/"
                                                               ]
                                             },
-                               "lonlat":  "-120.29897,50.682130000000001"
+                               "lonlat":  "-118.08257999999999,49.871850000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112356",
@@ -1903,8 +1888,8 @@
                   ],
     "snow_next_12h_cm":  {
                              "Coquihalla Summit":  {
-                                                       "total_cm":  8,
-                                                       "min_temp_c":  -5.5
+                                                       "total_cm":  8.1,
+                                                       "min_temp_c":  -5.1
                                                    },
                              "Merritt":  {
                                              "total_cm":  0,
@@ -1935,7 +1920,7 @@
                                               "min_temp_c":  0
                                           },
                              "Duffey Lake summit":  {
-                                                        "total_cm":  3.4,
+                                                        "total_cm":  2.5,
                                                         "min_temp_c":  -4.1
                                                     },
                              "Lillooet":  {
