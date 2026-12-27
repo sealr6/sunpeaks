@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 19:50 -07:00",
-    "fetched_at_utc":  "2026-12-27T02:50:07Z",
+    "fetched_at_local":  "2026-12-26 20:00 -07:00",
+    "fetched_at_utc":  "2026-12-27T03:00:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1858,7 +1858,7 @@
                   ],
     "snow_next_12h_cm":  {
                              "Coquihalla Summit":  {
-                                                       "total_cm":  7.6,
+                                                       "total_cm":  7,
                                                        "min_temp_c":  -6
                                                    },
                              "Merritt":  {
@@ -1867,11 +1867,11 @@
                                          },
                              "Kamloops":  {
                                               "total_cm":  0,
-                                              "min_temp_c":  -0.2
+                                              "min_temp_c":  -0.3
                                           },
                              "Sun Peaks":  {
-                                               "total_cm":  0.5,
-                                               "min_temp_c":  -5.8
+                                               "total_cm":  0,
+                                               "min_temp_c":  -6
                                            },
                              "Boston Bar":  {
                                                 "total_cm":  0,
@@ -1890,7 +1890,7 @@
                                               "min_temp_c":  0.3
                                           },
                              "Duffey Lake summit":  {
-                                                        "total_cm":  5.7,
+                                                        "total_cm":  4.7,
                                                         "min_temp_c":  -4.2
                                                     },
                              "Lillooet":  {
