@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 09:10 -07:00",
-    "fetched_at_utc":  "2026-12-27T16:10:07Z",
+    "fetched_at_local":  "2026-12-27 09:20 -07:00",
+    "fetched_at_utc":  "2026-12-27T16:20:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1003,8 +1003,8 @@
                                "severity":  "MINOR",
                                "headline":  "INCIDENT",
                                "roads":  "Highway 91A S",
-                               "description":  "Vehicle incident at Highway 91A, In Delta and Before merge to Hwy 91. Right lane blocked. Last update: December 27th, 2026 at 7:54am PCT. Next update: December 27th, 2026 at 9:00am PCT.",
-                               "updated":  "2026-12-27T07:54:12-07:00",
+                               "description":  "Vehicle incident at Highway 91A, In Delta and Before merge to Hwy 91. Right lane blocked. Last update: December 27th, 2026 at 9:11am PCT. Next update: December 27th, 2026 at 10:00am PCT. Crews are on scene.",
+                               "updated":  "2026-12-27T09:11:20-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-27T14:54/"
@@ -1146,21 +1146,6 @@
                                                               ]
                                             },
                                "lonlat":  "-117.37214,49.99147"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-112395",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Slippery sections between Nicoamen River Road (near Spences Bridge) and Juniper Beach Prov Park Access Road (8 miles east of Cache Creek). Last update: December 27th, 2026 at 7:10am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-27T07:10:47-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-27T12:26/"
-                                                              ]
-                                            },
-                               "lonlat":  "-121.35836,50.414270000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-109966",
@@ -1703,19 +1688,19 @@
                                "lonlat":  "-122.51437,49.109780000000001"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112416",
-                               "event_type":  "INCIDENT",
+                               "id":  "drivebc.ca/RIDE-112395",
+                               "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
-                               "headline":  "INCIDENT",
-                               "roads":  "Highway 91 S",
-                               "description":  "Vehicle stall at Highway 91, In Delta. Right lane blocked. Last update: December 27th, 2026 at 8:24am PCT. Next update: December 27th, 2026 at 9:30am PCT.",
-                               "updated":  "2026-12-27T08:24:33-07:00",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Slippery sections between Nicoamen River Road (near Spences Bridge) and Juniper Beach Prov Park Access Road (8 miles east of Cache Creek). Last update: December 27th, 2026 at 7:10am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T07:10:47-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-27T15:24/"
+                                                                  "2026-12-27T12:26/"
                                                               ]
                                             },
-                               "lonlat":  "-122.9434,49.161020000000001"
+                               "lonlat":  "-121.35836,50.414270000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112371",
