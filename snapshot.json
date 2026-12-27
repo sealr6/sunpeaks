@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 06:30 -07:00",
-    "fetched_at_utc":  "2026-12-27T13:30:06Z",
+    "fetched_at_local":  "2026-12-27 06:40 -07:00",
+    "fetched_at_utc":  "2026-12-27T13:40:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -43,8 +43,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 6 EW BOTH",
-                               "description":  "Slippery sections between Aberdeen Road (Coldstream) and Gibson Road (6 miles east of Lumby). Last update: December 27th, 2026 at 6:24am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T06:24:46-07:00",
+                               "description":  "Slippery sections between Aberdeen Road (Coldstream) and Gibson Road (6 miles east of Lumby). Last update: December 27th, 2026 at 6:30am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:30:58-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-27T13:24/"
@@ -73,8 +73,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 97B BOTH",
-                               "description":  "Slippery sections between the start of Highway 97B (9 miles south of Salmon Arm) and Black Road (Salmon Arm). Last update: December 27th, 2026 at 5:12am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T05:12:02-07:00",
+                               "description":  "Slippery sections between the start of Highway 97B (9 miles south of Salmon Arm) and Black Road (Salmon Arm). Last update: December 27th, 2026 at 6:30am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:30:07-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-27T12:12/"
@@ -148,8 +148,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 97 BOTH",
-                               "description":  "Slippery sections between Crystal Waters Road (13 miles south of Coldstream) and Grandview Flats Road N (17 miles north of Vernon). Last update: December 27th, 2026 at 5:12am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T05:12:02-07:00",
+                               "description":  "Slippery sections between Crystal Waters Road (13 miles south of Coldstream) and Grandview Flats Road N (17 miles north of Vernon). Last update: December 27th, 2026 at 6:30am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:30:05-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-27T12:12/"
@@ -208,8 +208,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Slippery sections between Garret Road and Kennedy Lake Road (Princeton). Last update: December 27th, 2026 at 5:00am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T05:00:26-07:00",
+                               "description":  "Slippery sections between Garret Road and Kennedy Lake Road (Princeton). Last update: December 27th, 2026 at 6:32am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:32:47-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-26T23:32/"
@@ -238,8 +238,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Westside Rd BOTH",
-                               "description":  "Slippery sections between Shelter Cove and Highway 97 North (17 to 60 miles east of West Kelowna). Last update: December 27th, 2026 at 5:12am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T05:12:04-07:00",
+                               "description":  "Slippery sections between Shelter Cove and Highway 97 North (17 to 60 miles east of West Kelowna). Last update: December 27th, 2026 at 6:30am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:30:06-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-27T12:12/"
@@ -413,13 +413,28 @@
                                "lonlat":  "-118.69207,50.996569999999998"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-112353",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 3 BOTH",
+                               "description":  "Slippery sections between Highway 5A (near Princeton) and Daly Avenue (Hedley). Last update: December 27th, 2026 at 6:32am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:32:49-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-26T23:32/"
+                                                              ]
+                                            },
+                               "lonlat":  "-120.50493,49.458289999999998"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-112384",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 97C BOTH",
-                               "description":  "Compact snow and Slippery sections between Trepanier Road and Pennask Summit (Pennask Summit). Last update: December 27th, 2026 at 5:02am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T05:02:13-07:00",
+                               "description":  "Compact snow and Slippery sections between Trepanier Road and Pennask Summit (Pennask Summit). Last update: December 27th, 2026 at 6:33am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:33:10-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-27T12:02/"
@@ -463,8 +478,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 97A BOTH",
-                               "description":  "Slippery sections between the start of Highway 97A (26 miles south of Enderby) and Davidson Drive (5 miles south of Sicamous). Last update: December 27th, 2026 at 5:12am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T05:12:01-07:00",
+                               "description":  "Slippery sections between the start of Highway 97A (26 miles south of Enderby) and Davidson Drive (5 miles south of Sicamous). Last update: December 27th, 2026 at 6:30am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:30:07-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-27T12:12/"
@@ -533,13 +548,28 @@
                                "lonlat":  "-119.82857,49.259709999999998"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-112352",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 3 BOTH",
+                               "description":  "Slippery sections between Saturday Creek and Whipsaw Creek Road (Princeton). Last update: December 27th, 2026 at 6:32am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:32:48-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-26T23:32/"
+                                                              ]
+                                            },
+                               "lonlat":  "-120.57325,49.315109999999997"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-112262",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Slippery sections and Fog patches between Waverly Park Frtg (15 miles east of Chase) and Bernie Road (8 miles west of Sicamous). Last update: December 27th, 2026 at 6:24am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T06:24:22-07:00",
+                               "description":  "Slippery sections and Fog patches between Waverly Park Frtg (15 miles east of Chase) and Bernie Road (8 miles west of Sicamous). Last update: December 27th, 2026 at 6:31am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:31:08-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-25T23:15/"
@@ -913,8 +943,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 97C BOTH",
-                               "description":  "Compact snow and Slippery sections between Junction Highway 97 (West Kelowna) and Brenda Mine Road (10 miles east of Pennask Summit). Last update: December 27th, 2026 at 5:02am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T05:02:12-07:00",
+                               "description":  "Compact snow and Slippery sections between Junction Highway 97 (West Kelowna) and Brenda Mine Road (10 miles east of Pennask Summit). Last update: December 27th, 2026 at 6:33am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:33:08-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-27T12:02/"
@@ -958,8 +988,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 6 EW BOTH",
-                               "description":  "Slippery sections between Gibson Road (6 miles east of Lumby) and North Fork Road (Cherryville). Last update: December 27th, 2026 at 6:24am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T06:24:47-07:00",
+                               "description":  "Slippery sections between Gibson Road (6 miles east of Lumby) and North Fork Road (Cherryville). Last update: December 27th, 2026 at 6:30am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:30:59-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-27T13:24/"
@@ -1013,19 +1043,19 @@
                                "lonlat":  "-121.96151999999999,50.769129999999997"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112353",
-                               "event_type":  "ROAD_CONDITION",
+                               "id":  "drivebc.ca/RIDE-101111",
+                               "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 3 BOTH",
-                               "description":  "Slippery sections between Highway 5A (near Princeton) and Daly Avenue (Hedley). Last update: December 27th, 2026 at 5:00am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T05:00:28-07:00",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Highway 97 BOTH",
+                               "description":  "Construction work from Highway 97, 7km North of Summerland and Callan Rd to N Beach Rd. Starting 7:00 AM PDT on Tuesday September 8, 2026. From 6:30 AM to 5:00 PM PDT, weekdays. Speed Limit restriction: 70 km/h. Last update: December 18th, 2026 at 3:29pm PCT. Expect limited on-site activity  Dec 19 - Jan 4. Please obey all traffic signage and posted speed limits during this time. If motorists observe any suspicious activity around or in the work site, please contact the RCMP.",
+                               "updated":  "2026-12-18T15:29:18-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-26T23:32/"
+                                                                  "2026-09-08T14:00/"
                                                               ]
                                             },
-                               "lonlat":  "-120.50493,49.458289999999998"
+                               "lonlat":  "-119.69965000000001,49.656390000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111769",
@@ -1073,19 +1103,19 @@
                                "lonlat":  "-117.62546,49.517099999999999"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112352",
+                               "id":  "drivebc.ca/RIDE-110772",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Slippery sections between Saturday Creek and Whipsaw Creek Road (Princeton). Last update: December 27th, 2026 at 5:00am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T05:00:27-07:00",
+                               "description":  "Compact snow, Snowing and Winter driving conditions between First Avalanche Gate (17 miles east of Hope) and Saturday Creek (3 miles west of Sunday Summit). Last update: December 27th, 2026 at 3:10am PCT. Next update: December 28th, 2026 at 3:10am PCT.",
+                               "updated":  "2026-12-27T03:10:29-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-26T23:32/"
+                                                                  "2026-12-14T11:27/"
                                                               ]
                                             },
-                               "lonlat":  "-120.57325,49.315109999999997"
+                               "lonlat":  "-121.23515,49.276260000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111460",
@@ -1153,8 +1183,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 97A BOTH",
-                               "description":  "Slippery sections between Davidson Drive (5 miles south of Sicamous) and the end of Highway 97A (Sicamous). Last update: December 27th, 2026 at 6:23am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T06:23:56-07:00",
+                               "description":  "Slippery sections between Davidson Drive (5 miles south of Sicamous) and the end of Highway 97A (Sicamous). Last update: December 27th, 2026 at 6:30am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:30:20-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-27T12:08/"
@@ -1238,6 +1268,21 @@
                                "lonlat":  "-119.67299,50.955170000000003"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-112399",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 97 BOTH",
+                               "description":  "Slippery sections between Grandview Flats Road N (17 miles north of Vernon) and Monte Creek (Monte Creek). Last update: December 27th, 2026 at 6:30am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:30:04-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-27T13:30/"
+                                                              ]
+                                            },
+                               "lonlat":  "-119.31816999999999,50.40249"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-105212",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -1318,29 +1363,14 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 97B BOTH",
-                               "description":  "Slippery sections and Fog patches between Black Road and the end of Highway 97B (Salmon Arm). Last update: December 27th, 2026 at 6:24am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T06:24:23-07:00",
+                               "description":  "Slippery sections and Fog patches between Black Road and the end of Highway 97B (Salmon Arm). Last update: December 27th, 2026 at 6:30am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:30:29-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-25T23:15/"
                                                               ]
                                             },
                                "lonlat":  "-119.21083,50.664029999999997"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-101111",
-                               "event_type":  "CONSTRUCTION",
-                               "severity":  "MINOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Highway 97 BOTH",
-                               "description":  "Construction work from Highway 97, 7km North of Summerland and Callan Rd to N Beach Rd. Starting 7:00 AM PDT on Tuesday September 8, 2026. From 6:30 AM to 5:00 PM PDT, weekdays. Speed Limit restriction: 70 km/h. Last update: December 18th, 2026 at 3:29pm PCT. Expect limited on-site activity  Dec 19 - Jan 4. Please obey all traffic signage and posted speed limits during this time. If motorists observe any suspicious activity around or in the work site, please contact the RCMP.",
-                               "updated":  "2026-12-18T15:29:18-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-09-08T14:00/"
-                                                              ]
-                                            },
-                               "lonlat":  "-119.69965000000001,49.656390000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112394",
@@ -1438,8 +1468,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Slippery sections between Kennedy Lake Road and Copper Mountain Road (Princeton). Last update: December 27th, 2026 at 5:00am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T05:00:27-07:00",
+                               "description":  "Slippery sections between Kennedy Lake Road and Copper Mountain Road (Princeton). Last update: December 27th, 2026 at 6:32am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:32:49-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-26T23:32/"
@@ -1491,21 +1521,6 @@
                                                               ]
                                             },
                                "lonlat":  "-121.09204,50.230029999999999"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-110772",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 3 BOTH",
-                               "description":  "Compact snow, Snowing and Winter driving conditions between First Avalanche Gate (17 miles east of Hope) and Saturday Creek (3 miles west of Sunday Summit). Last update: December 27th, 2026 at 3:10am PCT. Next update: December 28th, 2026 at 3:10am PCT.",
-                               "updated":  "2026-12-27T03:10:29-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-14T11:27/"
-                                                              ]
-                                            },
-                               "lonlat":  "-121.23515,49.276260000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111676",
@@ -1573,8 +1588,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 6 EW BOTH",
-                               "description":  "Slippery sections between 25 Avenue (Vernon) and Aberdeen Road (Coldstream). Last update: December 27th, 2026 at 5:12am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T05:12:03-07:00",
+                               "description":  "Slippery sections between 25 Avenue (Vernon) and Aberdeen Road (Coldstream). Last update: December 27th, 2026 at 6:30am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:30:06-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-27T12:12/"
@@ -1798,8 +1813,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 5A BOTH",
-                               "description":  "Slippery sections between the start of Highway 5A (Princeton) and Gulliford Lake Rest Area (2 miles south of Gulliford Lake Rest Area). Last update: December 27th, 2026 at 5:00am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T05:00:39-07:00",
+                               "description":  "Slippery sections between the start of Highway 5A (Princeton) and Gulliford Lake Rest Area (2 miles south of Gulliford Lake Rest Area). Last update: December 27th, 2026 at 6:33am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:33:00-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-26T23:32/"
