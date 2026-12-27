@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 01:10 -07:00",
-    "fetched_at_utc":  "2026-12-27T08:10:06Z",
+    "fetched_at_local":  "2026-12-27 01:20 -07:00",
+    "fetched_at_utc":  "2026-12-27T08:20:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -203,6 +203,21 @@
                                "lonlat":  "-120.83199999999999,50.48845"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-112123",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Slushy with slippery sections and Winter driving conditions between Highway 7 (1 mile east of Hope) and Regent Street (near Yale). Last update: December 24th, 2026 at 2:42am PCT. Next update: December 25th, 2026 at 2:41am PCT.",
+                               "updated":  "2026-12-24T02:42:00-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-24T09:42/"
+                                                              ]
+                                            },
+                               "lonlat":  "-121.45715,49.396160000000002"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-100077",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -323,19 +338,19 @@
                                "lonlat":  "-119.21083,50.664029999999997"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112123",
+                               "id":  "drivebc.ca/RIDE-109768",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Slushy with slippery sections and Winter driving conditions between Highway 7 (1 mile east of Hope) and Regent Street (near Yale). Last update: December 24th, 2026 at 2:42am PCT. Next update: December 25th, 2026 at 2:41am PCT.",
-                               "updated":  "2026-12-24T02:42:00-07:00",
+                               "roads":  "Highway 6 EW BOTH",
+                               "description":  "Compact snow and Slippery sections between Monashee Summit (Monashee Summit) and Needles Ferry (Needles). Last update: December 26th, 2026 at 8:47pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-26T20:47:07-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-24T09:42/"
+                                                                  "2026-12-08T03:31/"
                                                               ]
                                             },
-                               "lonlat":  "-121.45715,49.396160000000002"
+                               "lonlat":  "-118.40009000000001,50.05462"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111677",
@@ -441,21 +456,6 @@
                                                               ]
                                             },
                                "lonlat":  "-120.50493,49.458289999999998"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-112363",
-                               "event_type":  "INCIDENT",
-                               "severity":  "MAJOR",
-                               "headline":  "INCIDENT",
-                               "roads":  "Other Roads N",
-                               "description":  "Vehicle fire at Main Street Offramp, In North Vancouver - District. Ramp blocked. Last update: December 27th, 2026 at 12:15am PCT. Next update: December 27th, 2026 at 1:00am PCT.",
-                               "updated":  "2026-12-27T00:15:40-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-27T02:02/"
-                                                              ]
-                                            },
-                               "lonlat":  "-123.02759,49.305950000000003"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111678",
@@ -966,21 +966,6 @@
                                                               ]
                                             },
                                "lonlat":  "-123.51566,49.406779999999998"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-109768",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 6 EW BOTH",
-                               "description":  "Compact snow and Slippery sections between Monashee Summit (Monashee Summit) and Needles Ferry (Needles). Last update: December 26th, 2026 at 8:47pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-26T20:47:07-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-08T03:31/"
-                                                              ]
-                                            },
-                               "lonlat":  "-118.40009000000001,50.05462"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111780",
