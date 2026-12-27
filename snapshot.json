@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 10:50 -07:00",
-    "fetched_at_utc":  "2026-12-27T17:50:07Z",
+    "fetched_at_local":  "2026-12-27 11:00 -07:00",
+    "fetched_at_utc":  "2026-12-27T18:00:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -306,6 +306,21 @@
                                                               ]
                                             },
                                "lonlat":  "-122.33817000000001,49.038150000000002"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-112420",
+                               "event_type":  "INCIDENT",
+                               "severity":  "MINOR",
+                               "headline":  "INCIDENT",
+                               "roads":  "Other Roads E",
+                               "description":  "Vehicle incident at Deltaport Way Offramp, On-ramp to Hwy 17A northbound. Entrance ramp closed. Last update: December 27th, 2026 at 10:52am PCT. Next update: December 27th, 2026 at 12:00pm PCT.",
+                               "updated":  "2026-12-27T10:52:45-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-27T17:52/"
+                                                              ]
+                                            },
+                               "lonlat":  "-123.05576000000001,49.059449999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-109768",
@@ -1926,7 +1941,7 @@
     "snow_next_12h_cm":  {
                              "Coquihalla Summit":  {
                                                        "total_cm":  0.8,
-                                                       "min_temp_c":  -8.3
+                                                       "min_temp_c":  -9.5
                                                    },
                              "Merritt":  {
                                              "total_cm":  0,
@@ -1934,7 +1949,7 @@
                                          },
                              "Kamloops":  {
                                               "total_cm":  0,
-                                              "min_temp_c":  2
+                                              "min_temp_c":  1.6
                                           },
                              "Sun Peaks":  {
                                                "total_cm":  0,
@@ -1942,11 +1957,11 @@
                                            },
                              "Boston Bar":  {
                                                 "total_cm":  0,
-                                                "min_temp_c":  3.8
+                                                "min_temp_c":  1.7
                                             },
                              "Lytton":  {
                                             "total_cm":  0,
-                                            "min_temp_c":  1.4
+                                            "min_temp_c":  1.5
                                         },
                              "Cache Creek":  {
                                                  "total_cm":  0,
@@ -1954,11 +1969,11 @@
                                              },
                              "Whistler":  {
                                               "total_cm":  0,
-                                              "min_temp_c":  0.7
+                                              "min_temp_c":  1.2
                                           },
                              "Duffey Lake summit":  {
                                                         "total_cm":  0.8,
-                                                        "min_temp_c":  -7.3
+                                                        "min_temp_c":  -4.9
                                                     },
                              "Lillooet":  {
                                               "total_cm":  0,
