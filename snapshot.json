@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 03:50 -07:00",
-    "fetched_at_utc":  "2026-12-27T10:50:06Z",
+    "fetched_at_local":  "2026-12-27 04:00 -07:00",
+    "fetched_at_utc":  "2026-12-27T11:00:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1888,7 +1888,7 @@
                   ],
     "snow_next_12h_cm":  {
                              "Coquihalla Summit":  {
-                                                       "total_cm":  4.6,
+                                                       "total_cm":  3.8,
                                                        "min_temp_c":  -5.1
                                                    },
                              "Merritt":  {
@@ -1920,7 +1920,7 @@
                                               "min_temp_c":  0
                                           },
                              "Duffey Lake summit":  {
-                                                        "total_cm":  0.9,
+                                                        "total_cm":  1.1,
                                                         "min_temp_c":  -4.1
                                                     },
                              "Lillooet":  {
