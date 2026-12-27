@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 06:20 -07:00",
-    "fetched_at_utc":  "2026-12-27T13:20:06Z",
+    "fetched_at_local":  "2026-12-27 06:30 -07:00",
+    "fetched_at_utc":  "2026-12-27T13:30:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -36,6 +36,21 @@
                                                               ]
                                             },
                                "lonlat":  "-118.99981,49.057189999999999"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-112397",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 6 EW BOTH",
+                               "description":  "Slippery sections between Aberdeen Road (Coldstream) and Gibson Road (6 miles east of Lumby). Last update: December 27th, 2026 at 6:24am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-27T06:24:46-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-27T13:24/"
+                                                              ]
+                                            },
+                               "lonlat":  "-119.22969999999999,50.241520000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-107630",
@@ -493,8 +508,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 6 EW BOTH",
-                               "description":  "Compact snow and Slippery sections between North Fork Road (Cherryville) and Monashee Summit (Monashee Summit). Last update: December 27th, 2026 at 5:08am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T05:08:55-07:00",
+                               "description":  "Compact snow and Slippery sections between North Fork Road (Cherryville) and Monashee Summit (Monashee Summit). Last update: December 27th, 2026 at 6:24am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-27T06:24:53-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-25T23:14/"
@@ -523,8 +538,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Slippery sections between Waverly Park Frtg (15 miles east of Chase) and Bernie Road (8 miles west of Sicamous). Last update: December 27th, 2026 at 5:12am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T05:12:13-07:00",
+                               "description":  "Slippery sections and Fog patches between Waverly Park Frtg (15 miles east of Chase) and Bernie Road (8 miles west of Sicamous). Last update: December 27th, 2026 at 6:24am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-27T06:24:22-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-25T23:15/"
@@ -938,6 +953,21 @@
                                "lonlat":  "-122.80629401,49.226968380000002"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-112398",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 6 EW BOTH",
+                               "description":  "Slippery sections between Gibson Road (6 miles east of Lumby) and North Fork Road (Cherryville). Last update: December 27th, 2026 at 6:24am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-27T06:24:47-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-27T13:24/"
+                                                              ]
+                                            },
+                               "lonlat":  "-118.87271,50.251739999999998"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-111714",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -1123,8 +1153,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 97A BOTH",
-                               "description":  "Slippery sections between Davidson Drive (5 miles south of Sicamous) and the end of Highway 97A (Sicamous). Last update: December 27th, 2026 at 5:08am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T05:08:35-07:00",
+                               "description":  "Slippery sections between Davidson Drive (5 miles south of Sicamous) and the end of Highway 97A (Sicamous). Last update: December 27th, 2026 at 6:23am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-27T06:23:56-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-27T12:08/"
@@ -1183,8 +1213,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Slippery sections between Canoe Beach Drive NE and Perry River Bridge (Sicamous). Last update: December 27th, 2026 at 5:08am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T05:08:34-07:00",
+                               "description":  "Slippery sections between Canoe Beach Drive NE and Perry River Bridge (Sicamous). Last update: December 27th, 2026 at 6:23am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-27T06:23:55-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-27T12:08/"
@@ -1288,8 +1318,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 97B BOTH",
-                               "description":  "Slippery sections between Black Road and the end of Highway 97B (Salmon Arm). Last update: December 27th, 2026 at 5:12am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T05:12:18-07:00",
+                               "description":  "Slippery sections and Fog patches between Black Road and the end of Highway 97B (Salmon Arm). Last update: December 27th, 2026 at 6:24am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-27T06:24:23-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-25T23:15/"
