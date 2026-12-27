@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 18:00 -07:00",
-    "fetched_at_utc":  "2026-12-27T01:00:07Z",
+    "fetched_at_local":  "2026-12-26 18:10 -07:00",
+    "fetched_at_utc":  "2026-12-27T01:10:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1468,8 +1468,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 23 BOTH",
-                               "description":  "Compact snow and Slippery sections between Junction Highway 31 and Junction Highway 1 (Revelstoke). Last update: December 26th, 2026 at 5:22pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-26T17:22:59-07:00",
+                               "description":  "Compact snow, Limited visibility with snow and Slushy with slippery sections between Junction Highway 31 and Junction Highway 1 (Revelstoke). Last update: December 26th, 2026 at 5:59pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-26T17:59:28-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-20T10:31/"
