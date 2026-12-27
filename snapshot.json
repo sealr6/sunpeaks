@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 08:40 -07:00",
-    "fetched_at_utc":  "2026-12-27T15:40:07Z",
+    "fetched_at_local":  "2026-12-27 08:50 -07:00",
+    "fetched_at_utc":  "2026-12-27T15:50:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -158,34 +158,19 @@
                                "lonlat":  "-122.22484,50.736229999999999"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112389",
+                               "id":  "drivebc.ca/RIDE-112045",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 97 BOTH",
-                               "description":  "Slippery sections between Crystal Waters Road (13 miles south of Coldstream) and Grandview Flats Road N (17 miles north of Vernon). Last update: December 27th, 2026 at 6:30am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-27T06:30:05-07:00",
+                               "roads":  "Highway 99 BOTH",
+                               "description":  "Compact snow and Winter driving conditions between Kwetsa Road (Pemberton) and Seton Lake Road (38 miles south of Lillooet). Last update: December 27th, 2026 at 6:12am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-27T06:12:12-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-27T12:12/"
+                                                                  "2026-12-23T17:52/"
                                                               ]
                                             },
-                               "lonlat":  "-119.38493,50.133920000000003"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-111091",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 5 BOTH",
-                               "description":  "Snowing between Exit 228: Coquihalla Lakes Road (9 miles north of Coquihalla Summit) and Exit 256: Coldwater Road (29 miles south of Merritt). Last update: December 27th, 2026 at 6:51am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-27T06:51:28-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-16T03:51/"
-                                                              ]
-                                            },
-                               "lonlat":  "-121.00669000000001,49.656359999999999"
+                               "lonlat":  "-122.74567999999999,50.31082"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-102273",
@@ -353,19 +338,19 @@
                                "lonlat":  "-117.90093,50.523150000000001"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112045",
+                               "id":  "drivebc.ca/RIDE-111766",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 99 BOTH",
-                               "description":  "Compact snow and Winter driving conditions between Kwetsa Road (Pemberton) and Seton Lake Road (38 miles south of Lillooet). Last update: December 27th, 2026 at 6:12am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T06:12:12-07:00",
+                               "roads":  "Highway 6 NS BOTH",
+                               "description":  "Compact snow and Slippery sections between Gravel Pit Road (2 miles south of Slocan) and Slocan Park Road (3 miles south of Passmore). Last update: December 27th, 2026 at 6:48am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:48:44-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-23T17:52/"
+                                                                  "2026-12-21T04:04/"
                                                               ]
                                             },
-                               "lonlat":  "-122.74567999999999,50.31082"
+                               "lonlat":  "-117.46684999999999,49.753999999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111087",
@@ -803,19 +788,19 @@
                                "lonlat":  "-118.47317,50.927680000000002"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112403",
-                               "event_type":  "ROAD_CONDITION",
+                               "id":  "drivebc.ca/RIDE-109701",
+                               "event_type":  "INCIDENT",
                                "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 22 BOTH",
-                               "description":  "Compact snow and Slippery sections between Second Street (near Trail) and the end of Highway 22 (Castlegar). Last update: December 27th, 2026 at 6:50am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-27T06:50:30-07:00",
+                               "headline":  "INCIDENT",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Wildlife advisory from Highway 1, In Sicamous and At Kerr Road to 11km Northeast of Sicamous and At Cambie-Solsqua Road. Until 11:30 AM PCT on Wednesday December 30, 2026. Last update: December 7th, 2026 at 8:38am PCT. Please watch for wildlife crossing the highway.",
+                               "updated":  "2026-12-07T08:38:31-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-27T13:50/"
+                                                                  "2026-12-07T15:37/2026-12-30T18:30"
                                                               ]
                                             },
-                               "lonlat":  "-117.71566,49.096910000000001"
+                               "lonlat":  "-118.94920999999999,50.848730000000003"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111767",
@@ -1298,21 +1283,6 @@
                                "lonlat":  "-119.08807,50.788980000000002"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-109701",
-                               "event_type":  "INCIDENT",
-                               "severity":  "MINOR",
-                               "headline":  "INCIDENT",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Wildlife advisory from Highway 1, In Sicamous and At Kerr Road to 11km Northeast of Sicamous and At Cambie-Solsqua Road. Until 11:30 AM PCT on Wednesday December 30, 2026. Last update: December 7th, 2026 at 8:38am PCT. Please watch for wildlife crossing the highway.",
-                               "updated":  "2026-12-07T08:38:31-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-07T15:37/2026-12-30T18:30"
-                                                              ]
-                                            },
-                               "lonlat":  "-118.94920999999999,50.848730000000003"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-112058",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MAJOR",
@@ -1568,6 +1538,21 @@
                                "lonlat":  "-118.22393,49.000250000000001"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-112390",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 6 EW BOTH",
+                               "description":  "Slippery sections between 25 Avenue (Vernon) and Aberdeen Road (Coldstream). Last update: December 27th, 2026 at 6:30am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:30:06-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-27T12:12/"
+                                                              ]
+                                            },
+                               "lonlat":  "-119.27383,50.260939999999998"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-110772",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -1598,19 +1583,19 @@
                                "lonlat":  "-122.2766,50.419870000000003"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-111766",
+                               "id":  "drivebc.ca/RIDE-112403",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 6 NS BOTH",
-                               "description":  "Compact snow and Slippery sections between Gravel Pit Road (2 miles south of Slocan) and Slocan Park Road (3 miles south of Passmore). Last update: December 27th, 2026 at 6:48am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-27T06:48:44-07:00",
+                               "roads":  "Highway 22 BOTH",
+                               "description":  "Compact snow and Slippery sections between Second Street (near Trail) and the end of Highway 22 (Castlegar). Last update: December 27th, 2026 at 6:50am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:50:30-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-21T04:04/"
+                                                                  "2026-12-27T13:50/"
                                                               ]
                                             },
-                               "lonlat":  "-117.46684999999999,49.753999999999998"
+                               "lonlat":  "-117.71566,49.096910000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112100",
@@ -1643,34 +1628,19 @@
                                "lonlat":  "-119.00003,49.057299999999998"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112390",
+                               "id":  "drivebc.ca/RIDE-112389",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 6 EW BOTH",
-                               "description":  "Slippery sections between 25 Avenue (Vernon) and Aberdeen Road (Coldstream). Last update: December 27th, 2026 at 6:30am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-27T06:30:06-07:00",
+                               "roads":  "Highway 97 BOTH",
+                               "description":  "Slippery sections between Crystal Waters Road (13 miles south of Coldstream) and Grandview Flats Road N (17 miles north of Vernon). Last update: December 27th, 2026 at 6:30am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:30:05-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-27T12:12/"
                                                               ]
                                             },
-                               "lonlat":  "-119.27383,50.260939999999998"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-110944",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 5 BOTH",
-                               "description":  "Snowing between Exit 202: Portia (11 miles south of Great Bear Snowshed) and Exit 228: Coquihalla Lakes Road (9 miles north of Coquihalla Summit). Last update: December 27th, 2026 at 6:51am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-27T06:51:27-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-15T12:04/"
-                                                              ]
-                                            },
-                               "lonlat":  "-121.19942,49.50564"
+                               "lonlat":  "-119.38493,50.133920000000003"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112311",
