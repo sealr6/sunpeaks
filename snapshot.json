@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 06:10 -07:00",
-    "fetched_at_utc":  "2026-12-27T13:10:06Z",
+    "fetched_at_local":  "2026-12-27 06:20 -07:00",
+    "fetched_at_utc":  "2026-12-27T13:20:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -233,21 +233,6 @@
                                "lonlat":  "-119.49805000000001,50.061030000000002"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112040",
-                               "event_type":  "CONSTRUCTION",
-                               "severity":  "MINOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Highway 1 E",
-                               "description":  "Construction work from Highway 1, In Abbotsford and Exit 83 Mt. Lehman Rd to In Abbotsford and Exit 87 Clearbrook Rd. Starting 8:30 PM PDT on Tuesday October 13, 2026 until 5:30 AM PCT on Wednesday March 31, 2027. From 8:30 PM to 5:30 AM PDT the next day, every day. Right lane blocked. Last update: December 23rd, 2026 at 9:58am PCT. Speed reduction to 80 km/h.",
-                               "updated":  "2026-12-23T09:58:52-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-10-14T03:30/2027-03-31T12:30"
-                                                              ]
-                                            },
-                               "lonlat":  "-122.38141,49.05762"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-100077",
                                "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
@@ -323,19 +308,19 @@
                                "lonlat":  "-122.33817000000001,49.038150000000002"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112123",
+                               "id":  "drivebc.ca/RIDE-109768",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Slushy with slippery sections and Winter driving conditions between Highway 7 (1 mile east of Hope) and Regent Street (near Yale). Last update: December 24th, 2026 at 2:42am PCT. Next update: December 25th, 2026 at 2:41am PCT.",
-                               "updated":  "2026-12-24T02:42:00-07:00",
+                               "roads":  "Highway 6 EW BOTH",
+                               "description":  "Compact snow and Slippery sections between Monashee Summit (Monashee Summit) and Needles Ferry (Needles). Last update: December 27th, 2026 at 4:49am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-27T04:49:18-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-24T09:42/"
+                                                                  "2026-12-08T03:31/"
                                                               ]
                                             },
-                               "lonlat":  "-121.45715,49.396160000000002"
+                               "lonlat":  "-118.40009000000001,50.05462"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111677",
@@ -358,8 +343,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 99 BOTH",
-                               "description":  "Compact snow and Winter driving conditions between Kwetsa Road (Pemberton) and Seton Lake Road (38 miles south of Lillooet). Last update: December 24th, 2026 at 4:39pm PCT. Next update: December 25th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-24T16:39:52-07:00",
+                               "description":  "Compact snow and Winter driving conditions between Kwetsa Road (Pemberton) and Seton Lake Road (38 miles south of Lillooet). Last update: December 27th, 2026 at 6:12am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-27T06:12:12-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-23T17:52/"
@@ -833,19 +818,19 @@
                                "lonlat":  "-117.29519999999999,49.487229999999997"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112318",
+                               "id":  "drivebc.ca/RIDE-112337",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 99 BOTH",
-                               "description":  "Slushy with slippery sections between Trudys Landing (Whistler) and Kwetsa Road (Pemberton). Last update: December 26th, 2026 at 9:23am PCT. Next update: December 26th, 2026 at 1:00pm PCT.",
-                               "updated":  "2026-12-26T09:23:56-07:00",
+                               "roads":  "Highway 97C BOTH",
+                               "description":  "Slippery sections between Highland Valley Copper Mine and the end of Highway 97C (Ashcroft). Last update: December 27th, 2026 at 5:26am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
+                               "updated":  "2026-12-27T05:26:06-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-26T16:23/"
+                                                                  "2026-12-26T23:15/"
                                                               ]
                                             },
-                               "lonlat":  "-122.93785,50.153170000000003"
+                               "lonlat":  "-121.00313,50.47878"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111763",
@@ -951,21 +936,6 @@
                                                               ]
                                             },
                                "lonlat":  "-122.80629401,49.226968380000002"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-112337",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 97C BOTH",
-                               "description":  "Slippery sections between Highland Valley Copper Mine and the end of Highway 97C (Ashcroft). Last update: December 27th, 2026 at 5:26am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T05:26:06-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-26T23:15/"
-                                                              ]
-                                            },
-                               "lonlat":  "-121.00313,50.47878"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111714",
@@ -1493,19 +1463,19 @@
                                "lonlat":  "-121.09204,50.230029999999999"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112056",
-                               "event_type":  "CONSTRUCTION",
-                               "severity":  "MAJOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Highway 99 BOTH",
-                               "description":  "Avalanche control activities from Highway 99, 50km Southwest of Lillooet and 4km Southwest of Blowdown Creek Forest Service Road to 35km East of Pemberton and At Duffy Lake Salt Shed. Starting 10:00 AM PCT on Monday December 28, 2026 until 2:00 PM PCT on Monday December 28, 2026. Expect delay of 30 minutes. Watch for traffic control. Last update: December 23rd, 2026 at 3:13pm PCT.",
-                               "updated":  "2026-12-23T15:13:40-07:00",
+                               "id":  "drivebc.ca/RIDE-110772",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 3 BOTH",
+                               "description":  "Compact snow, Snowing and Winter driving conditions between First Avalanche Gate (17 miles east of Hope) and Saturday Creek (3 miles west of Sunday Summit). Last update: December 27th, 2026 at 3:10am PCT. Next update: December 28th, 2026 at 3:10am PCT.",
+                               "updated":  "2026-12-27T03:10:29-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-28T17:00/2026-12-28T21:00"
+                                                                  "2026-12-14T11:27/"
                                                               ]
                                             },
-                               "lonlat":  "-122.2766,50.419870000000003"
+                               "lonlat":  "-121.23515,49.276260000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111676",
@@ -1553,19 +1523,19 @@
                                "lonlat":  "-120.83713,50.136580000000002"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-109768",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 6 EW BOTH",
-                               "description":  "Compact snow and Slippery sections between Monashee Summit (Monashee Summit) and Needles Ferry (Needles). Last update: December 27th, 2026 at 4:49am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T04:49:18-07:00",
+                               "id":  "drivebc.ca/RIDE-112056",
+                               "event_type":  "CONSTRUCTION",
+                               "severity":  "MAJOR",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Highway 99 BOTH",
+                               "description":  "Avalanche control activities from Highway 99, 50km Southwest of Lillooet and 4km Southwest of Blowdown Creek Forest Service Road to 35km East of Pemberton and At Duffy Lake Salt Shed. Starting 10:00 AM PCT on Monday December 28, 2026 until 2:00 PM PCT on Monday December 28, 2026. Expect delay of 30 minutes. Watch for traffic control. Last update: December 23rd, 2026 at 3:13pm PCT.",
+                               "updated":  "2026-12-23T15:13:40-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-08T03:31/"
+                                                                  "2026-12-28T17:00/2026-12-28T21:00"
                                                               ]
                                             },
-                               "lonlat":  "-118.40009000000001,50.05462"
+                               "lonlat":  "-122.2766,50.419870000000003"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112390",
@@ -1703,19 +1673,19 @@
                                "lonlat":  "-122.33837,49.038260000000001"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112317",
-                               "event_type":  "ROAD_CONDITION",
+                               "id":  "drivebc.ca/RIDE-112040",
+                               "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 99 BOTH",
-                               "description":  "Slushy with slippery sections between Clarke Drive (Squamish) and Autumn Drive (Whistler). Last update: December 26th, 2026 at 9:23am PCT. Next update: December 26th, 2026 at 1:00pm PCT.",
-                               "updated":  "2026-12-26T09:23:55-07:00",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Highway 1 E",
+                               "description":  "Construction work from Highway 1, In Abbotsford and Exit 83 Mt. Lehman Rd to In Abbotsford and Exit 87 Clearbrook Rd. Starting 8:30 PM PDT on Tuesday October 13, 2026 until 5:30 AM PCT on Wednesday March 31, 2027. From 8:30 PM to 5:30 AM PDT the next day, every day. Right lane blocked. Last update: December 23rd, 2026 at 9:58am PCT. Speed reduction to 80 km/h.",
+                               "updated":  "2026-12-23T09:58:52-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-26T16:23/"
+                                                                  "2026-10-14T03:30/2027-03-31T12:30"
                                                               ]
                                             },
-                               "lonlat":  "-123.14473,49.695169999999997"
+                               "lonlat":  "-122.38141,49.05762"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-110906",
@@ -1821,21 +1791,6 @@
                                                               ]
                                             },
                                "lonlat":  "-121.91683,49.307940000000002"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-110772",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 3 BOTH",
-                               "description":  "Compact snow, Snowing and Winter driving conditions between First Avalanche Gate (17 miles east of Hope) and Saturday Creek (3 miles west of Sunday Summit). Last update: December 27th, 2026 at 3:10am PCT. Next update: December 28th, 2026 at 3:10am PCT.",
-                               "updated":  "2026-12-27T03:10:29-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-14T11:27/"
-                                                              ]
-                                            },
-                               "lonlat":  "-121.23515,49.276260000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112311",
