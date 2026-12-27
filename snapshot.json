@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 11:30 -07:00",
-    "fetched_at_utc":  "2026-12-27T18:30:07Z",
+    "fetched_at_local":  "2026-12-27 11:40 -07:00",
+    "fetched_at_utc":  "2026-12-27T18:40:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -343,8 +343,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 23 BOTH",
-                               "description":  "Compact snow and Slippery sections between Butnham Road and Shelter Bay Provincial Pk (Nakusp). Last update: December 27th, 2026 at 6:49am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-27T06:49:20-07:00",
+                               "description":  "Compact snow and Slippery sections between Butnham Road and Shelter Bay Provincial Pk (Nakusp). Last update: December 27th, 2026 at 11:29am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T11:29:03-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-20T11:57/"
@@ -463,8 +463,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 23 BOTH",
-                               "description":  "Compact snow and Slippery sections between Junction Highway 6 and Butnham Road (Nakusp). Last update: December 27th, 2026 at 6:49am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-27T06:49:21-07:00",
+                               "description":  "Compact snow and Slippery sections between Junction Highway 6 and Butnham Road (Nakusp). Last update: December 27th, 2026 at 11:29am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T11:29:04-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-20T11:57/"
@@ -538,8 +538,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 6 EW BOTH",
-                               "description":  "Compact snow and Slippery sections between North Fork Road (Cherryville) and Monashee Summit (Monashee Summit). Last update: December 27th, 2026 at 6:24am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T06:24:53-07:00",
+                               "description":  "Compact snow and Slippery sections between North Fork Road (Cherryville) and Monashee Summit (Monashee Summit). Last update: December 27th, 2026 at 11:38am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T11:38:12-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-25T23:14/"
@@ -1078,8 +1078,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 6 NS BOTH",
-                               "description":  "Compact snow and Slippery sections between Slocan Park Road (3 miles south of Passmore) and Junction Highway 3A (Playmor Junction). Last update: December 27th, 2026 at 6:48am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-27T06:48:48-07:00",
+                               "description":  "Slippery sections between Slocan Park Road (3 miles south of Passmore) and Junction Highway 3A (Playmor Junction). Last update: December 27th, 2026 at 11:28am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T11:28:25-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T04:04/"
@@ -1108,8 +1108,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 6 NS BOTH",
-                               "description":  "Slippery sections between Junction Highway 3A (Nelson) and Spruce Street (11 miles north of Salmo). Last update: December 27th, 2026 at 6:48am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-27T06:48:56-07:00",
+                               "description":  "Slippery sections and Compact snow between Junction Highway 3A (Nelson) and Spruce Street (11 miles north of Salmo). Last update: December 27th, 2026 at 11:28am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T11:28:45-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T04:05/"
@@ -1123,8 +1123,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 6 NS BOTH",
-                               "description":  "Compact snow and Slippery sections between Gravel Pit Road (2 miles south of Slocan) and Slocan Park Road (3 miles south of Passmore). Last update: December 27th, 2026 at 6:48am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-27T06:48:44-07:00",
+                               "description":  "Slippery sections between Gravel Pit Road (2 miles south of Slocan) and Slocan Park Road (3 miles south of Passmore). Last update: December 27th, 2026 at 11:28am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T11:28:25-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T04:04/"
@@ -1213,8 +1213,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Slippery sections between Canoe Beach Drive NE and Perry River Bridge (Sicamous). Last update: December 27th, 2026 at 6:23am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T06:23:55-07:00",
+                               "description":  "Slippery sections between Canoe Beach Drive NE and Perry River Bridge (Sicamous). Last update: December 27th, 2026 at 11:38am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T11:38:10-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-27T12:08/"
@@ -1318,8 +1318,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 31 BOTH",
-                               "description":  "Compact snow and Slippery sections between Goat Range Provincial Pk and Junction Highway 23 (Trout Lake). Last update: December 27th, 2026 at 6:49am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-27T06:49:44-07:00",
+                               "description":  "Compact snow and Slippery sections between Goat Range Provincial Pk and Junction Highway 23 (Trout Lake). Last update: December 27th, 2026 at 11:29am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T11:29:20-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-13T11:58/"
