@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 22:20 -07:00",
-    "fetched_at_utc":  "2026-12-27T05:20:07Z",
+    "fetched_at_local":  "2026-12-26 22:30 -07:00",
+    "fetched_at_utc":  "2026-12-27T05:30:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -321,6 +321,21 @@
                                                               ]
                                             },
                                "lonlat":  "-121.91683,49.307940000000002"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-112263",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 97B BOTH",
+                               "description":  "Slippery sections between Black Road and the end of Highway 97B (Salmon Arm). Last update: December 26th, 2026 at 4:28pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-26T16:28:50-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-25T23:15/"
+                                                              ]
+                                            },
+                               "lonlat":  "-119.21083,50.664029999999997"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112123",
@@ -1043,21 +1058,6 @@
                                "lonlat":  "-117.71566,49.096910000000001"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-100066",
-                               "event_type":  "CONSTRUCTION",
-                               "severity":  "MAJOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Other Roads BOTH",
-                               "description":  "Bridge construction. Starting Mon Mar 9. Reduced to one lane in each direction. Expect delays northbound on Mt Lehman Rd and on the westbound Highway 1 on-ramp. More info: https://www2.gov.bc.ca/gov/content/transportation-projects/fraser-valley-highway1/264th-street-to-mt-lehman-road/mt-lehman-road-interchange.",
-                               "updated":  "2026-06-24T19:18:54-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-03-09T15:00/"
-                                                              ]
-                                            },
-                               "lonlat":  "-122.3815195,49.057704059999999"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-112345",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -1163,19 +1163,19 @@
                                "lonlat":  "-117.61844000000001,49.328949999999999"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112338",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 99 BOTH",
-                               "description":  "Slippery sections between Hat Creek Road and the end of Highway 99 (50 to 71 miles north of Lillooet). Last update: December 26th, 2026 at 4:15pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-26T16:15:50-07:00",
+                               "id":  "drivebc.ca/RIDE-100066",
+                               "event_type":  "CONSTRUCTION",
+                               "severity":  "MAJOR",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Other Roads BOTH",
+                               "description":  "Bridge construction. Starting Mon Mar 9. Reduced to one lane in each direction. Expect delays northbound on Mt Lehman Rd and on the westbound Highway 1 on-ramp. More info: https://www2.gov.bc.ca/gov/content/transportation-projects/fraser-valley-highway1/264th-street-to-mt-lehman-road/mt-lehman-road-interchange.",
+                               "updated":  "2026-06-24T19:18:54-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-26T23:15/"
+                                                                  "2026-03-09T15:00/"
                                                               ]
                                             },
-                               "lonlat":  "-121.61158,50.796210000000002"
+                               "lonlat":  "-122.3815195,49.057704059999999"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112366",
@@ -1483,8 +1483,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 23 BOTH",
-                               "description":  "Compact snow and Slushy with slippery sections between Junction Highway 1 and Downie Ck. Bridge (Revelstoke). Last update: December 26th, 2026 at 5:23pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-26T17:23:00-07:00",
+                               "description":  "Compact snow, Slushy with slippery sections and Limited visibility with snow between Junction Highway 1 and Downie Ck. Bridge (Revelstoke). Last update: December 26th, 2026 at 10:18pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-26T22:18:50-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-20T10:31/"
@@ -1868,19 +1868,19 @@
                                "lonlat":  "-120.50519,49.458129999999997"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112263",
+                               "id":  "drivebc.ca/RIDE-112338",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 97B BOTH",
-                               "description":  "Slippery sections between Black Road and the end of Highway 97B (Salmon Arm). Last update: December 26th, 2026 at 4:28pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-26T16:28:50-07:00",
+                               "roads":  "Highway 99 BOTH",
+                               "description":  "Slippery sections between Hat Creek Road and the end of Highway 99 (50 to 71 miles north of Lillooet). Last update: December 26th, 2026 at 4:15pm PCT. Next update: December 27th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-26T16:15:50-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-25T23:15/"
+                                                                  "2026-12-26T23:15/"
                                                               ]
                                             },
-                               "lonlat":  "-119.21083,50.664029999999997"
+                               "lonlat":  "-121.61158,50.796210000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112370",
