@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 08:20 -07:00",
-    "fetched_at_utc":  "2026-12-27T15:20:06Z",
+    "fetched_at_local":  "2026-12-27 08:30 -07:00",
+    "fetched_at_utc":  "2026-12-27T15:30:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1163,6 +1163,21 @@
                                "lonlat":  "-117.37214,49.99147"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-112395",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Slippery sections between Nicoamen River Road (near Spences Bridge) and Juniper Beach Prov Park Access Road (8 miles east of Cache Creek). Last update: December 27th, 2026 at 7:10am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T07:10:47-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-27T12:26/"
+                                                              ]
+                                            },
+                               "lonlat":  "-121.35836,50.414270000000002"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-109966",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -1718,19 +1733,19 @@
                                "lonlat":  "-122.51437,49.109780000000001"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112395",
-                               "event_type":  "ROAD_CONDITION",
+                               "id":  "drivebc.ca/RIDE-112416",
+                               "event_type":  "INCIDENT",
                                "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Slippery sections between Nicoamen River Road (near Spences Bridge) and Juniper Beach Prov Park Access Road (8 miles east of Cache Creek). Last update: December 27th, 2026 at 7:10am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-27T07:10:47-07:00",
+                               "headline":  "INCIDENT",
+                               "roads":  "Highway 91 S",
+                               "description":  "Vehicle stall at Highway 91, In Delta. Right lane blocked. Last update: December 27th, 2026 at 8:24am PCT. Next update: December 27th, 2026 at 9:30am PCT.",
+                               "updated":  "2026-12-27T08:24:33-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-27T12:26/"
+                                                                  "2026-12-27T15:24/"
                                                               ]
                                             },
-                               "lonlat":  "-121.35836,50.414270000000002"
+                               "lonlat":  "-122.9434,49.161020000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112371",
