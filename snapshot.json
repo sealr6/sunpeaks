@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 06:40 -07:00",
-    "fetched_at_utc":  "2026-12-27T13:40:06Z",
+    "fetched_at_local":  "2026-12-27 06:50 -07:00",
+    "fetched_at_utc":  "2026-12-27T13:50:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -548,21 +548,6 @@
                                "lonlat":  "-119.82857,49.259709999999998"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112352",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 3 BOTH",
-                               "description":  "Slippery sections between Saturday Creek and Whipsaw Creek Road (Princeton). Last update: December 27th, 2026 at 6:32am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-27T06:32:48-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-26T23:32/"
-                                                              ]
-                                            },
-                               "lonlat":  "-120.57325,49.315109999999997"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-112262",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
@@ -853,8 +838,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3A BOTH",
-                               "description":  "Compact snow and Slushy with slippery sections between Junction Highway 6NS (near Nelson) and Kootenay Bay Ferry (Balfour). Last update: December 27th, 2026 at 4:51am PCT. Next update: December 27th, 2026 at 7:00am PCT.",
-                               "updated":  "2026-12-27T04:51:15-07:00",
+                               "description":  "Slippery sections between Junction Highway 6NS (near Nelson) and Kootenay Bay Ferry (Balfour). Last update: December 27th, 2026 at 6:48am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:48:14-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T04:05/"
@@ -1103,19 +1088,19 @@
                                "lonlat":  "-117.62546,49.517099999999999"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-110772",
+                               "id":  "drivebc.ca/RIDE-112352",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Compact snow, Snowing and Winter driving conditions between First Avalanche Gate (17 miles east of Hope) and Saturday Creek (3 miles west of Sunday Summit). Last update: December 27th, 2026 at 3:10am PCT. Next update: December 28th, 2026 at 3:10am PCT.",
-                               "updated":  "2026-12-27T03:10:29-07:00",
+                               "description":  "Slippery sections between Saturday Creek and Whipsaw Creek Road (Princeton). Last update: December 27th, 2026 at 6:32am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
+                               "updated":  "2026-12-27T06:32:48-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-14T11:27/"
+                                                                  "2026-12-26T23:32/"
                                                               ]
                                             },
-                               "lonlat":  "-121.23515,49.276260000000001"
+                               "lonlat":  "-120.57325,49.315109999999997"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111460",
@@ -1521,6 +1506,21 @@
                                                               ]
                                             },
                                "lonlat":  "-121.09204,50.230029999999999"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-110772",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 3 BOTH",
+                               "description":  "Compact snow, Snowing and Winter driving conditions between First Avalanche Gate (17 miles east of Hope) and Saturday Creek (3 miles west of Sunday Summit). Last update: December 27th, 2026 at 3:10am PCT. Next update: December 28th, 2026 at 3:10am PCT.",
+                               "updated":  "2026-12-27T03:10:29-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-14T11:27/"
+                                                              ]
+                                            },
+                               "lonlat":  "-121.23515,49.276260000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111676",
