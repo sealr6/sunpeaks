@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 04:40 -07:00",
-    "fetched_at_utc":  "2026-12-27T11:40:06Z",
+    "fetched_at_local":  "2026-12-27 04:50 -07:00",
+    "fetched_at_utc":  "2026-12-27T11:50:06Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -478,8 +478,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Winter driving conditions between Highway 1 and Sunshine Valley (17 miles east of Hope). Last update: December 25th, 2026 at 12:44pm PCT. Next update: December 26th, 2026 at 12:44pm PCT.",
-                               "updated":  "2026-12-25T12:44:51-07:00",
+                               "description":  "Compact snow between Highway 1 and Sunshine Valley (17 miles east of Hope). Last update: December 27th, 2026 at 4:42am PCT. Next update: December 28th, 2026 at 4:42am PCT.",
+                               "updated":  "2026-12-27T04:42:36-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T00:10/"
