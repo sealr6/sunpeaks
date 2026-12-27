@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 00:10 -07:00",
-    "fetched_at_utc":  "2026-12-27T07:10:07Z",
+    "fetched_at_local":  "2026-12-27 00:20 -07:00",
+    "fetched_at_utc":  "2026-12-27T07:20:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -448,8 +448,8 @@
                                "severity":  "MAJOR",
                                "headline":  "INCIDENT",
                                "roads":  "Other Roads N",
-                               "description":  "Vehicle fire at Main Street Offramp, In North Vancouver - District. Ramp blocked. Last update: December 26th, 2026 at 10:58pm PCT. Next update: December 27th, 2026 at 12:00am PCT.",
-                               "updated":  "2026-12-26T22:58:53-07:00",
+                               "description":  "Vehicle fire at Main Street Offramp, In North Vancouver - District. Ramp blocked. Last update: December 27th, 2026 at 12:15am PCT. Next update: December 27th, 2026 at 1:00am PCT.",
+                               "updated":  "2026-12-27T00:15:40-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-27T02:02/"
