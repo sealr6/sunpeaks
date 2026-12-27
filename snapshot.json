@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-26 22:50 -07:00",
-    "fetched_at_utc":  "2026-12-27T05:50:07Z",
+    "fetched_at_local":  "2026-12-26 23:00 -07:00",
+    "fetched_at_utc":  "2026-12-27T06:00:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -36,21 +36,6 @@
                                                               ]
                                             },
                                "lonlat":  "-118.99981,49.057189999999999"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-112280",
-                               "event_type":  "INCIDENT",
-                               "severity":  "MINOR",
-                               "headline":  "INCIDENT",
-                               "roads":  "Highway 15 N",
-                               "description":  "Flooding at Highway 15, In Surrey. Lane blocked. Last update: December 26th, 2026 at 4:13am PCT. Next update: December 26th, 2026 at 5:30am PCT.",
-                               "updated":  "2026-12-26T04:13:40-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-26T09:37/"
-                                                              ]
-                                            },
-                               "lonlat":  "-122.73493000000001,49.126950000000001"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-107630",
@@ -1828,8 +1813,8 @@
                                "severity":  "MINOR",
                                "headline":  "INCIDENT",
                                "roads":  "Highway 5 S",
-                               "description":  "Vehicle incident from Highway 5, Shuswap Rd to Mount Paul Way. Southbound lane closure. Assessment in progress. Last update: December 26th, 2026 at 9:48pm PCT. Next update: December 26th, 2026 at 11:00pm PCT.",
-                               "updated":  "2026-12-26T21:48:17-07:00",
+                               "description":  "Vehicle incident from Highway 5, Shuswap Rd to Mount Paul Way. Southbound lane closure. Assessment in progress. Last update: December 26th, 2026 at 10:55pm PCT. Next update: December 27th, 2026 at 12:00am PCT.",
+                               "updated":  "2026-12-26T22:55:11-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-27T03:45/"
@@ -1918,8 +1903,8 @@
                   ],
     "snow_next_12h_cm":  {
                              "Coquihalla Summit":  {
-                                                       "total_cm":  7.9,
-                                                       "min_temp_c":  -6.4
+                                                       "total_cm":  8,
+                                                       "min_temp_c":  -5.5
                                                    },
                              "Merritt":  {
                                              "total_cm":  0,
@@ -1939,7 +1924,7 @@
                                             },
                              "Lytton":  {
                                             "total_cm":  0,
-                                            "min_temp_c":  0.8
+                                            "min_temp_c":  0.9
                                         },
                              "Cache Creek":  {
                                                  "total_cm":  0,
@@ -1950,7 +1935,7 @@
                                               "min_temp_c":  0
                                           },
                              "Duffey Lake summit":  {
-                                                        "total_cm":  5,
+                                                        "total_cm":  3.4,
                                                         "min_temp_c":  -4.1
                                                     },
                              "Lillooet":  {
