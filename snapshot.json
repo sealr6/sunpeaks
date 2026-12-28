@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 19:30 -07:00",
-    "fetched_at_utc":  "2026-12-28T02:30:07Z",
+    "fetched_at_local":  "2026-12-27 19:40 -07:00",
+    "fetched_at_utc":  "2026-12-28T02:40:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -23,19 +23,19 @@
                                "lonlat":  "-122.33795000000001,49.038040000000002"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112435",
+                               "id":  "drivebc.ca/RIDE-112301",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 1 BOTH",
-                               "description":  "Limited visibility with fog between Perry River Bridge (25 miles east of Sicamous) and Three Valley Avalanche Gate (18 miles west of Revelstoke). Last update: December 27th, 2026 at 5:57pm PCT. Next update: December 28th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-27T17:57:20-07:00",
+                               "roads":  "Highway 3 BOTH",
+                               "description":  "Slippery sections between Junction Highway 33 (near Rock Creek) and Boundary Creek Road (1 mile east of Greenwood). Last update: December 27th, 2026 at 3:52pm PCT. Next update: December 28th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-27T15:52:07-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-28T00:57/"
+                                                                  "2026-12-26T13:51/"
                                                               ]
                                             },
-                               "lonlat":  "-118.69207,50.996569999999998"
+                               "lonlat":  "-118.99981,49.057189999999999"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-107630",
@@ -563,28 +563,13 @@
                                "lonlat":  "-121.79105,50.993600000000001"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112301",
-                               "event_type":  "ROAD_CONDITION",
-                               "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 3 BOTH",
-                               "description":  "Slippery sections between Junction Highway 33 (near Rock Creek) and Boundary Creek Road (1 mile east of Greenwood). Last update: December 27th, 2026 at 3:52pm PCT. Next update: December 28th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-27T15:52:07-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-12-26T13:51/"
-                                                              ]
-                                            },
-                               "lonlat":  "-118.99981,49.057189999999999"
-                           },
-                           {
                                "id":  "drivebc.ca/RIDE-111713",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 3 BOTH",
-                               "description":  "Slippery sections and Compact snow between Nine Mile Place Road (20 miles east of Osoyoos) and Beadman Road (near Rock Creek). Last update: December 27th, 2026 at 11:25am PCT. Next update: December 27th, 2026 at 4:00pm PCT.",
-                               "updated":  "2026-12-27T11:25:19-07:00",
+                               "description":  "Slippery sections and Compact snow between Nine Mile Place Road (20 miles east of Osoyoos) and Beadman Road (near Rock Creek). Last update: December 27th, 2026 at 7:30pm PCT. Next update: December 28th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-27T19:30:10-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-20T22:51/"
@@ -658,8 +643,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Compact snow and Slushy with slippery sections between Victoria Road W (Revelstoke) and Albert Canyon Chain Up Area (3 miles east of East Boundary of Mount Revelstoke National Park). Last update: December 27th, 2026 at 4:26pm PCT. Next update: December 28th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-27T16:26:35-07:00",
+                               "description":  "Compact snow, Slushy with slippery sections and Limited visibility with fog between Victoria Road W (Revelstoke) and Albert Canyon Chain Up Area (3 miles east of East Boundary of Mount Revelstoke National Park). Last update: December 27th, 2026 at 7:37pm PCT. Next update: December 28th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-27T19:37:38-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-21T09:55/"
@@ -908,19 +893,19 @@
                                "lonlat":  "-121.61158,50.796210000000002"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112366",
+                               "id":  "drivebc.ca/RIDE-112435",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 33 BOTH",
-                               "description":  "Slushy with slippery sections between Christian Valley Road (near Westbridge) and Carmi Station (near Beaverdell). Last update: December 27th, 2026 at 3:52pm PCT. Next update: December 28th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-27T15:52:19-07:00",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Limited visibility with fog between Perry River Bridge (25 miles east of Sicamous) and Three Valley Avalanche Gate (18 miles west of Revelstoke). Last update: December 27th, 2026 at 5:57pm PCT. Next update: December 28th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-27T17:57:20-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-27T03:52/"
+                                                                  "2026-12-28T00:57/"
                                                               ]
                                             },
-                               "lonlat":  "-118.97507,49.170119999999997"
+                               "lonlat":  "-118.69207,50.996569999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-110772",
@@ -1311,6 +1296,21 @@
                                                               ]
                                             },
                                "lonlat":  "-119.00003,49.057299999999998"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-112366",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 33 BOTH",
+                               "description":  "Slushy with slippery sections between Christian Valley Road (near Westbridge) and Carmi Station (near Beaverdell). Last update: December 27th, 2026 at 3:52pm PCT. Next update: December 28th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-27T15:52:19-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-27T03:52/"
+                                                              ]
+                                            },
+                               "lonlat":  "-118.97507,49.170119999999997"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-105348",
