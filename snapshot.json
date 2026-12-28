@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 22:10 -07:00",
-    "fetched_at_utc":  "2026-12-28T05:10:06Z",
+    "fetched_at_local":  "2026-12-27 23:00 -07:00",
+    "fetched_at_utc":  "2026-12-28T06:00:08Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -823,8 +823,8 @@
                                "severity":  "MINOR",
                                "headline":  "INCIDENT",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Vehicle recovery from Highway 1, In Revelstoke. Single lane alternating traffic. Watch for traffic control. Last update: December 27th, 2026 at 7:58pm PCT. Next update: December 27th, 2026 at 10:30pm PCT.",
-                               "updated":  "2026-12-27T19:58:57-07:00",
+                               "description":  "Vehicle recovery from Highway 1, In Revelstoke. Single lane alternating traffic. Watch for traffic control. Last update: December 27th, 2026 at 10:21pm PCT. Next update: December 28th, 2026 at 12:30am PCT.",
+                               "updated":  "2026-12-27T22:21:57-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-28T00:30/"
@@ -1560,14 +1560,14 @@
                                         },
                              "Cache Creek":  {
                                                  "total_cm":  0,
-                                                 "min_temp_c":  -0.6
+                                                 "min_temp_c":  -0.7
                                              },
                              "Whistler":  {
                                               "total_cm":  0,
                                               "min_temp_c":  1.9
                                           },
                              "Duffey Lake summit":  {
-                                                        "total_cm":  0,
+                                                        "total_cm":  0.9,
                                                         "min_temp_c":  -5.9
                                                     },
                              "Lillooet":  {
