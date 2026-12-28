@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 18:00 -07:00",
-    "fetched_at_utc":  "2026-12-28T01:00:07Z",
+    "fetched_at_local":  "2026-12-27 18:10 -07:00",
+    "fetched_at_utc":  "2026-12-28T01:10:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -308,13 +308,28 @@
                                "lonlat":  "-121.47184325000001,49.362420909999997"
                            },
                            {
+                               "id":  "drivebc.ca/RIDE-112353",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 3 BOTH",
+                               "description":  "Slippery sections between Highway 5A (near Princeton) and Daly Avenue (Hedley). Last update: December 27th, 2026 at 4:06pm PCT. Next update: December 28th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-27T16:06:32-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-26T23:32/"
+                                                              ]
+                                            },
+                               "lonlat":  "-120.50493,49.458289999999998"
+                           },
+                           {
                                "id":  "drivebc.ca/RIDE-112384",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 97C BOTH",
-                               "description":  "Compact snow and Slippery sections between Trepanier Road and Pennask Summit (Pennask Summit). Last update: December 27th, 2026 at 4:07pm PCT. Next update: December 28th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-27T16:07:44-07:00",
+                               "description":  "Compact snow, Slippery sections and Fog patches between Trepanier Road and Pennask Summit (Pennask Summit). Last update: December 27th, 2026 at 6:07pm PCT. Next update: December 28th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-27T18:07:32-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-27T12:02/"
@@ -748,8 +763,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 97C BOTH",
-                               "description":  "Compact snow and Slippery sections between Junction Highway 97 (West Kelowna) and Brenda Mine Road (10 miles east of Pennask Summit). Last update: December 27th, 2026 at 4:07pm PCT. Next update: December 28th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-27T16:07:40-07:00",
+                               "description":  "Compact snow, Slippery sections and Fog patches between Junction Highway 97 (West Kelowna) and Brenda Mine Road (10 miles east of Pennask Summit). Last update: December 27th, 2026 at 6:07pm PCT. Next update: December 28th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-27T18:07:31-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-27T12:02/"
@@ -863,19 +878,19 @@
                                "lonlat":  "-121.96151999999999,50.769129999999997"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112353",
-                               "event_type":  "ROAD_CONDITION",
+                               "id":  "drivebc.ca/RIDE-101111",
+                               "event_type":  "CONSTRUCTION",
                                "severity":  "MINOR",
-                               "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 3 BOTH",
-                               "description":  "Slippery sections between Highway 5A (near Princeton) and Daly Avenue (Hedley). Last update: December 27th, 2026 at 4:06pm PCT. Next update: December 28th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-27T16:06:32-07:00",
+                               "headline":  "CONSTRUCTION",
+                               "roads":  "Highway 97 BOTH",
+                               "description":  "Construction work from Highway 97, 7km North of Summerland and Callan Rd to N Beach Rd. Starting 7:00 AM PDT on Tuesday September 8, 2026. From 6:30 AM to 5:00 PM PDT, weekdays. Speed Limit restriction: 70 km/h. Last update: December 18th, 2026 at 3:29pm PCT. Expect limited on-site activity  Dec 19 - Jan 4. Please obey all traffic signage and posted speed limits during this time. If motorists observe any suspicious activity around or in the work site, please contact the RCMP.",
+                               "updated":  "2026-12-18T15:29:18-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-26T23:32/"
+                                                                  "2026-09-08T14:00/"
                                                               ]
                                             },
-                               "lonlat":  "-120.50493,49.458289999999998"
+                               "lonlat":  "-119.69965000000001,49.656390000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112338",
@@ -1101,21 +1116,6 @@
                                                               ]
                                             },
                                "lonlat":  "-117.27313433,49.524812179999998"
-                           },
-                           {
-                               "id":  "drivebc.ca/RIDE-101111",
-                               "event_type":  "CONSTRUCTION",
-                               "severity":  "MINOR",
-                               "headline":  "CONSTRUCTION",
-                               "roads":  "Highway 97 BOTH",
-                               "description":  "Construction work from Highway 97, 7km North of Summerland and Callan Rd to N Beach Rd. Starting 7:00 AM PDT on Tuesday September 8, 2026. From 6:30 AM to 5:00 PM PDT, weekdays. Speed Limit restriction: 70 km/h. Last update: December 18th, 2026 at 3:29pm PCT. Expect limited on-site activity  Dec 19 - Jan 4. Please obey all traffic signage and posted speed limits during this time. If motorists observe any suspicious activity around or in the work site, please contact the RCMP.",
-                               "updated":  "2026-12-18T15:29:18-07:00",
-                               "schedule":  {
-                                                "intervals":  [
-                                                                  "2026-09-08T14:00/"
-                                                              ]
-                                            },
-                               "lonlat":  "-119.69965000000001,49.656390000000002"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-112394",
