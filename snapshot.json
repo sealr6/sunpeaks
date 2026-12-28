@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 17:40 -07:00",
-    "fetched_at_utc":  "2026-12-28T00:40:07Z",
+    "fetched_at_local":  "2026-12-27 17:50 -07:00",
+    "fetched_at_utc":  "2026-12-28T00:50:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -1498,9 +1498,9 @@
                           "name":  "wind warning",
                           "type":  "warning",
                           "region":  "Chilcotin",
-                          "status":  "issued",
-                          "expires":  "2026-12-28T04:03:22.455Z",
-                          "text":  "Damaging winds are expected.\n\nWhat: Southerly wind gusts of 70-90 km/h over wind-prone areas.\n\nWhen: This evening.\n\nWhere: Southern areas of the Chilcotin, including Tatlayoko Lake.\n\nAdditional information: Another low pressure system will approach the BC coast this afternoon, with strong winds spilling over into the Chilcotin Plateau tonight. Winds will rise to gust to 70 km/h this evening, with gusts peaking up to 90 km/h near midnight. Winds will subside below warning criteria early Monday morning.\n\nLocal utility outages are possible. Disruptions to services and travel are possible. Parks and forests will likely sustain some damage.\n\nWind warnings are issued when there is a significant risk of damaging winds.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
+                          "status":  "continued",
+                          "expires":  "2026-12-28T16:42:28.443Z",
+                          "text":  "Damaging winds are expected.\n\nWhat: Southerly wind gusts of 70 to 90 km/h over wind-prone areas.\n\nWhen: Later this evening and overnight.\n\nWhere: Southern areas of the Chilcotin, including Tatlayoko Lake.\n\nRemarks: Another low pressure system is pushing into the BC coast with strong winds spilling over into the Chilcotin Plateau tonight. Winds will rise to gusts of 70 to 90 km/h by late this evening . Winds will subside Monday morning.\n\nLocal utility outages are possible. Disruptions to services and travel are possible. Parks and forests will likely sustain some damage.\n\nWind warnings are issued when there is a significant risk of damaging winds.\n\nPlease continue to monitor alerts and forecasts issued by Environment Canada. To report severe weather, send an email to BCstorm@ec.gc.ca or post reports on social media using #BCStorm."
                       }
                   ],
     "snow_next_12h_cm":  {
