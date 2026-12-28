@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 17:50 -07:00",
-    "fetched_at_utc":  "2026-12-28T00:50:07Z",
+    "fetched_at_local":  "2026-12-27 18:00 -07:00",
+    "fetched_at_utc":  "2026-12-28T01:00:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -23,19 +23,19 @@
                                "lonlat":  "-122.33795000000001,49.038040000000002"
                            },
                            {
-                               "id":  "drivebc.ca/RIDE-112301",
+                               "id":  "drivebc.ca/RIDE-112435",
                                "event_type":  "ROAD_CONDITION",
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
-                               "roads":  "Highway 3 BOTH",
-                               "description":  "Slippery sections between Junction Highway 33 (near Rock Creek) and Boundary Creek Road (1 mile east of Greenwood). Last update: December 27th, 2026 at 3:52pm PCT. Next update: December 28th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-27T15:52:07-07:00",
+                               "roads":  "Highway 1 BOTH",
+                               "description":  "Limited visibility with fog between Perry River Bridge (25 miles east of Sicamous) and Three Valley Avalanche Gate (18 miles west of Revelstoke). Last update: December 27th, 2026 at 5:57pm PCT. Next update: December 28th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-27T17:57:20-07:00",
                                "schedule":  {
                                                 "intervals":  [
-                                                                  "2026-12-26T13:51/"
+                                                                  "2026-12-28T00:57/"
                                                               ]
                                             },
-                               "lonlat":  "-118.99981,49.057189999999999"
+                               "lonlat":  "-118.69207,50.996569999999998"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-107630",
@@ -283,8 +283,8 @@
                                "severity":  "MINOR",
                                "headline":  "ROAD_CONDITION",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Slushy with slippery sections between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 27th, 2026 at 4:26pm PCT. Next update: December 28th, 2026 at 5:00am PCT.",
-                               "updated":  "2026-12-27T16:26:33-07:00",
+                               "description":  "Limited visibility with fog between Rutherford-Three Valley Rest Area and Victoria Road W (Revelstoke). Last update: December 27th, 2026 at 5:57pm PCT. Next update: December 28th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-27T17:57:21-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-22T17:58/"
@@ -546,6 +546,21 @@
                                                               ]
                                             },
                                "lonlat":  "-121.79105,50.993600000000001"
+                           },
+                           {
+                               "id":  "drivebc.ca/RIDE-112301",
+                               "event_type":  "ROAD_CONDITION",
+                               "severity":  "MINOR",
+                               "headline":  "ROAD_CONDITION",
+                               "roads":  "Highway 3 BOTH",
+                               "description":  "Slippery sections between Junction Highway 33 (near Rock Creek) and Boundary Creek Road (1 mile east of Greenwood). Last update: December 27th, 2026 at 3:52pm PCT. Next update: December 28th, 2026 at 5:00am PCT.",
+                               "updated":  "2026-12-27T15:52:07-07:00",
+                               "schedule":  {
+                                                "intervals":  [
+                                                                  "2026-12-26T13:51/"
+                                                              ]
+                                            },
+                               "lonlat":  "-118.99981,49.057189999999999"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-111713",
@@ -1505,16 +1520,16 @@
                   ],
     "snow_next_12h_cm":  {
                              "Coquihalla Summit":  {
-                                                       "total_cm":  0.2,
+                                                       "total_cm":  0,
                                                        "min_temp_c":  -10.2
                                                    },
                              "Merritt":  {
                                              "total_cm":  0,
-                                             "min_temp_c":  -2.7
+                                             "min_temp_c":  -2.8
                                          },
                              "Kamloops":  {
                                               "total_cm":  0,
-                                              "min_temp_c":  0.9
+                                              "min_temp_c":  0.5
                                           },
                              "Sun Peaks":  {
                                                "total_cm":  0,
@@ -1526,18 +1541,18 @@
                                             },
                              "Lytton":  {
                                             "total_cm":  0,
-                                            "min_temp_c":  -1.7
+                                            "min_temp_c":  -2.1
                                         },
                              "Cache Creek":  {
                                                  "total_cm":  0,
-                                                 "min_temp_c":  0.9
+                                                 "min_temp_c":  0.2
                                              },
                              "Whistler":  {
                                               "total_cm":  0,
                                               "min_temp_c":  1.7
                                           },
                              "Duffey Lake summit":  {
-                                                        "total_cm":  0.6,
+                                                        "total_cm":  0.5,
                                                         "min_temp_c":  -4.3
                                                     },
                              "Lillooet":  {
