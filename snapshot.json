@@ -1,6 +1,6 @@
 {
-    "fetched_at_local":  "2026-12-27 20:00 -07:00",
-    "fetched_at_utc":  "2026-12-28T03:00:07Z",
+    "fetched_at_local":  "2026-12-27 20:10 -07:00",
+    "fetched_at_utc":  "2026-12-28T03:10:07Z",
     "sources":  {
                     "drivebc":  "ok",
                     "environment_canada":  "ok",
@@ -838,14 +838,14 @@
                                "severity":  "MINOR",
                                "headline":  "INCIDENT",
                                "roads":  "Highway 1 BOTH",
-                               "description":  "Vehicle recovery from Highway 1, In Revelstoke to In Revelstoke. Single lane alternating traffic. Watch for traffic control. Last update: December 27th, 2026 at 5:30pm PCT. Next update: December 27th, 2026 at 10:30pm PCT.",
-                               "updated":  "2026-12-27T17:30:57-07:00",
+                               "description":  "Vehicle recovery from Highway 1, In Revelstoke. Single lane alternating traffic. Watch for traffic control. Last update: December 27th, 2026 at 7:58pm PCT. Next update: December 27th, 2026 at 10:30pm PCT.",
+                               "updated":  "2026-12-27T19:58:57-07:00",
                                "schedule":  {
                                                 "intervals":  [
                                                                   "2026-12-28T00:30/"
                                                               ]
                                             },
-                               "lonlat":  "-118.15873000000001,50.994509999999998"
+                               "lonlat":  "-118.15031,50.991959999999999"
                            },
                            {
                                "id":  "drivebc.ca/RIDE-106807",
